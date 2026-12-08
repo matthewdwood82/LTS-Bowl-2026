@@ -2,7 +2,7 @@
 
 Quarto + R site that pulls four Sleeper leagues via
 [`ffscrapr`](https://ffscrapr.ffverse.com/) and publishes weekly awards, total
-points, all results and the survivor pool to
+points, all results, league playoff results and the survivor pool to
 <https://matthewdwood82.github.io/LTS-Bowl-2026/>.
 
 ## Annual rollover checklist
@@ -49,6 +49,18 @@ weekly score inputs.
 
 ## How it runs
 
+The Playoffs section reads generated `dat/df_playoffs.csv`: one row per completed
+championship-bracket game across the four leagues, including labeled third- and
+fifth-place matchups. It excludes byes, toilet-bowl games, and cross-league LTS
+Bowl standings. A result requires both the site's `update_week` cutoff and a
+resolved Sleeper bracket winner; tied scores use Sleeper's winner.
+
+Playoff results reuse the all-roster score recovery and identify games using
+bracket participants, not bracket game IDs as weekly matchup IDs. Only standard,
+one-week-per-round playoffs are supported. Unsupported formats, mismatched start
+weeks, and inconsistent completed results stop the update rather than publish
+guessed scores. No completed games produces an empty-state message on the site.
+
 Two GitHub Actions workflows, no local R required:
 
 | Workflow | Trigger | What it does |
@@ -76,6 +88,7 @@ R/libraries.R      shared library() preamble
 R/get_conn.R       ffscrapr connections to the four leagues
 R/sleeper_scores.R all-roster Sleeper scores, including byes/non-bracket teams
 R/survival.R       scheduled Eliminator cuts and published table schemas
+R/playoff_results.R championship-bracket results using recovered weekly scores
 R/get_scores.R     the whole pipeline; writes dat/*.csv
 R/site_helpers.R   lts_datatable(), shared table formatting for index.qmd
 index.qmd          the site
@@ -96,10 +109,11 @@ quarto::quarto_render("index.qmd")
 If you add a package, add it to `R/libraries.R` and run `renv::snapshot()` so
 the CI runners install it too.
 
-Run the offline Eliminator regression checks from the repository root:
+Run the offline regression checks from the repository root:
 
 ```sh
 Rscript tests/test-eliminator.R
+Rscript tests/test-playoffs.R
 ```
 
 The Update Scores workflow runs these checks before refreshing any score files.

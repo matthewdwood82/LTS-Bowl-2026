@@ -2,6 +2,7 @@
 source("R/libraries.R")
 source("R/sleeper_scores.R")
 source("R/survival.R")
+source("R/playoff_results.R")
 
 # get connection to Sleeper leagues
 source("R/get_conn.R")
@@ -42,6 +43,19 @@ df_scores <- purrr::map(lts_conn, get_sleeper_scores) %>%
 
 # write df_scores
 readr::write_csv(df_scores, "dat/df_scores.csv")
+
+# Build every league successfully before replacing the published playoff data.
+df_playoffs <- purrr::imap_dfr(lts_conn, function(conn, key) {
+  league <- unname(v_rename[[key]])
+  get_sleeper_playoff_results(
+    conn,
+    dplyr::filter(df_scores, .data$league == .env$league),
+    dplyr::filter(df_franchises, .data$league == .env$league),
+    league, update_week, playoff_week_start
+  )
+}) %>%
+  dplyr::arrange(dplyr::desc(Week), League, Game, Team)
+readr::write_csv(df_playoffs, "dat/df_playoffs.csv")
 
 # ---------------------------------------------------------------------------
 # WEEKLY AWARDS
