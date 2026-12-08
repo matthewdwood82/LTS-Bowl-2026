@@ -1,6 +1,9 @@
 library(dplyr)
-source("R/sleeper_scores.R")
-source("R/survival.R")
+source("R/sleeper_matchup_scores.R")
+source("R/get_survival_tables.R")
+source("R/get_survival_results.R")
+source("R/get_weekly_award.R")
+source("R/get_weekly_awards.R")
 
 expect_error <- function(expr, pattern) {
   error <- tryCatch(force(expr), error = identity)
@@ -131,20 +134,13 @@ stopifnot(
 )
 
 # Missing opponents must not suppress the real matchup's weekly awards.
-pipeline <- parse("R/get_scores.R")
-for (expr in pipeline) {
-  if (is.call(expr) && identical(expr[[1]], as.name("<-")) &&
-      as.character(expr[[2]]) %in% c("v_category", "l_weekly_awards", "get_weekly_award")) {
-    eval(expr)
-  }
-}
 df_scores <- parsed %>%
   mutate(
     league = "L1", franchise_name = paste0("Team ", franchise_id),
     franchise_name_opponent = if_else(is.na(opponent_id), NA_character_, paste0("Team ", opponent_id)),
     diff_score = abs(franchise_score - opponent_score)
   )
-awards <- purrr::map_dfr(l_weekly_awards, get_weekly_award)
+awards <- get_weekly_awards(df_scores)
 stopifnot(
   nrow(awards) == 6L,
   awards$Awardee[awards$Category == "Biggest Blowout"] == "Team 1",
@@ -154,7 +150,8 @@ stopifnot(
 )
 
 # Exercise the actual pipeline's CSV writer and emergency manual override offline.
-writer <- tail(pipeline, 1)[[1]]
+pipeline <- parse("R/get_scores.R")
+writer <- as.expression(tail(pipeline, 3))
 original_dir <- getwd()
 output_dir <- tempfile("eliminator-tests-")
 dir.create(output_dir)
