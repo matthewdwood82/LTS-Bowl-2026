@@ -143,7 +143,7 @@ Coming Soon?!
 
 ### Survival Pool
 
-Three teams are removed from the survival pool each week until there is only one team remaining after Week 17 MNF.
+Three teams are removed from the survival pool each week through Week 14, two in Week 15, two in Week 16, and one in Week 17, leaving one winner after Week 17 MNF. League-playoff byes do not exempt teams from the survival pool's weekly cuts.
 
 If two teams are tied at the end of a week, the team with the fewest cumulative points to date will be eliminated.
 
