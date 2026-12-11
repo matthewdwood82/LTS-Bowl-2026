@@ -3,7 +3,7 @@ on:
   push:
     branches: [main, master]
   schedule:
-    # COMMENT OUT TO GO MANUAL FOR END-OF-YEAR ELIMINATOR AND LTS BOWL
+    # Disable the schedule after the season's final score update.
     # 11.30a EDT TUE (in UTC) for SUN & MON 8p gamescore updates and final stat corrections
     - cron: '30 15 * 9-12,1-2 2'
 
@@ -35,6 +35,10 @@ jobs:
           cache-version: 1      
           
           
+      - name: Check Eliminator Scoring
+        shell: Rscript {0}
+        run: source("tests/test-eliminator.R")
+
       - name: Run Score Updates
         shell: Rscript {0}
         run: source("R/get_scores.R")

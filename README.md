@@ -17,19 +17,35 @@ Everything season-specific lives in **`R/config.R`**. To roll the site forward:
      <https://api.sleeper.app/v1/state/nfl> (the Wednesday before the Thursday
      opener).
    - `playoff_week_start` — first week of the Sleeper playoff bracket.
-3. Make sure the three in-season toggles at the bottom of `R/config.R` are back
-   in their *regular season* position (computed `update_week`,
-   `survival_max_week <- update_week`, `survival_source <- "auto"`).
+   - `survival_eliminations` — cuts by NFL week; currently three in Weeks 1–15,
+     then one each in Weeks 16 and 17 (48 entrants, one winner).
+3. Keep the computed `update_week` and `survival_max_week` and set
+   `survival_source <- "auto"` in `R/config.R`.
 4. Update the bylaws link and the LM Discord links in `index.qmd`.
 5. Uncomment the `schedule:` block in `.github/workflows/update-scores.yml` if
    you commented it out at the end of last season.
 6. In repo Settings → Pages, confirm the source is the `gh-pages` branch.
 
-## In-season toggles
+## Eliminator scoring and overrides
 
-`R/config.R` has three comment/uncomment pairs. Flip them as the season moves
-from regular season → playoffs → LTS Bowl; each one is documented in place.
-Nothing else should need editing mid-season.
+The Eliminator updates automatically through Week 17, then stops eliminating
+teams. Only completed weeks are scored. Teams are identified by league and roster
+ID, so duplicate team names and renames do not affect eligibility. Weekly ties
+are broken by cumulative points; an exact tie on both uses league and roster ID
+for a reproducible result.
+
+Scores come directly from Sleeper's weekly matchup endpoint, which includes
+bye and non-bracket rosters even when they have no opponent. League-playoff byes
+(including the top two seeds in Week 15) do not exempt teams from Eliminator cuts.
+Commissioner score overrides take precedence; if a team total is absent, a
+complete set of starter scores is summed. Missing scores or rosters stop the
+update rather than treating an unknown score as zero.
+
+No playoff switchover is needed. `R/config.R` retains optional overrides:
+hardcode `update_week` at the end of the season, lower `survival_max_week` to
+freeze results, or set `survival_source <- "manual"` to publish the emergency
+manual result tables. Manual CSVs contain the complete published history, not
+weekly score inputs.
 
 ## How it runs
 
@@ -49,8 +65,8 @@ Quarto render reads, which keeps rendering fast and, more importantly, keeps
 the published site working even when Sleeper's API is slow or down. Update
 Scores is the only thing that should write them; don't hand-edit them. The two
 exceptions are `dat/df_survived_manual.csv` and `dat/df_eliminated_manual.csv`,
-which you maintain by hand once Sleeper stops reporting scores for non-bracket
-teams in the playoffs (see the `survival_source` toggle).
+which are only used when the emergency `survival_source <- "manual"` override
+is selected.
 
 ## Layout
 
@@ -58,6 +74,8 @@ teams in the playoffs (see the `survival_source` toggle).
 R/config.R         season settings + in-season toggles  <- the file you edit
 R/libraries.R      shared library() preamble
 R/get_conn.R       ffscrapr connections to the four leagues
+R/sleeper_scores.R all-roster Sleeper scores, including byes/non-bracket teams
+R/survival.R       scheduled Eliminator cuts and published table schemas
 R/get_scores.R     the whole pipeline; writes dat/*.csv
 R/site_helpers.R   lts_datatable(), shared table formatting for index.qmd
 index.qmd          the site
@@ -77,3 +95,11 @@ quarto::quarto_render("index.qmd")
 
 If you add a package, add it to `R/libraries.R` and run `renv::snapshot()` so
 the CI runners install it too.
+
+Run the offline Eliminator regression checks from the repository root:
+
+```sh
+Rscript tests/test-eliminator.R
+```
+
+The Update Scores workflow runs these checks before refreshing any score files.

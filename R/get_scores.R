@@ -1,5 +1,7 @@
 # packages (shared with index.qmd)
 source("R/libraries.R")
+source("R/sleeper_scores.R")
+source("R/survival.R")
 
 # get connection to Sleeper leagues
 source("R/get_conn.R")
@@ -22,15 +24,15 @@ df_franchises <-
 readr::write_lines(update_week, "./dat/update_week.txt")
 
 # get all scores for each week
-df_scores <- purrr::map(lts_conn, ~ ff_schedule(.x)) %>%
+df_scores <- purrr::map(lts_conn, get_sleeper_scores) %>%
   dplyr::bind_rows(.id = "league") %>%
   # will only report the completed results week when the new week starts
   dplyr::filter(week <= this_week) %>%
   dplyr::mutate(league = recode(league, !!!v_rename),
                 diff_score = abs(franchise_score - opponent_score),
-                diff_rank = ceiling(rank(desc(diff_score), ties.method = "min")/2),
+                diff_rank = ceiling(rank(desc(diff_score), ties.method = "min", na.last = "keep")/2),
                 total_score = franchise_score + opponent_score,
-                total_rank = ceiling(rank(desc(total_score), ties.method = "min")/2)) %>%
+                total_rank = ceiling(rank(desc(total_score), ties.method = "min", na.last = "keep")/2)) %>%
   dplyr::left_join(df_franchises[, 1:4], by = c("league", "franchise_id")) %>%
   dplyr::left_join(
     df_franchises[, 1:4],
@@ -68,7 +70,11 @@ v_category <-
 l_weekly_awards <- list(
   blowout = list(
     category = "Biggest Blowout",
-    pick = function(df) dplyr::filter(df, result == "W", diff_score == max(diff_score))
+    pick = function(df) {
+      df %>%
+        dplyr::filter(result == "W") %>%
+        dplyr::filter(diff_score == max(diff_score))
+    }
   ),
   fewest_points_win = list(
     category = "Fewest Points in Win",
@@ -88,11 +94,19 @@ l_weekly_awards <- list(
   ),
   most_points_loss = list(
     category = "Most Points in Loss",
-    pick = function(df) dplyr::filter(df, result == "L", opponent_score == max(opponent_score))
+    pick = function(df) {
+      df %>%
+        dplyr::filter(result == "L") %>%
+        dplyr::filter(opponent_score == max(opponent_score))
+    }
   ),
   narrow_win = list(
     category = "Narrowest Win",
-    pick = function(df) dplyr::filter(df, result == "W", diff_score == min(diff_score))
+    pick = function(df) {
+      df %>%
+        dplyr::filter(result == "W") %>%
+        dplyr::filter(diff_score == min(diff_score))
+    }
   )
 )
 
@@ -150,105 +164,18 @@ readr::write_csv(df_total_points, "dat/df_total_points.csv")
 
 # ---------------------------------------------------------------------------
 # SURVIVOR POOL
-# Three teams are eliminated each week. `survival_max_week` and
-# `survival_source` are set in R/config.R.
+# Weekly cuts, completed-week cutoff and optional manual override are set in
+# R/config.R. Playoff byes affect matchups, not Eliminator eligibility.
 # ---------------------------------------------------------------------------
 
-df_week_list <- df_scores %>%
-  # only score COMPLETED weeks; including the in-progress week eliminates
-  # teams on partial (often 0.00) scores
-  dplyr::filter(week <= survival_max_week) %>%
-  dplyr::arrange(week) %>%
-  dplyr::group_by(league, franchise_id) %>%
-  dplyr::mutate(cum_franchise_score = cumsum(franchise_score)) %>%
-  dplyr::ungroup() %>%
-  split(.$week)
-
-# get max week in data, i.e., the current week
-v_max_week <- length(df_week_list)
-
-if (v_max_week < 1) {
-  # before any week has finished there is nobody to eliminate yet; write empty
-  # tables so the site still renders
-  df_empty <- df_scores[0, ] %>%
-    dplyr::mutate(cum_franchise_score = double())
-
-  df_empty %>%
-    dplyr::select(
-      `Survival Week` = week,
-      League = league,
-      Team = franchise_name,
-      Owner = user_name,
-      Score = franchise_score,
-      `Cumulative Score` = cum_franchise_score
-    ) %>%
-    readr::write_csv("dat/df_survived.csv")
-
-  df_empty %>%
-    dplyr::select(
-      `Eliminated Week` = week,
-      League = league,
-      Team = franchise_name,
-      Owner = user_name,
-      Score = franchise_score,
-      `Cumulative Score at Elimination` = cum_franchise_score
-    ) %>%
-    readr::write_csv("dat/df_eliminated.csv")
-} else if (identical(survival_source, "manual")) {
-  # hand-maintained tables win outright once Sleeper stops reporting scores
-  # for non-bracket teams in the playoffs
+if (identical(survival_source, "manual") && survival_max_week > 0L) {
   readr::read_csv("dat/df_survived_manual.csv", show_col_types = FALSE) %>%
     readr::write_csv("dat/df_survived.csv")
 
   readr::read_csv("dat/df_eliminated_manual.csv", show_col_types = FALSE) %>%
     readr::write_csv("dat/df_eliminated.csv")
 } else {
-  # get survival table
-  df_survived <- df_week_list %>%
-    purrr::accumulate(\(x, d) {
-      d %>%
-        dplyr::filter(franchise_name %in% x$franchise_name) %>%
-        # to break ties, I add in a _very_ small portion of the cumulative franchise score
-        # the effect is that any ties are broken using lowest cumulative score
-        dplyr::slice_max(
-          order_by = (franchise_score + .00001 * cum_franchise_score),
-          n = -3,
-          with_ties = FALSE
-        )
-    }, .init = df_week_list[[1]]) %>%
-    tail(-1)
-
-  # write df_survived
-  df_survived %>%
-    dplyr::bind_rows() %>%
-    dplyr::select(
-      `Survival Week` = week,
-      League = league,
-      Team = franchise_name,
-      Owner = user_name,
-      Score = franchise_score,
-      `Cumulative Score` = cum_franchise_score
-    ) %>%
-    dplyr::arrange(desc(`Survival Week`), desc(Score)) %>%
-    readr::write_csv(., "dat/df_survived.csv")
-
-  # get eliminated table by anti-joining with survival table
-  df_eliminated <-
-    purrr::map2(.x = df_week_list, .y = df_survived, ~ dplyr::anti_join(.x, .y, by = c("league", "week", "franchise_id"))) %>%
-    dplyr::bind_rows() %>%
-    dplyr::group_by(league, franchise_id) %>%
-    dplyr::filter(week == min(week)) %>%
-    dplyr::ungroup() %>%
-    dplyr::select(
-      `Eliminated Week` = week,
-      League = league,
-      Team = franchise_name,
-      Owner = user_name,
-      Score = franchise_score,
-      `Cumulative Score at Elimination` = cum_franchise_score
-    ) %>%
-    dplyr::arrange(desc(`Eliminated Week`), desc(Score))
-
-  # write df_eliminated
-  readr::write_csv(df_eliminated, "dat/df_eliminated.csv")
+  survival <- get_survival_tables(df_scores, survival_eliminations, survival_max_week)
+  readr::write_csv(survival$survived, "dat/df_survived.csv")
+  readr::write_csv(survival$eliminated, "dat/df_eliminated.csv")
 }

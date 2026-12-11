@@ -3,8 +3,7 @@
 #
 # 1. Update `v_league_ids` with this year's Sleeper league IDs.
 # 2. Update `season` and `season_anchor` for the new calendar.
-# 3. Flip the commented/uncommented toggles at the bottom as the season moves
-#    from regular season -> playoffs -> LTS Bowl.
+# 3. Check `survival_eliminations` against this year's Eliminator rules.
 # ---------------------------------------------------------------------------
 
 # --- league IDs ------------------------------------------------------------
@@ -28,10 +27,12 @@ season <- 2026
 # (2025 used 2025-09-03, the Wed before the Thu 2025-09-04 opener.)
 season_anchor <- lubridate::ymd("2026-09-09")
 
-# First week of the Sleeper playoff bracket. Sleeper stops reporting scores for
-# teams outside the champion/toilet brackets from here on, so the survivor pool
-# has to fall back to manual entry at this point.
+# First week of the Sleeper playoff bracket.
 playoff_week_start <- 15
+
+# Eliminations by NFL week: 48 entrants become one winner after Week 17.
+# League-playoff byes do not grant immunity from the Eliminator.
+survival_eliminations <- c(rep(3L, 15), 1L, 1L)
 
 # --- derived (no need to edit) ---------------------------------------------
 # Upper bound on weeks that may have results.
@@ -50,7 +51,7 @@ week_zero <- lubridate::ymd_hms(
 
 # ---------------------------------------------------------------------------
 # IN-SEASON TOGGLES
-# Comment/uncomment one line of each pair as the season progresses.
+# Defaults work through the playoffs; overrides are optional.
 # ---------------------------------------------------------------------------
 
 # (1) WEEK REPORTED AS FINAL ON THE SITE
@@ -64,14 +65,12 @@ update_week <- difftime(lubridate::now(tz = "America/New_York"), week_zero, unit
 # (2) SURVIVOR POOL CUTOFF WEEK
 # Only score the pool through the last COMPLETED week. Scoring the in-progress
 # week eliminates teams on partial (often 0.00) scores.
-# Playoffs: freeze before `playoff_week_start`, because Sleeper stops reporting
-# scores for non-bracket teams, and fill the rest in by hand.
-survival_max_week <- update_week
-# survival_max_week <- playoff_week_start - 1
+# Stop at the final scheduled cut so the winner survives the offseason.
+survival_max_week <- min(update_week, length(survival_eliminations))
 
 # (3) SURVIVOR POOL SOURCE
-# "auto"   -> compute dat/df_survived.csv and dat/df_eliminated.csv from Sleeper.
-# "manual" -> use the hand-maintained dat/*_manual.csv files instead (switch to
-#             this once the playoffs break Sleeper's score reporting).
+# "auto"   -> compute dat/df_survived.csv and dat/df_eliminated.csv from Sleeper,
+#             including scores for bye and non-bracket teams.
+# "manual" -> emergency override using hand-maintained dat/*_manual.csv files.
 survival_source <- "auto"
 # survival_source <- "manual"
