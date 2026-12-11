@@ -32,7 +32,7 @@ playoff_week_start <- 15
 
 # Eliminations by NFL week: 48 entrants become one winner after Week 17.
 # League-playoff byes do not grant immunity from the Eliminator.
-survival_eliminations <- c(rep(3L, 14), 2L, 2L, 1L)
+survival_eliminations <- c(rep(3L, 15), 1L, 1L)
 
 # --- derived (no need to edit) ---------------------------------------------
 # Upper bound on weeks that may have results.
