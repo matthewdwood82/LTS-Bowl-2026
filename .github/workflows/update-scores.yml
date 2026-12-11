@@ -39,6 +39,10 @@ jobs:
         shell: Rscript {0}
         run: source("tests/test-eliminator.R")
 
+      - name: Check Playoff Results
+        shell: Rscript {0}
+        run: source("tests/test-playoffs.R")
+
       - name: Run Score Updates
         shell: Rscript {0}
         run: source("R/get_scores.R")
