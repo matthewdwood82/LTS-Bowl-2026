@@ -7,7 +7,10 @@ expect_error <- function(expr, pattern) {
   stopifnot(inherits(error, "error"), grepl(pattern, conditionMessage(error)))
 }
 
-cuts <- c(rep(3L, 14), 2L, 2L, 1L)
+cuts <- local({
+  source("R/config.R", local = TRUE)
+  survival_eliminations
+})
 scores <- expand.grid(
   week = 1:18, franchise_id = as.character(1:12), league = paste0("L", 1:4),
   stringsAsFactors = FALSE
@@ -24,6 +27,8 @@ full <- get_survival_tables(scores, cuts, 18)
 stopifnot(
   identical(as.integer(table(full$survived$`Survival Week`)), 48L - cumsum(cuts)),
   identical(as.integer(table(full$eliminated$`Eliminated Week`)), cuts),
+  identical(as.integer(table(full$survived$`Survival Week`))[15:17], c(3L, 2L, 1L)),
+  identical(as.integer(table(full$eliminated$`Eliminated Week`))[15:17], c(3L, 1L, 1L)),
   nrow(full$eliminated) == 47L,
   !anyDuplicated(full$eliminated[c("League", "Owner")]),
   sum(full$survived$`Survival Week` == 17) == 1L,

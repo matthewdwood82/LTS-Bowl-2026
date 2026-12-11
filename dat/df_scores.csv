@@ -1,625 +1,673 @@
 league,week,franchise_id,franchise_score,opponent_id,opponent_score,result,diff_score,diff_rank,total_score,total_rank,franchise_name,user_name,franchise_name_opponent,user_name_opponent
-LTS Bowl - L1,1,1,185.96,7,176.9,W,9.060000000000002,230,362.86,23,Weagle85,Weagle85,ctjoumas,ctjoumas
-LTS Bowl - L1,1,2,183.65,9,147.02,W,36.629999999999995,116,330.67,66,Lol,fromcutstobytes,Fozberry64,Fozberry64
-LTS Bowl - L1,1,3,216.36,8,147.39,W,68.97000000000003,34,363.75,21,Mr. High Tea,OhShagHennessy,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,1,4,146.17,10,151.08,L,4.910000000000025,255,297.25,155,fantasyscott,fantasyscott,Not Sure,bartonscott84
-LTS Bowl - L1,1,5,152.26,6,150.87,W,1.3899999999999864,273,303.13,139,Chillin Like a McMillan,Klabbertrap,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,1,6,150.87,5,152.26,L,1.3899999999999864,273,303.13,139,Horsey Sauce,FeelingDangerouz,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,1,7,176.9,1,185.96,L,9.060000000000002,230,362.86,23,ctjoumas,ctjoumas,Weagle85,Weagle85
-LTS Bowl - L1,1,8,147.39,3,216.36,L,68.97000000000003,34,363.75,21,Becoming an LTS Bowl Bro,arthurdantas,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,1,9,147.02,2,183.65,L,36.629999999999995,116,330.67,66,Fozberry64,Fozberry64,Lol,fromcutstobytes
-LTS Bowl - L1,1,10,151.08,4,146.17,W,4.910000000000025,255,297.25,155,Not Sure,bartonscott84,fantasyscott,fantasyscott
-LTS Bowl - L1,1,11,179.26,12,158.8,W,20.45999999999998,173,338.06,49,Not Great Bob,tommcg17,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,1,12,158.8,11,179.26,L,20.45999999999998,173,338.06,49,Bad Faith Bad Fantasy,cptbeefalo,Not Great Bob,tommcg17
-LTS Bowl - L1,2,1,137.06,9,154.24,L,17.180000000000007,187,291.3,170,Weagle85,Weagle85,Fozberry64,Fozberry64
-LTS Bowl - L1,2,2,162.06,3,135.75,W,26.310000000000002,149,297.81,151,Lol,fromcutstobytes,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,2,3,135.75,2,162.06,L,26.310000000000002,149,297.81,151,Mr. High Tea,OhShagHennessy,Lol,fromcutstobytes
-LTS Bowl - L1,2,4,175.58,12,136.25,W,39.33000000000001,111,311.83000000000004,118,fantasyscott,fantasyscott,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,2,5,122.07,7,174.33,L,52.26000000000002,73,296.4,159,Chillin Like a McMillan,Klabbertrap,ctjoumas,ctjoumas
-LTS Bowl - L1,2,6,197.12,10,151.46,W,45.66,87,348.58000000000004,39,Horsey Sauce,FeelingDangerouz,Not Sure,bartonscott84
-LTS Bowl - L1,2,7,174.33,5,122.07,W,52.26000000000002,73,296.4,159,ctjoumas,ctjoumas,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,2,8,131.52,11,136.93,L,5.409999999999997,249,268.45000000000005,223,Becoming an LTS Bowl Bro,arthurdantas,Not Great Bob,tommcg17
-LTS Bowl - L1,2,9,154.24,1,137.06,W,17.180000000000007,187,291.3,170,Fozberry64,Fozberry64,Weagle85,Weagle85
-LTS Bowl - L1,2,10,151.46,6,197.12,L,45.66,87,348.58000000000004,39,Not Sure,bartonscott84,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,2,11,136.93,8,131.52,W,5.409999999999997,249,268.45000000000005,223,Not Great Bob,tommcg17,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,2,12,136.25,4,175.58,L,39.33000000000001,111,311.83000000000004,118,Bad Faith Bad Fantasy,cptbeefalo,fantasyscott,fantasyscott
-LTS Bowl - L1,3,1,125.04,3,200.15,L,75.11,22,325.19,82,Weagle85,Weagle85,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,3,2,150.91,11,157.78,L,6.8700000000000045,244,308.69,126,Lol,fromcutstobytes,Not Great Bob,tommcg17
-LTS Bowl - L1,3,3,200.15,1,125.04,W,75.11,22,325.19,82,Mr. High Tea,OhShagHennessy,Weagle85,Weagle85
-LTS Bowl - L1,3,4,162.36,6,190.55,L,28.189999999999998,142,352.91,35,fantasyscott,fantasyscott,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,3,5,150.07,9,150.24,L,0.17000000000001592,287,300.31,143,Chillin Like a McMillan,Klabbertrap,Fozberry64,Fozberry64
-LTS Bowl - L1,3,6,190.55,4,162.36,W,28.189999999999998,142,352.91,35,Horsey Sauce,FeelingDangerouz,fantasyscott,fantasyscott
-LTS Bowl - L1,3,7,196.31,10,140.28,W,56.03,65,336.59000000000003,53,ctjoumas,ctjoumas,Not Sure,bartonscott84
-LTS Bowl - L1,3,8,99.28,12,155.48,L,56.19999999999999,64,254.76,257,Becoming an LTS Bowl Bro,arthurdantas,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,3,9,150.24,5,150.07,W,0.17000000000001592,287,300.31,143,Fozberry64,Fozberry64,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,3,10,140.28,7,196.31,L,56.03,65,336.59000000000003,53,Not Sure,bartonscott84,ctjoumas,ctjoumas
-LTS Bowl - L1,3,11,157.78,2,150.91,W,6.8700000000000045,244,308.69,126,Not Great Bob,tommcg17,Lol,fromcutstobytes
-LTS Bowl - L1,3,12,155.48,8,99.28,W,56.19999999999999,64,254.76,257,Bad Faith Bad Fantasy,cptbeefalo,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,4,1,132.67,11,180.99,L,48.32000000000002,82,313.65999999999997,115,Weagle85,Weagle85,Not Great Bob,tommcg17
-LTS Bowl - L1,4,2,131.92,8,191.14,L,59.22,61,323.05999999999995,86,Lol,fromcutstobytes,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,4,3,120.67,5,183.48,L,62.80999999999999,50,304.15,136,Mr. High Tea,OhShagHennessy,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,4,4,120.02,7,162.41,L,42.39,104,282.43,193,fantasyscott,fantasyscott,ctjoumas,ctjoumas
-LTS Bowl - L1,4,5,183.48,3,120.67,W,62.80999999999999,50,304.15,136,Chillin Like a McMillan,Klabbertrap,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,4,6,146.9,12,148.26,L,1.3599999999999852,274,295.15999999999997,161,Horsey Sauce,FeelingDangerouz,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,4,7,162.41,4,120.02,W,42.39,104,282.43,193,ctjoumas,ctjoumas,fantasyscott,fantasyscott
-LTS Bowl - L1,4,8,191.14,2,131.92,W,59.22,61,323.05999999999995,86,Becoming an LTS Bowl Bro,arthurdantas,Lol,fromcutstobytes
-LTS Bowl - L1,4,9,189.4,10,203.78,L,14.379999999999995,202,393.18,3,Fozberry64,Fozberry64,Not Sure,bartonscott84
-LTS Bowl - L1,4,10,203.78,9,189.4,W,14.379999999999995,202,393.18,3,Not Sure,bartonscott84,Fozberry64,Fozberry64
-LTS Bowl - L1,4,11,180.99,1,132.67,W,48.32000000000002,82,313.65999999999997,115,Not Great Bob,tommcg17,Weagle85,Weagle85
-LTS Bowl - L1,4,12,148.26,6,146.9,W,1.3599999999999852,274,295.15999999999997,161,Bad Faith Bad Fantasy,cptbeefalo,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,5,1,151.93,8,126.07,W,25.860000000000014,151,278,200,Weagle85,Weagle85,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,5,2,125.23,12,141.65,L,16.42,192,266.88,228,Lol,fromcutstobytes,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,5,3,180.46,10,164.62,W,15.840000000000003,196,345.08000000000004,40,Mr. High Tea,OhShagHennessy,Not Sure,bartonscott84
-LTS Bowl - L1,5,4,185.17,9,183.49,W,1.6799999999999784,272,368.65999999999997,12,fantasyscott,fantasyscott,Fozberry64,Fozberry64
-LTS Bowl - L1,5,5,161.37,11,138.48,W,22.890000000000015,159,299.85,145,Chillin Like a McMillan,Klabbertrap,Not Great Bob,tommcg17
-LTS Bowl - L1,5,6,184.59,7,121.19,W,63.400000000000006,47,305.78,133,Horsey Sauce,FeelingDangerouz,ctjoumas,ctjoumas
-LTS Bowl - L1,5,7,121.19,6,184.59,L,63.400000000000006,47,305.78,133,ctjoumas,ctjoumas,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,5,8,126.07,1,151.93,L,25.860000000000014,151,278,200,Becoming an LTS Bowl Bro,arthurdantas,Weagle85,Weagle85
-LTS Bowl - L1,5,9,183.49,4,185.17,L,1.6799999999999784,272,368.65999999999997,12,Fozberry64,Fozberry64,fantasyscott,fantasyscott
-LTS Bowl - L1,5,10,164.62,3,180.46,L,15.840000000000003,196,345.08000000000004,40,Not Sure,bartonscott84,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,5,11,138.48,5,161.37,L,22.890000000000015,159,299.85,145,Not Great Bob,tommcg17,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,5,12,141.65,2,125.23,W,16.42,192,266.88,228,Bad Faith Bad Fantasy,cptbeefalo,Lol,fromcutstobytes
-LTS Bowl - L1,6,1,126.89,2,134,L,7.109999999999999,243,260.89,241,Weagle85,Weagle85,Lol,fromcutstobytes
-LTS Bowl - L1,6,2,134,1,126.89,W,7.109999999999999,243,260.89,241,Lol,fromcutstobytes,Weagle85,Weagle85
-LTS Bowl - L1,6,3,128.61,4,102.1,W,26.51000000000002,147,230.71,282,Mr. High Tea,OhShagHennessy,fantasyscott,fantasyscott
-LTS Bowl - L1,6,4,102.1,3,128.61,L,26.51000000000002,147,230.71,282,fantasyscott,fantasyscott,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,6,5,143.96,8,111.9,W,32.06,133,255.86,253,Chillin Like a McMillan,Klabbertrap,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,6,6,153.97,9,143.53,W,10.439999999999998,226,297.5,153,Horsey Sauce,FeelingDangerouz,Fozberry64,Fozberry64
-LTS Bowl - L1,6,7,132.38,12,127.43,W,4.949999999999989,254,259.81,243,ctjoumas,ctjoumas,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,6,8,111.9,5,143.96,L,32.06,133,255.86,253,Becoming an LTS Bowl Bro,arthurdantas,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,6,9,143.53,6,153.97,L,10.439999999999998,226,297.5,153,Fozberry64,Fozberry64,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,6,10,138.91,11,192.53,L,53.620000000000005,69,331.44,63,Not Sure,bartonscott84,Not Great Bob,tommcg17
-LTS Bowl - L1,6,11,192.53,10,138.91,W,53.620000000000005,69,331.44,63,Not Great Bob,tommcg17,Not Sure,bartonscott84
-LTS Bowl - L1,6,12,127.43,7,132.38,L,4.949999999999989,254,259.81,243,Bad Faith Bad Fantasy,cptbeefalo,ctjoumas,ctjoumas
-LTS Bowl - L1,7,1,139.9,12,122.98,W,16.92,188,262.88,237,Weagle85,Weagle85,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,7,2,109.99,5,160.34,L,50.35000000000001,77,270.33,219,Lol,fromcutstobytes,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,7,3,132.39,6,158.43,L,26.04000000000002,150,290.82,175,Mr. High Tea,OhShagHennessy,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,7,4,193.55,11,207.15,L,13.599999999999994,205,400.70000000000005,1,fantasyscott,fantasyscott,Not Great Bob,tommcg17
-LTS Bowl - L1,7,5,160.34,2,109.99,W,50.35000000000001,77,270.33,219,Chillin Like a McMillan,Klabbertrap,Lol,fromcutstobytes
-LTS Bowl - L1,7,6,158.43,3,132.39,W,26.04000000000002,150,290.82,175,Horsey Sauce,FeelingDangerouz,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,7,7,142.4,9,183.79,L,41.389999999999986,107,326.19,78,ctjoumas,ctjoumas,Fozberry64,Fozberry64
-LTS Bowl - L1,7,8,169.64,10,162.49,W,7.149999999999977,241,332.13,60,Becoming an LTS Bowl Bro,arthurdantas,Not Sure,bartonscott84
-LTS Bowl - L1,7,9,183.79,7,142.4,W,41.389999999999986,107,326.19,78,Fozberry64,Fozberry64,ctjoumas,ctjoumas
-LTS Bowl - L1,7,10,162.49,8,169.64,L,7.149999999999977,241,332.13,60,Not Sure,bartonscott84,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,7,11,207.15,4,193.55,W,13.599999999999994,205,400.70000000000005,1,Not Great Bob,tommcg17,fantasyscott,fantasyscott
-LTS Bowl - L1,7,12,122.98,1,139.9,L,16.92,188,262.88,237,Bad Faith Bad Fantasy,cptbeefalo,Weagle85,Weagle85
-LTS Bowl - L1,8,1,116.26,5,132.74,L,16.480000000000004,191,249,263,Weagle85,Weagle85,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,8,2,156.13,10,138.62,W,17.50999999999999,186,294.75,163,Lol,fromcutstobytes,Not Sure,bartonscott84
-LTS Bowl - L1,8,3,183.12,7,128.02,W,55.099999999999994,68,311.14,119,Mr. High Tea,OhShagHennessy,ctjoumas,ctjoumas
-LTS Bowl - L1,8,4,165.35,8,173.66,L,8.310000000000002,233,339.01,46,fantasyscott,fantasyscott,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,8,5,132.74,1,116.26,W,16.480000000000004,191,249,263,Chillin Like a McMillan,Klabbertrap,Weagle85,Weagle85
-LTS Bowl - L1,8,6,157.13,11,168.75,L,11.620000000000005,216,325.88,80,Horsey Sauce,FeelingDangerouz,Not Great Bob,tommcg17
-LTS Bowl - L1,8,7,128.02,3,183.12,L,55.099999999999994,68,311.14,119,ctjoumas,ctjoumas,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,8,8,173.66,4,165.35,W,8.310000000000002,233,339.01,46,Becoming an LTS Bowl Bro,arthurdantas,fantasyscott,fantasyscott
-LTS Bowl - L1,8,9,106.32,12,150.02,L,43.70000000000002,98,256.34000000000003,252,Fozberry64,Fozberry64,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,8,10,138.62,2,156.13,L,17.50999999999999,186,294.75,163,Not Sure,bartonscott84,Lol,fromcutstobytes
-LTS Bowl - L1,8,11,168.75,6,157.13,W,11.620000000000005,216,325.88,80,Not Great Bob,tommcg17,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,8,12,150.02,9,106.32,W,43.70000000000002,98,256.34000000000003,252,Bad Faith Bad Fantasy,cptbeefalo,Fozberry64,Fozberry64
-LTS Bowl - L1,9,1,99.14,10,172.68,L,73.54,25,271.82,214,Weagle85,Weagle85,Not Sure,bartonscott84
-LTS Bowl - L1,9,2,172.96,4,143.4,W,29.560000000000002,140,316.36,102,Lol,fromcutstobytes,fantasyscott,fantasyscott
-LTS Bowl - L1,9,3,111.83,9,129.57,L,17.739999999999995,185,241.39999999999998,273,Mr. High Tea,OhShagHennessy,Fozberry64,Fozberry64
-LTS Bowl - L1,9,4,143.4,2,172.96,L,29.560000000000002,140,316.36,102,fantasyscott,fantasyscott,Lol,fromcutstobytes
-LTS Bowl - L1,9,5,140.59,12,145.06,L,4.469999999999999,260,285.65,186,Chillin Like a McMillan,Klabbertrap,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,9,6,157.23,8,123.75,W,33.47999999999999,128,280.98,195,Horsey Sauce,FeelingDangerouz,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,9,7,135.1,11,129.11,W,5.989999999999981,248,264.21000000000004,234,ctjoumas,ctjoumas,Not Great Bob,tommcg17
-LTS Bowl - L1,9,8,123.75,6,157.23,L,33.47999999999999,128,280.98,195,Becoming an LTS Bowl Bro,arthurdantas,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,9,9,129.57,3,111.83,W,17.739999999999995,185,241.39999999999998,273,Fozberry64,Fozberry64,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,9,10,172.68,1,99.14,W,73.54,25,271.82,214,Not Sure,bartonscott84,Weagle85,Weagle85
-LTS Bowl - L1,9,11,129.11,7,135.1,L,5.989999999999981,248,264.21000000000004,234,Not Great Bob,tommcg17,ctjoumas,ctjoumas
-LTS Bowl - L1,9,12,145.06,5,140.59,W,4.469999999999999,260,285.65,186,Bad Faith Bad Fantasy,cptbeefalo,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,10,1,117.17,4,147.17,L,29.999999999999986,138,264.34,233,Weagle85,Weagle85,fantasyscott,fantasyscott
-LTS Bowl - L1,10,2,129.48,6,191.72,L,62.24000000000001,53,321.2,89,Lol,fromcutstobytes,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,10,3,165.14,12,165.33,L,0.19000000000002615,286,330.47,67,Mr. High Tea,OhShagHennessy,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,10,4,147.17,1,117.17,W,29.999999999999986,138,264.34,233,fantasyscott,fantasyscott,Weagle85,Weagle85
-LTS Bowl - L1,10,5,161.12,10,177.37,L,16.25,193,338.49,47,Chillin Like a McMillan,Klabbertrap,Not Sure,bartonscott84
-LTS Bowl - L1,10,6,191.72,2,129.48,W,62.24000000000001,53,321.2,89,Horsey Sauce,FeelingDangerouz,Lol,fromcutstobytes
-LTS Bowl - L1,10,7,172.88,8,89.47,W,83.41,14,262.35,238,ctjoumas,ctjoumas,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,10,8,89.47,7,172.88,L,83.41,14,262.35,238,Becoming an LTS Bowl Bro,arthurdantas,ctjoumas,ctjoumas
-LTS Bowl - L1,10,9,179.68,11,149.71,W,29.97,139,329.39,71,Fozberry64,Fozberry64,Not Great Bob,tommcg17
-LTS Bowl - L1,10,10,177.37,5,161.12,W,16.25,193,338.49,47,Not Sure,bartonscott84,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,10,11,149.71,9,179.68,L,29.97,139,329.39,71,Not Great Bob,tommcg17,Fozberry64,Fozberry64
-LTS Bowl - L1,10,12,165.33,3,165.14,W,0.19000000000002615,286,330.47,67,Bad Faith Bad Fantasy,cptbeefalo,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,11,1,130.67,6,158.01,L,27.340000000000003,145,288.67999999999995,180,Weagle85,Weagle85,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,11,2,123.48,7,115.52,W,7.960000000000008,235,239,277,Lol,fromcutstobytes,ctjoumas,ctjoumas
-LTS Bowl - L1,11,3,175.55,11,161.09,W,14.460000000000008,201,336.64,52,Mr. High Tea,OhShagHennessy,Not Great Bob,tommcg17
-LTS Bowl - L1,11,4,111.05,5,130.36,L,19.310000000000016,178,241.41000000000003,272,fantasyscott,fantasyscott,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,11,5,130.36,4,111.05,W,19.310000000000016,178,241.41000000000003,272,Chillin Like a McMillan,Klabbertrap,fantasyscott,fantasyscott
-LTS Bowl - L1,11,6,158.01,1,130.67,W,27.340000000000003,145,288.67999999999995,180,Horsey Sauce,FeelingDangerouz,Weagle85,Weagle85
-LTS Bowl - L1,11,7,115.52,2,123.48,L,7.960000000000008,235,239,277,ctjoumas,ctjoumas,Lol,fromcutstobytes
-LTS Bowl - L1,11,8,136.26,9,131.47,W,4.789999999999992,257,267.73,226,Becoming an LTS Bowl Bro,arthurdantas,Fozberry64,Fozberry64
-LTS Bowl - L1,11,9,131.47,8,136.26,L,4.789999999999992,257,267.73,226,Fozberry64,Fozberry64,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,11,10,149.58,12,150.31,L,0.7299999999999898,279,299.89,144,Not Sure,bartonscott84,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,11,11,161.09,3,175.55,L,14.460000000000008,201,336.64,52,Not Great Bob,tommcg17,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,11,12,150.31,10,149.58,W,0.7299999999999898,279,299.89,144,Bad Faith Bad Fantasy,cptbeefalo,Not Sure,bartonscott84
-LTS Bowl - L1,12,1,115.67,7,179.71,L,64.04,41,295.38,160,Weagle85,Weagle85,ctjoumas,ctjoumas
-LTS Bowl - L1,12,2,107.66,9,158.08,L,50.420000000000016,76,265.74,230,Lol,fromcutstobytes,Fozberry64,Fozberry64
-LTS Bowl - L1,12,3,196.41,8,104.72,W,91.69,9,301.13,142,Mr. High Tea,OhShagHennessy,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,12,4,195.03,10,167.31,W,27.72,143,362.34000000000003,25,fantasyscott,fantasyscott,Not Sure,bartonscott84
-LTS Bowl - L1,12,5,160.49,6,169.19,L,8.699999999999989,232,329.68,70,Chillin Like a McMillan,Klabbertrap,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,12,6,169.19,5,160.49,W,8.699999999999989,232,329.68,70,Horsey Sauce,FeelingDangerouz,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,12,7,179.71,1,115.67,W,64.04,41,295.38,160,ctjoumas,ctjoumas,Weagle85,Weagle85
-LTS Bowl - L1,12,8,104.72,3,196.41,L,91.69,9,301.13,142,Becoming an LTS Bowl Bro,arthurdantas,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,12,9,158.08,2,107.66,W,50.420000000000016,76,265.74,230,Fozberry64,Fozberry64,Lol,fromcutstobytes
-LTS Bowl - L1,12,10,167.31,4,195.03,L,27.72,143,362.34000000000003,25,Not Sure,bartonscott84,fantasyscott,fantasyscott
-LTS Bowl - L1,12,11,183.82,12,113.52,W,70.3,30,297.34,154,Not Great Bob,tommcg17,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,12,12,113.52,11,183.82,L,70.3,30,297.34,154,Bad Faith Bad Fantasy,cptbeefalo,Not Great Bob,tommcg17
-LTS Bowl - L1,13,1,0,9,0,NA,0,289,0,289,Weagle85,Weagle85,Fozberry64,Fozberry64
-LTS Bowl - L1,13,2,0,3,0,NA,0,289,0,289,Lol,fromcutstobytes,Mr. High Tea,OhShagHennessy
-LTS Bowl - L1,13,3,0,2,0,NA,0,289,0,289,Mr. High Tea,OhShagHennessy,Lol,fromcutstobytes
-LTS Bowl - L1,13,4,0,12,0,NA,0,289,0,289,fantasyscott,fantasyscott,Bad Faith Bad Fantasy,cptbeefalo
-LTS Bowl - L1,13,5,0,7,0,NA,0,289,0,289,Chillin Like a McMillan,Klabbertrap,ctjoumas,ctjoumas
-LTS Bowl - L1,13,6,0,10,0,NA,0,289,0,289,Horsey Sauce,FeelingDangerouz,Not Sure,bartonscott84
-LTS Bowl - L1,13,7,0,5,0,NA,0,289,0,289,ctjoumas,ctjoumas,Chillin Like a McMillan,Klabbertrap
-LTS Bowl - L1,13,8,0,11,0,NA,0,289,0,289,Becoming an LTS Bowl Bro,arthurdantas,Not Great Bob,tommcg17
-LTS Bowl - L1,13,9,0,1,0,NA,0,289,0,289,Fozberry64,Fozberry64,Weagle85,Weagle85
-LTS Bowl - L1,13,10,0,6,0,NA,0,289,0,289,Not Sure,bartonscott84,Horsey Sauce,FeelingDangerouz
-LTS Bowl - L1,13,11,0,8,0,NA,0,289,0,289,Not Great Bob,tommcg17,Becoming an LTS Bowl Bro,arthurdantas
-LTS Bowl - L1,13,12,0,4,0,NA,0,289,0,289,Bad Faith Bad Fantasy,cptbeefalo,fantasyscott,fantasyscott
-LTS Bowl - L2,1,1,176.21,2,191.47,L,15.259999999999991,197,367.68,15,Vandelay Industries,DGo81,Natanab,Natanab
-LTS Bowl - L2,1,2,191.47,1,176.21,W,15.259999999999991,197,367.68,15,Natanab,Natanab,Vandelay Industries,DGo81
-LTS Bowl - L2,1,3,130.42,5,203.77,L,73.35000000000002,26,334.19,57,Randomizer Intern Program,matthewdwood82,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,1,4,173.83,7,158.97,W,14.860000000000014,198,332.8,59,"Your Mother, Actually….",DrWraith84,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,1,5,203.77,3,130.42,W,73.35000000000002,26,334.19,57,The Huge Mistaeks,RipSlabcheek,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,1,6,155.68,10,110.69,W,44.99000000000001,93,266.37,229,aspires,aspires,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,1,7,158.97,4,173.83,L,14.860000000000014,198,332.8,59,AJ's Animals ,TheManSoNice,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,1,8,134.76,9,190.25,L,55.49000000000001,67,325.01,83,All roads,stephensear,Crotch Crickets,jojodancer35
-LTS Bowl - L2,1,9,190.25,8,134.76,W,55.49000000000001,67,325.01,83,Crotch Crickets,jojodancer35,All roads,stephensear
-LTS Bowl - L2,1,10,110.69,6,155.68,L,44.99000000000001,93,266.37,229,DeadEndFriends,DeadEndFriends,aspires,aspires
-LTS Bowl - L2,1,11,158.14,12,162.3,L,4.160000000000025,263,320.44,90,Dr. Poop Show,Napper,Byronchenko,Byronchenko
-LTS Bowl - L2,1,12,162.3,11,158.14,W,4.160000000000025,263,320.44,90,Byronchenko,Byronchenko,Dr. Poop Show,Napper
-LTS Bowl - L2,2,1,154.1,12,150.59,W,3.509999999999991,264,304.69,135,Vandelay Industries,DGo81,Byronchenko,Byronchenko
-LTS Bowl - L2,2,2,159.5,5,140.29,W,19.210000000000008,179,299.78999999999996,146,Natanab,Natanab,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,2,3,153.65,4,154.9,L,1.25,275,308.55,127,Randomizer Intern Program,matthewdwood82,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,2,4,154.9,3,153.65,W,1.25,275,308.55,127,"Your Mother, Actually….",DrWraith84,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,2,5,140.29,2,159.5,L,19.210000000000008,179,299.78999999999996,146,The Huge Mistaeks,RipSlabcheek,Natanab,Natanab
-LTS Bowl - L2,2,6,161.69,11,140.84,W,20.849999999999994,169,302.53,140,aspires,aspires,Dr. Poop Show,Napper
-LTS Bowl - L2,2,7,114.73,9,153.89,L,39.15999999999998,112,268.62,222,AJ's Animals ,TheManSoNice,Crotch Crickets,jojodancer35
-LTS Bowl - L2,2,8,148.25,10,183.06,L,34.81,122,331.31,64,All roads,stephensear,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,2,9,153.89,7,114.73,W,39.15999999999998,112,268.62,222,Crotch Crickets,jojodancer35,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,2,10,183.06,8,148.25,W,34.81,122,331.31,64,DeadEndFriends,DeadEndFriends,All roads,stephensear
-LTS Bowl - L2,2,11,140.84,6,161.69,L,20.849999999999994,169,302.53,140,Dr. Poop Show,Napper,aspires,aspires
-LTS Bowl - L2,2,12,150.59,1,154.1,L,3.509999999999991,264,304.69,135,Byronchenko,Byronchenko,Vandelay Industries,DGo81
-LTS Bowl - L2,3,1,140.03,6,137.61,W,2.4199999999999875,270,277.64,201,Vandelay Industries,DGo81,aspires,aspires
-LTS Bowl - L2,3,2,166.16,12,149.38,W,16.78,189,315.53999999999996,108,Natanab,Natanab,Byronchenko,Byronchenko
-LTS Bowl - L2,3,3,138.6,9,174.02,L,35.420000000000016,120,312.62,117,Randomizer Intern Program,matthewdwood82,Crotch Crickets,jojodancer35
-LTS Bowl - L2,3,4,159.86,5,167.1,L,7.239999999999981,239,326.96000000000004,76,"Your Mother, Actually….",DrWraith84,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,3,5,167.1,4,159.86,W,7.239999999999981,239,326.96000000000004,76,The Huge Mistaeks,RipSlabcheek,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,3,6,137.61,1,140.03,L,2.4199999999999875,270,277.64,201,aspires,aspires,Vandelay Industries,DGo81
-LTS Bowl - L2,3,7,161.12,10,206.22,L,45.099999999999994,91,367.34000000000003,16,AJ's Animals ,TheManSoNice,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,3,8,186.92,11,155.34,W,31.579999999999984,134,342.26,42,All roads,stephensear,Dr. Poop Show,Napper
-LTS Bowl - L2,3,9,174.02,3,138.6,W,35.420000000000016,120,312.62,117,Crotch Crickets,jojodancer35,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,3,10,206.22,7,161.12,W,45.099999999999994,91,367.34000000000003,16,DeadEndFriends,DeadEndFriends,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,3,11,155.34,8,186.92,L,31.579999999999984,134,342.26,42,Dr. Poop Show,Napper,All roads,stephensear
-LTS Bowl - L2,3,12,149.38,2,166.16,L,16.78,189,315.53999999999996,108,Byronchenko,Byronchenko,Natanab,Natanab
-LTS Bowl - L2,4,1,179.06,8,186.79,L,7.72999999999999,238,365.85,18,Vandelay Industries,DGo81,All roads,stephensear
-LTS Bowl - L2,4,2,189.65,4,120.28,W,69.37,33,309.93,122,Natanab,Natanab,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,4,3,146.03,10,146.56,L,0.5300000000000011,282,292.59000000000003,168,Randomizer Intern Program,matthewdwood82,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,4,4,120.28,2,189.65,L,69.37,33,309.93,122,"Your Mother, Actually….",DrWraith84,Natanab,Natanab
-LTS Bowl - L2,4,5,129.41,9,163.02,L,33.610000000000014,126,292.43,169,The Huge Mistaeks,RipSlabcheek,Crotch Crickets,jojodancer35
-LTS Bowl - L2,4,6,129.97,12,180.79,L,50.81999999999999,75,310.76,121,aspires,aspires,Byronchenko,Byronchenko
-LTS Bowl - L2,4,7,184.55,11,131.77,W,52.78,71,316.32000000000005,103,AJ's Animals ,TheManSoNice,Dr. Poop Show,Napper
-LTS Bowl - L2,4,8,186.79,1,179.06,W,7.72999999999999,238,365.85,18,All roads,stephensear,Vandelay Industries,DGo81
-LTS Bowl - L2,4,9,163.02,5,129.41,W,33.610000000000014,126,292.43,169,Crotch Crickets,jojodancer35,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,4,10,146.56,3,146.03,W,0.5300000000000011,282,292.59000000000003,168,DeadEndFriends,DeadEndFriends,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,4,11,131.77,7,184.55,L,52.78,71,316.32000000000005,103,Dr. Poop Show,Napper,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,4,12,180.79,6,129.97,W,50.81999999999999,75,310.76,121,Byronchenko,Byronchenko,aspires,aspires
-LTS Bowl - L2,5,1,88.42,7,185.89,L,97.46999999999998,7,274.31,206,Vandelay Industries,DGo81,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,5,2,115.25,6,117.72,L,2.469999999999999,269,232.97,281,Natanab,Natanab,aspires,aspires
-LTS Bowl - L2,5,3,135.94,11,218.89,L,82.94999999999999,15,354.83,32,Randomizer Intern Program,matthewdwood82,Dr. Poop Show,Napper
-LTS Bowl - L2,5,4,171.18,9,102.75,W,68.43,36,273.93,208,"Your Mother, Actually….",DrWraith84,Crotch Crickets,jojodancer35
-LTS Bowl - L2,5,5,199.1,10,167.54,W,31.560000000000002,135,366.64,17,The Huge Mistaeks,RipSlabcheek,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,5,6,117.72,2,115.25,W,2.469999999999999,269,232.97,281,aspires,aspires,Natanab,Natanab
-LTS Bowl - L2,5,7,185.89,1,88.42,W,97.46999999999998,7,274.31,206,AJ's Animals ,TheManSoNice,Vandelay Industries,DGo81
-LTS Bowl - L2,5,8,173.45,12,192.36,L,18.910000000000025,182,365.81,19,All roads,stephensear,Byronchenko,Byronchenko
-LTS Bowl - L2,5,9,102.75,4,171.18,L,68.43,36,273.93,208,Crotch Crickets,jojodancer35,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,5,10,167.54,5,199.1,L,31.560000000000002,135,366.64,17,DeadEndFriends,DeadEndFriends,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,5,11,218.89,3,135.94,W,82.94999999999999,15,354.83,32,Dr. Poop Show,Napper,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,5,12,192.36,8,173.45,W,18.910000000000025,182,365.81,19,Byronchenko,Byronchenko,All roads,stephensear
-LTS Bowl - L2,6,1,155.01,3,116.76,W,38.249999999999986,113,271.77,215,Vandelay Industries,DGo81,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,6,2,160.25,9,159.18,W,1.0699999999999932,277,319.43,95,Natanab,Natanab,Crotch Crickets,jojodancer35
-LTS Bowl - L2,6,3,116.76,1,155.01,L,38.249999999999986,113,271.77,215,Randomizer Intern Program,matthewdwood82,Vandelay Industries,DGo81
-LTS Bowl - L2,6,4,132.46,10,147.04,L,14.579999999999984,199,279.5,197,"Your Mother, Actually….",DrWraith84,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,6,5,150.54,11,117.22,W,33.31999999999999,129,267.76,225,The Huge Mistaeks,RipSlabcheek,Dr. Poop Show,Napper
-LTS Bowl - L2,6,6,99.35,8,141.94,L,42.59,102,241.29,274,aspires,aspires,All roads,stephensear
-LTS Bowl - L2,6,7,116.75,12,176.91,L,60.16,56,293.65999999999997,166,AJ's Animals ,TheManSoNice,Byronchenko,Byronchenko
-LTS Bowl - L2,6,8,141.94,6,99.35,W,42.59,102,241.29,274,All roads,stephensear,aspires,aspires
-LTS Bowl - L2,6,9,159.18,2,160.25,L,1.0699999999999932,277,319.43,95,Crotch Crickets,jojodancer35,Natanab,Natanab
-LTS Bowl - L2,6,10,147.04,4,132.46,W,14.579999999999984,199,279.5,197,DeadEndFriends,DeadEndFriends,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,6,11,117.22,5,150.54,L,33.31999999999999,129,267.76,225,Dr. Poop Show,Napper,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,6,12,176.91,7,116.75,W,60.16,56,293.65999999999997,166,Byronchenko,Byronchenko,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,7,1,119.44,5,194.27,L,74.83000000000001,23,313.71000000000004,114,Vandelay Industries,DGo81,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,7,2,150.78,8,139.81,W,10.969999999999999,222,290.59000000000003,177,Natanab,Natanab,All roads,stephensear
-LTS Bowl - L2,7,3,90.9,12,202.05,L,111.15,4,292.95000000000005,167,Randomizer Intern Program,matthewdwood82,Byronchenko,Byronchenko
-LTS Bowl - L2,7,4,145.29,11,153.07,L,7.780000000000001,237,298.36,149,"Your Mother, Actually….",DrWraith84,Dr. Poop Show,Napper
-LTS Bowl - L2,7,5,194.27,1,119.44,W,74.83000000000001,23,313.71000000000004,114,The Huge Mistaeks,RipSlabcheek,Vandelay Industries,DGo81
-LTS Bowl - L2,7,6,154.1,7,195.55,L,41.45000000000002,106,349.65,38,aspires,aspires,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,7,7,195.55,6,154.1,W,41.45000000000002,106,349.65,38,AJ's Animals ,TheManSoNice,aspires,aspires
-LTS Bowl - L2,7,8,139.81,2,150.78,L,10.969999999999999,222,290.59000000000003,177,All roads,stephensear,Natanab,Natanab
-LTS Bowl - L2,7,9,169.65,10,146.04,W,23.610000000000014,158,315.69,107,Crotch Crickets,jojodancer35,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,7,10,146.04,9,169.65,L,23.610000000000014,158,315.69,107,DeadEndFriends,DeadEndFriends,Crotch Crickets,jojodancer35
-LTS Bowl - L2,7,11,153.07,4,145.29,W,7.780000000000001,237,298.36,149,Dr. Poop Show,Napper,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,7,12,202.05,3,90.9,W,111.15,4,292.95000000000005,167,Byronchenko,Byronchenko,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,8,1,95.41,4,139.8,L,44.390000000000015,96,235.21,278,Vandelay Industries,DGo81,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,8,2,183,10,148.05,W,34.94999999999999,121,331.05,65,Natanab,Natanab,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,8,3,132.79,6,188.82,L,56.03,65,321.61,88,Randomizer Intern Program,matthewdwood82,aspires,aspires
-LTS Bowl - L2,8,4,139.8,1,95.41,W,44.390000000000015,96,235.21,278,"Your Mother, Actually….",DrWraith84,Vandelay Industries,DGo81
-LTS Bowl - L2,8,5,177.9,12,155.89,W,22.01000000000002,163,333.78999999999996,58,The Huge Mistaeks,RipSlabcheek,Byronchenko,Byronchenko
-LTS Bowl - L2,8,6,188.82,3,132.79,W,56.03,65,321.61,88,aspires,aspires,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,8,7,180.63,8,135.57,W,45.06,92,316.2,104,AJ's Animals ,TheManSoNice,All roads,stephensear
-LTS Bowl - L2,8,8,135.57,7,180.63,L,45.06,92,316.2,104,All roads,stephensear,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,8,9,110.25,11,134.74,L,24.49000000000001,155,244.99,268,Crotch Crickets,jojodancer35,Dr. Poop Show,Napper
-LTS Bowl - L2,8,10,148.05,2,183,L,34.94999999999999,121,331.05,65,DeadEndFriends,DeadEndFriends,Natanab,Natanab
-LTS Bowl - L2,8,11,134.74,9,110.25,W,24.49000000000001,155,244.99,268,Dr. Poop Show,Napper,Crotch Crickets,jojodancer35
-LTS Bowl - L2,8,12,155.89,5,177.9,L,22.01000000000002,163,333.78999999999996,58,Byronchenko,Byronchenko,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,9,1,157.26,9,171.38,L,14.120000000000005,203,328.64,73,Vandelay Industries,DGo81,Crotch Crickets,jojodancer35
-LTS Bowl - L2,9,2,179.95,7,92.83,W,87.11999999999999,11,272.78,211,Natanab,Natanab,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,9,3,117.48,8,136.41,L,18.929999999999993,181,253.89,258,Randomizer Intern Program,matthewdwood82,All roads,stephensear
-LTS Bowl - L2,9,4,164.11,12,149.64,W,14.470000000000027,200,313.75,113,"Your Mother, Actually….",DrWraith84,Byronchenko,Byronchenko
-LTS Bowl - L2,9,5,137.25,6,96.32,W,40.93000000000001,108,233.57,279,The Huge Mistaeks,RipSlabcheek,aspires,aspires
-LTS Bowl - L2,9,6,96.32,5,137.25,L,40.93000000000001,108,233.57,279,aspires,aspires,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,9,7,92.83,2,179.95,L,87.11999999999999,11,272.78,211,AJ's Animals ,TheManSoNice,Natanab,Natanab
-LTS Bowl - L2,9,8,136.41,3,117.48,W,18.929999999999993,181,253.89,258,All roads,stephensear,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,9,9,171.38,1,157.26,W,14.120000000000005,203,328.64,73,Crotch Crickets,jojodancer35,Vandelay Industries,DGo81
-LTS Bowl - L2,9,10,121.27,11,133.81,L,12.540000000000006,211,255.07999999999998,256,DeadEndFriends,DeadEndFriends,Dr. Poop Show,Napper
-LTS Bowl - L2,9,11,133.81,10,121.27,W,12.540000000000006,211,255.07999999999998,256,Dr. Poop Show,Napper,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,9,12,149.64,4,164.11,L,14.470000000000027,200,313.75,113,Byronchenko,Byronchenko,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,10,1,122.48,10,132.77,L,10.290000000000006,228,255.25,255,Vandelay Industries,DGo81,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,10,2,119.83,11,188.41,L,68.58,35,308.24,129,Natanab,Natanab,Dr. Poop Show,Napper
-LTS Bowl - L2,10,3,98.4,7,161.93,L,63.53,46,260.33000000000004,242,Randomizer Intern Program,matthewdwood82,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,10,4,152.33,6,209.7,L,57.369999999999976,63,362.03,26,"Your Mother, Actually….",DrWraith84,aspires,aspires
-LTS Bowl - L2,10,5,194.19,8,131.84,W,62.349999999999994,52,326.03,79,The Huge Mistaeks,RipSlabcheek,All roads,stephensear
-LTS Bowl - L2,10,6,209.7,4,152.33,W,57.369999999999976,63,362.03,26,aspires,aspires,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,10,7,161.93,3,98.4,W,63.53,46,260.33000000000004,242,AJ's Animals ,TheManSoNice,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,10,8,131.84,5,194.19,L,62.349999999999994,52,326.03,79,All roads,stephensear,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,10,9,198.18,12,112.76,W,85.42,12,310.94,120,Crotch Crickets,jojodancer35,Byronchenko,Byronchenko
-LTS Bowl - L2,10,10,132.77,1,122.48,W,10.290000000000006,228,255.25,255,DeadEndFriends,DeadEndFriends,Vandelay Industries,DGo81
-LTS Bowl - L2,10,11,188.41,2,119.83,W,68.58,35,308.24,129,Dr. Poop Show,Napper,Natanab,Natanab
-LTS Bowl - L2,10,12,112.76,9,198.18,L,85.42,12,310.94,120,Byronchenko,Byronchenko,Crotch Crickets,jojodancer35
-LTS Bowl - L2,11,1,109.67,11,169.43,L,59.760000000000005,58,279.1,198,Vandelay Industries,DGo81,Dr. Poop Show,Napper
-LTS Bowl - L2,11,2,137.45,3,90.95,W,46.499999999999986,86,228.39999999999998,283,Natanab,Natanab,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,11,3,90.95,2,137.45,L,46.499999999999986,86,228.39999999999998,283,Randomizer Intern Program,matthewdwood82,Natanab,Natanab
-LTS Bowl - L2,11,4,131.83,8,137.07,L,5.239999999999981,252,268.9,221,"Your Mother, Actually….",DrWraith84,All roads,stephensear
-LTS Bowl - L2,11,5,126.82,7,163.97,L,37.150000000000006,114,290.78999999999996,176,The Huge Mistaeks,RipSlabcheek,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,11,6,161.21,9,147.9,W,13.310000000000002,208,309.11,125,aspires,aspires,Crotch Crickets,jojodancer35
-LTS Bowl - L2,11,7,163.97,5,126.82,W,37.150000000000006,114,290.78999999999996,176,AJ's Animals ,TheManSoNice,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,11,8,137.07,4,131.83,W,5.239999999999981,252,268.9,221,All roads,stephensear,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,11,9,147.9,6,161.21,L,13.310000000000002,208,309.11,125,Crotch Crickets,jojodancer35,aspires,aspires
-LTS Bowl - L2,11,10,146.22,12,191.81,L,45.59,88,338.03,50,DeadEndFriends,DeadEndFriends,Byronchenko,Byronchenko
-LTS Bowl - L2,11,11,169.43,1,109.67,W,59.760000000000005,58,279.1,198,Dr. Poop Show,Napper,Vandelay Industries,DGo81
-LTS Bowl - L2,11,12,191.81,10,146.22,W,45.59,88,338.03,50,Byronchenko,Byronchenko,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,12,1,181.07,2,168.84,W,12.22999999999999,212,349.90999999999997,37,Vandelay Industries,DGo81,Natanab,Natanab
-LTS Bowl - L2,12,2,168.84,1,181.07,L,12.22999999999999,212,349.90999999999997,37,Natanab,Natanab,Vandelay Industries,DGo81
-LTS Bowl - L2,12,3,67.35,5,190.24,L,122.89000000000001,1,257.59000000000003,250,Randomizer Intern Program,matthewdwood82,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,12,4,118.89,7,127.71,L,8.819999999999993,231,246.6,267,"Your Mother, Actually….",DrWraith84,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,12,5,190.24,3,67.35,W,122.89000000000001,1,257.59000000000003,250,The Huge Mistaeks,RipSlabcheek,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,12,6,123.5,10,144.79,L,21.289999999999992,168,268.28999999999996,224,aspires,aspires,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,12,7,127.71,4,118.89,W,8.819999999999993,231,246.6,267,AJ's Animals ,TheManSoNice,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,12,8,164.58,9,213.69,L,49.109999999999985,81,378.27,6,All roads,stephensear,Crotch Crickets,jojodancer35
-LTS Bowl - L2,12,9,213.69,8,164.58,W,49.109999999999985,81,378.27,6,Crotch Crickets,jojodancer35,All roads,stephensear
-LTS Bowl - L2,12,10,144.79,6,123.5,W,21.289999999999992,168,268.28999999999996,224,DeadEndFriends,DeadEndFriends,aspires,aspires
-LTS Bowl - L2,12,11,133.97,12,198.05,L,64.08000000000001,40,332.02,61,Dr. Poop Show,Napper,Byronchenko,Byronchenko
-LTS Bowl - L2,12,12,198.05,11,133.97,W,64.08000000000001,40,332.02,61,Byronchenko,Byronchenko,Dr. Poop Show,Napper
-LTS Bowl - L2,13,1,0,12,0,NA,0,289,0,289,Vandelay Industries,DGo81,Byronchenko,Byronchenko
-LTS Bowl - L2,13,2,0,5,0,NA,0,289,0,289,Natanab,Natanab,The Huge Mistaeks,RipSlabcheek
-LTS Bowl - L2,13,3,0,4,0,NA,0,289,0,289,Randomizer Intern Program,matthewdwood82,"Your Mother, Actually….",DrWraith84
-LTS Bowl - L2,13,4,0,3,0,NA,0,289,0,289,"Your Mother, Actually….",DrWraith84,Randomizer Intern Program,matthewdwood82
-LTS Bowl - L2,13,5,0,2,0,NA,0,289,0,289,The Huge Mistaeks,RipSlabcheek,Natanab,Natanab
-LTS Bowl - L2,13,6,0,11,0,NA,0,289,0,289,aspires,aspires,Dr. Poop Show,Napper
-LTS Bowl - L2,13,7,0,9,0,NA,0,289,0,289,AJ's Animals ,TheManSoNice,Crotch Crickets,jojodancer35
-LTS Bowl - L2,13,8,0,10,0,NA,0,289,0,289,All roads,stephensear,DeadEndFriends,DeadEndFriends
-LTS Bowl - L2,13,9,0,7,0,NA,0,289,0,289,Crotch Crickets,jojodancer35,AJ's Animals ,TheManSoNice
-LTS Bowl - L2,13,10,0,8,0,NA,0,289,0,289,DeadEndFriends,DeadEndFriends,All roads,stephensear
-LTS Bowl - L2,13,11,0,6,0,NA,0,289,0,289,Dr. Poop Show,Napper,aspires,aspires
-LTS Bowl - L2,13,12,0,1,0,NA,0,289,0,289,Byronchenko,Byronchenko,Vandelay Industries,DGo81
-The Only Legitimate LTS Bowl League - L3,1,1,167.63,12,168.01,L,0.37999999999999545,284,335.64,54,johnnysmomskid,johnnysmomskid,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,1,2,175.16,5,161.63,W,13.530000000000001,207,336.78999999999996,51,Speaks Kindly Holds Knife,Deredactyl,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,1,3,153.35,8,160.54,L,7.189999999999998,240,313.89,111,Closet Poopers,coots1185,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,1,4,199.93,6,157.16,W,42.77000000000001,101,357.09000000000003,28,Turd Ferguson,TurdFergusonFF,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,1,5,161.63,2,175.16,L,13.530000000000001,207,336.78999999999996,51,39ers,tripp39,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,1,6,157.16,4,199.93,L,42.77000000000001,101,357.09000000000003,28,The WOKE FAAB,reginaldo,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,1,7,147.11,9,158.51,L,11.399999999999977,217,305.62,134,SycamoreFlynns,SycamoreFlynns,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,1,8,160.54,3,153.35,W,7.189999999999998,240,313.89,111,Egg Chasers,alexewart,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,1,9,158.51,7,147.11,W,11.399999999999977,217,305.62,134,WilhelmTilt,ringular,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,1,10,206.63,11,125.04,W,81.58999999999999,16,331.67,62,SOTBD,SOTBD,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,1,11,125.04,10,206.63,L,81.58999999999999,16,331.67,62,Greenhorns,D3M090,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,1,12,168.01,1,167.63,W,0.37999999999999545,284,335.64,54,caemeron,caemeron,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,2,1,188.11,4,135.57,W,52.54000000000002,72,323.68,84,johnnysmomskid,johnnysmomskid,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,2,2,170.83,10,199.93,L,29.099999999999994,141,370.76,11,Speaks Kindly Holds Knife,Deredactyl,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,2,3,85.52,9,110.11,L,24.590000000000003,154,195.63,288,Closet Poopers,coots1185,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,2,4,135.57,1,188.11,L,52.54000000000002,72,323.68,84,Turd Ferguson,TurdFergusonFF,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,2,5,114.1,12,147.67,L,33.56999999999999,127,261.77,240,39ers,tripp39,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,2,6,183.83,8,123.83,W,60.000000000000014,57,307.66,130,The WOKE FAAB,reginaldo,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,2,7,164.41,11,153.34,W,11.069999999999993,221,317.75,101,SycamoreFlynns,SycamoreFlynns,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,2,8,123.83,6,183.83,L,60.000000000000014,57,307.66,130,Egg Chasers,alexewart,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,2,9,110.11,3,85.52,W,24.590000000000003,154,195.63,288,WilhelmTilt,ringular,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,2,10,199.93,2,170.83,W,29.099999999999994,141,370.76,11,SOTBD,SOTBD,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,2,11,153.34,7,164.41,L,11.069999999999993,221,317.75,101,Greenhorns,D3M090,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,2,12,147.67,5,114.1,W,33.56999999999999,127,261.77,240,caemeron,caemeron,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,3,1,160.37,8,203.25,L,42.879999999999995,100,363.62,22,johnnysmomskid,johnnysmomskid,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,3,2,140.71,7,212.26,L,71.54999999999998,28,352.97,34,Speaks Kindly Holds Knife,Deredactyl,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,3,3,146.63,6,193.24,L,46.610000000000014,85,339.87,45,Closet Poopers,coots1185,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,3,4,124.57,5,98.1,W,26.47,148,222.67,286,Turd Ferguson,TurdFergusonFF,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,3,5,98.1,4,124.57,L,26.47,148,222.67,286,39ers,tripp39,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,3,6,193.24,3,146.63,W,46.610000000000014,85,339.87,45,The WOKE FAAB,reginaldo,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,3,7,212.26,2,140.71,W,71.54999999999998,28,352.97,34,SycamoreFlynns,SycamoreFlynns,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,3,8,203.25,1,160.37,W,42.879999999999995,100,363.62,22,Egg Chasers,alexewart,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,3,9,127.82,11,175.6,L,47.78,83,303.41999999999996,137,WilhelmTilt,ringular,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,3,10,121.33,12,185.32,L,63.989999999999995,42,306.65,132,SOTBD,SOTBD,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,3,11,175.6,9,127.82,W,47.78,83,303.41999999999996,137,Greenhorns,D3M090,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,3,12,185.32,10,121.33,W,63.989999999999995,42,306.65,132,caemeron,caemeron,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,4,1,170.61,3,204.67,L,34.059999999999974,125,375.28,7,johnnysmomskid,johnnysmomskid,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,4,2,174.96,11,197.68,L,22.72,161,372.64,8,Speaks Kindly Holds Knife,Deredactyl,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,4,3,204.67,1,170.61,W,34.059999999999974,125,375.28,7,Closet Poopers,coots1185,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,4,4,156.32,10,115.54,W,40.77999999999999,109,271.86,213,Turd Ferguson,TurdFergusonFF,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,4,5,133.92,8,145.18,L,11.26000000000002,220,279.1,198,39ers,tripp39,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,4,6,128.61,9,190.24,L,61.629999999999995,54,318.85,97,The WOKE FAAB,reginaldo,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,4,7,169.33,12,180.69,L,11.359999999999985,218,350.02,36,SycamoreFlynns,SycamoreFlynns,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,4,8,145.18,5,133.92,W,11.26000000000002,220,279.1,198,Egg Chasers,alexewart,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,4,9,190.24,6,128.61,W,61.629999999999995,54,318.85,97,WilhelmTilt,ringular,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,4,10,115.54,4,156.32,L,40.77999999999999,109,271.86,213,SOTBD,SOTBD,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,4,11,197.68,2,174.96,W,22.72,161,372.64,8,Greenhorns,D3M090,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,4,12,180.69,7,169.33,W,11.359999999999985,218,350.02,36,caemeron,caemeron,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,5,1,126.15,6,187.01,L,60.859999999999985,55,313.15999999999997,116,johnnysmomskid,johnnysmomskid,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,5,2,160.69,9,167.3,L,6.610000000000014,245,327.99,74,Speaks Kindly Holds Knife,Deredactyl,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,5,3,148.27,5,138.85,W,9.420000000000016,229,287.12,184,Closet Poopers,coots1185,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,5,4,156.94,7,134.1,W,22.840000000000003,160,291.03999999999996,173,Turd Ferguson,TurdFergusonFF,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,5,5,138.85,3,148.27,L,9.420000000000016,229,287.12,184,39ers,tripp39,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,5,6,187.01,1,126.15,W,60.859999999999985,55,313.15999999999997,116,The WOKE FAAB,reginaldo,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,5,7,134.1,4,156.94,L,22.840000000000003,160,291.03999999999996,173,SycamoreFlynns,SycamoreFlynns,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,5,8,182.27,10,161.83,W,20.439999999999998,174,344.1,41,Egg Chasers,alexewart,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,5,9,167.3,2,160.69,W,6.610000000000014,245,327.99,74,WilhelmTilt,ringular,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,5,10,161.83,8,182.27,L,20.439999999999998,174,344.1,41,SOTBD,SOTBD,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,5,11,115.53,12,192.77,L,77.24000000000001,20,308.3,128,Greenhorns,D3M090,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,5,12,192.77,11,115.53,W,77.24000000000001,20,308.3,128,caemeron,caemeron,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,6,1,138.02,9,133.2,W,4.820000000000022,256,271.22,216,johnnysmomskid,johnnysmomskid,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,6,2,138.21,12,125.21,W,13.000000000000014,209,263.42,236,Speaks Kindly Holds Knife,Deredactyl,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,6,3,125.78,10,162.29,L,36.50999999999999,117,288.07,182,Closet Poopers,coots1185,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,6,4,137.2,11,120.45,W,16.749999999999986,190,257.65,249,Turd Ferguson,TurdFergusonFF,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,6,5,95.46,6,128.38,L,32.92,131,223.83999999999997,285,39ers,tripp39,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,6,6,128.38,5,95.46,W,32.92,131,223.83999999999997,285,The WOKE FAAB,reginaldo,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,6,7,149.35,8,169.18,L,19.830000000000013,177,318.53,98,SycamoreFlynns,SycamoreFlynns,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,6,8,169.18,7,149.35,W,19.830000000000013,177,318.53,98,Egg Chasers,alexewart,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,6,9,133.2,1,138.02,L,4.820000000000022,256,271.22,216,WilhelmTilt,ringular,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,6,10,162.29,3,125.78,W,36.50999999999999,117,288.07,182,SOTBD,SOTBD,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,6,11,120.45,4,137.2,L,16.749999999999986,190,257.65,249,Greenhorns,D3M090,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,6,12,125.21,2,138.21,L,13.000000000000014,209,263.42,236,caemeron,caemeron,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,7,1,129.42,5,129.03,W,0.38999999999998636,283,258.45,246,johnnysmomskid,johnnysmomskid,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,7,2,144.5,4,181.22,L,36.72,115,325.72,81,Speaks Kindly Holds Knife,Deredactyl,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,7,3,153.32,7,166.86,L,13.54000000000002,206,320.18,92,Closet Poopers,coots1185,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,7,4,181.22,2,144.5,W,36.72,115,325.72,81,Turd Ferguson,TurdFergusonFF,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,7,5,129.03,1,129.42,L,0.38999999999998636,283,258.45,246,39ers,tripp39,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,7,6,132.97,10,143.76,L,10.789999999999992,224,276.73,202,The WOKE FAAB,reginaldo,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,7,7,166.86,3,153.32,W,13.54000000000002,206,320.18,92,SycamoreFlynns,SycamoreFlynns,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,7,8,121.6,11,167.05,L,45.45000000000002,89,288.65,181,Egg Chasers,alexewart,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,7,9,175,12,181.06,L,6.060000000000002,247,356.06,30,WilhelmTilt,ringular,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,7,10,143.76,6,132.97,W,10.789999999999992,224,276.73,202,SOTBD,SOTBD,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,7,11,167.05,8,121.6,W,45.45000000000002,89,288.65,181,Greenhorns,D3M090,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,7,12,181.06,9,175,W,6.060000000000002,247,356.06,30,caemeron,caemeron,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,8,1,141.55,10,152.33,L,10.780000000000001,225,293.88,165,johnnysmomskid,johnnysmomskid,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,8,2,114.48,8,138.77,L,24.290000000000006,156,253.25,259,Speaks Kindly Holds Knife,Deredactyl,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,8,3,183.59,11,136.25,W,47.34,84,319.84000000000003,94,Closet Poopers,coots1185,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,8,4,159.93,12,154.53,W,5.400000000000006,250,314.46000000000004,110,Turd Ferguson,TurdFergusonFF,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,8,5,123.29,9,192.87,L,69.58,32,316.16,105,39ers,tripp39,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,8,6,132.98,7,163.5,L,30.52000000000001,137,296.48,158,The WOKE FAAB,reginaldo,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,8,7,163.5,6,132.98,W,30.52000000000001,137,296.48,158,SycamoreFlynns,SycamoreFlynns,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,8,8,138.77,2,114.48,W,24.290000000000006,156,253.25,259,Egg Chasers,alexewart,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,8,9,192.87,5,123.29,W,69.58,32,316.16,105,WilhelmTilt,ringular,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,8,10,152.33,1,141.55,W,10.780000000000001,225,293.88,165,SOTBD,SOTBD,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,8,11,136.25,3,183.59,L,47.34,84,319.84000000000003,94,Greenhorns,D3M090,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,8,12,154.53,4,159.93,L,5.400000000000006,250,314.46000000000004,110,caemeron,caemeron,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,9,1,189.92,7,165.28,W,24.639999999999986,153,355.2,31,johnnysmomskid,johnnysmomskid,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,9,2,128.12,3,136.39,L,8.269999999999982,234,264.51,232,Speaks Kindly Holds Knife,Deredactyl,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,9,3,136.39,2,128.12,W,8.269999999999982,234,264.51,232,Closet Poopers,coots1185,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,9,4,155.19,9,136.06,W,19.129999999999995,180,291.25,171,Turd Ferguson,TurdFergusonFF,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,9,5,106.33,10,140.49,L,34.16000000000001,124,246.82,265,39ers,tripp39,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,9,6,121.06,11,122.9,L,1.8400000000000034,271,243.96,270,The WOKE FAAB,reginaldo,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,9,7,165.28,1,189.92,L,24.639999999999986,153,355.2,31,SycamoreFlynns,SycamoreFlynns,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,9,8,133.4,12,139.64,L,6.239999999999981,246,273.03999999999996,209,Egg Chasers,alexewart,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,9,9,136.06,4,155.19,L,19.129999999999995,180,291.25,171,WilhelmTilt,ringular,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,9,10,140.49,5,106.33,W,34.16000000000001,124,246.82,265,SOTBD,SOTBD,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,9,11,122.9,6,121.06,W,1.8400000000000034,271,243.96,270,Greenhorns,D3M090,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,9,12,139.64,8,133.4,W,6.239999999999981,246,273.03999999999996,209,caemeron,caemeron,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,10,1,126.47,11,196.39,L,69.91999999999999,31,322.86,87,johnnysmomskid,johnnysmomskid,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,10,2,142.97,6,115.56,W,27.409999999999997,144,258.53,245,Speaks Kindly Holds Knife,Deredactyl,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,10,3,157.73,12,169.07,L,11.340000000000003,219,326.79999999999995,77,Closet Poopers,coots1185,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,10,4,158.32,8,140.53,W,17.789999999999992,184,298.85,147,Turd Ferguson,TurdFergusonFF,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,10,5,159.29,7,135.5,W,23.789999999999992,157,294.78999999999996,162,39ers,tripp39,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,10,6,115.56,2,142.97,L,27.409999999999997,144,258.53,245,The WOKE FAAB,reginaldo,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,10,7,135.5,5,159.29,L,23.789999999999992,157,294.78999999999996,162,SycamoreFlynns,SycamoreFlynns,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,10,8,140.53,4,158.32,L,17.789999999999992,184,298.85,147,Egg Chasers,alexewart,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,10,9,161.7,10,165.99,L,4.2900000000000205,262,327.69,75,WilhelmTilt,ringular,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,10,10,165.99,9,161.7,W,4.2900000000000205,262,327.69,75,SOTBD,SOTBD,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,10,11,196.39,1,126.47,W,69.91999999999999,31,322.86,87,Greenhorns,D3M090,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,10,12,169.07,3,157.73,W,11.340000000000003,219,326.79999999999995,77,caemeron,caemeron,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,11,1,127.02,2,106.5,W,20.519999999999996,172,233.51999999999998,280,johnnysmomskid,johnnysmomskid,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,11,2,106.5,1,127.02,L,20.519999999999996,172,233.51999999999998,280,Speaks Kindly Holds Knife,Deredactyl,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,11,3,132.03,4,165.16,L,33.129999999999995,130,297.19,156,Closet Poopers,coots1185,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,11,4,165.16,3,132.03,W,33.129999999999995,130,297.19,156,Turd Ferguson,TurdFergusonFF,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,11,5,138.94,11,128.01,W,10.930000000000007,223,266.95,227,39ers,tripp39,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,11,6,67.1,12,182.16,L,115.06,3,249.26,262,The WOKE FAAB,reginaldo,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,11,7,90.25,10,169.29,L,79.03999999999999,18,259.53999999999996,244,SycamoreFlynns,SycamoreFlynns,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,11,8,128.17,9,127.6,W,0.5699999999999932,281,255.76999999999998,254,Egg Chasers,alexewart,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,11,9,127.6,8,128.17,L,0.5699999999999932,281,255.76999999999998,254,WilhelmTilt,ringular,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,11,10,169.29,7,90.25,W,79.03999999999999,18,259.53999999999996,244,SOTBD,SOTBD,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,11,11,128.01,5,138.94,L,10.930000000000007,223,266.95,227,Greenhorns,D3M090,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,11,12,182.16,6,67.1,W,115.06,3,249.26,262,caemeron,caemeron,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,12,1,174.52,12,214.62,L,40.099999999999994,110,389.14,4,johnnysmomskid,johnnysmomskid,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,12,2,191.01,5,81.98,W,109.02999999999999,5,272.99,210,Speaks Kindly Holds Knife,Deredactyl,39ers,tripp39
-The Only Legitimate LTS Bowl League - L3,12,3,138.34,8,142.81,L,4.469999999999999,260,281.15,194,Closet Poopers,coots1185,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,12,4,196.42,6,121.77,W,74.64999999999999,24,318.19,99,Turd Ferguson,TurdFergusonFF,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,12,5,81.98,2,191.01,L,109.02999999999999,5,272.99,210,39ers,tripp39,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,12,6,121.77,4,196.42,L,74.64999999999999,24,318.19,99,The WOKE FAAB,reginaldo,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,12,7,93.66,9,153.14,L,59.47999999999999,59,246.79999999999998,266,SycamoreFlynns,SycamoreFlynns,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,12,8,142.81,3,138.34,W,4.469999999999999,260,281.15,194,Egg Chasers,alexewart,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,12,9,153.14,7,93.66,W,59.47999999999999,59,246.79999999999998,266,WilhelmTilt,ringular,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,12,10,179.06,11,134.79,W,44.27000000000001,97,313.85,112,SOTBD,SOTBD,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,12,11,134.79,10,179.06,L,44.27000000000001,97,313.85,112,Greenhorns,D3M090,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,12,12,214.62,1,174.52,W,40.099999999999994,110,389.14,4,caemeron,caemeron,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,13,1,0,4,0,NA,0,289,0,289,johnnysmomskid,johnnysmomskid,Turd Ferguson,TurdFergusonFF
-The Only Legitimate LTS Bowl League - L3,13,2,0,10,0,NA,0,289,0,289,Speaks Kindly Holds Knife,Deredactyl,SOTBD,SOTBD
-The Only Legitimate LTS Bowl League - L3,13,3,0,9,0,NA,0,289,0,289,Closet Poopers,coots1185,WilhelmTilt,ringular
-The Only Legitimate LTS Bowl League - L3,13,4,0,1,0,NA,0,289,0,289,Turd Ferguson,TurdFergusonFF,johnnysmomskid,johnnysmomskid
-The Only Legitimate LTS Bowl League - L3,13,5,0,12,0,NA,0,289,0,289,39ers,tripp39,caemeron,caemeron
-The Only Legitimate LTS Bowl League - L3,13,6,0,8,0,NA,0,289,0,289,The WOKE FAAB,reginaldo,Egg Chasers,alexewart
-The Only Legitimate LTS Bowl League - L3,13,7,0,11,0,NA,0,289,0,289,SycamoreFlynns,SycamoreFlynns,Greenhorns,D3M090
-The Only Legitimate LTS Bowl League - L3,13,8,0,6,0,NA,0,289,0,289,Egg Chasers,alexewart,The WOKE FAAB,reginaldo
-The Only Legitimate LTS Bowl League - L3,13,9,0,3,0,NA,0,289,0,289,WilhelmTilt,ringular,Closet Poopers,coots1185
-The Only Legitimate LTS Bowl League - L3,13,10,0,2,0,NA,0,289,0,289,SOTBD,SOTBD,Speaks Kindly Holds Knife,Deredactyl
-The Only Legitimate LTS Bowl League - L3,13,11,0,7,0,NA,0,289,0,289,Greenhorns,D3M090,SycamoreFlynns,SycamoreFlynns
-The Only Legitimate LTS Bowl League - L3,13,12,0,5,0,NA,0,289,0,289,caemeron,caemeron,39ers,tripp39
-LTS Bowl - L4,1,1,175.47,9,210.22,L,34.75,123,385.69,5,The Lib Owners,nak97,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,1,2,128.26,5,181.2,L,52.94,70,309.46,123,Chiotan Deck,apulianas,West Coast Aunt,IreneTurner
-LTS Bowl - L4,1,3,142.22,11,146.93,L,4.710000000000008,258,289.15,179,Trailing Daler,teamdaler,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,1,4,185.09,10,186.29,L,1.1999999999999886,276,371.38,10,Poop on the Cob,Joker1b,Charity Cases,crackofdawn321
-LTS Bowl - L4,1,5,181.2,2,128.26,W,52.94,70,309.46,123,West Coast Aunt,IreneTurner,Chiotan Deck,apulianas
-LTS Bowl - L4,1,6,145.72,8,96.46,W,49.260000000000005,79,242.18,271,The Glorious Process,armandoguzman,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,1,7,159.78,12,160.64,L,0.8599999999999852,278,320.41999999999996,91,outshine13,outshine13,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,1,8,96.46,6,145.72,L,49.260000000000005,79,242.18,271,SLOPPY STEAKS,CommieEsq,The Glorious Process,armandoguzman
-LTS Bowl - L4,1,9,210.22,1,175.47,W,34.75,123,385.69,5,Bowers to your Sensei,Bmullin105,The Lib Owners,nak97
-LTS Bowl - L4,1,10,186.29,4,185.09,W,1.1999999999999886,276,371.38,10,Charity Cases,crackofdawn321,Poop on the Cob,Joker1b
-LTS Bowl - L4,1,11,146.93,3,142.22,W,4.710000000000008,258,289.15,179,Trailer Park Pimpin',JusCasKarDad,Trailing Daler,teamdaler
-LTS Bowl - L4,1,12,160.64,7,159.78,W,0.8599999999999852,278,320.41999999999996,91,Joe Milton Piss Missiles,gogata12345,outshine13,outshine13
-LTS Bowl - L4,2,1,121.6,8,163.81,L,42.21000000000001,105,285.40999999999997,189,The Lib Owners,nak97,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,2,2,238.18,12,118.26,W,119.92,2,356.44,29,Chiotan Deck,apulianas,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,2,3,120.54,9,141.25,L,20.709999999999994,170,261.79,239,Trailing Daler,teamdaler,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,2,4,146.07,5,141.41,W,4.659999999999997,259,287.48,183,Poop on the Cob,Joker1b,West Coast Aunt,IreneTurner
-LTS Bowl - L4,2,5,141.41,4,146.07,L,4.659999999999997,259,287.48,183,West Coast Aunt,IreneTurner,Poop on the Cob,Joker1b
-LTS Bowl - L4,2,6,192.14,7,123.8,W,68.33999999999999,37,315.94,106,The Glorious Process,armandoguzman,outshine13,outshine13
-LTS Bowl - L4,2,7,123.8,6,192.14,L,68.33999999999999,37,315.94,106,outshine13,outshine13,The Glorious Process,armandoguzman
-LTS Bowl - L4,2,8,163.81,1,121.6,W,42.21000000000001,105,285.40999999999997,189,SLOPPY STEAKS,CommieEsq,The Lib Owners,nak97
-LTS Bowl - L4,2,9,141.25,3,120.54,W,20.709999999999994,170,261.79,239,Bowers to your Sensei,Bmullin105,Trailing Daler,teamdaler
-LTS Bowl - L4,2,10,162.45,11,127,W,35.44999999999999,119,289.45,178,Charity Cases,crackofdawn321,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,2,11,127,10,162.45,L,35.44999999999999,119,289.45,178,Trailer Park Pimpin',JusCasKarDad,Charity Cases,crackofdawn321
-LTS Bowl - L4,2,12,118.26,2,238.18,L,119.92,2,356.44,29,Joe Milton Piss Missiles,gogata12345,Chiotan Deck,apulianas
-LTS Bowl - L4,3,1,163.47,7,166.25,L,2.780000000000001,265,329.72,69,The Lib Owners,nak97,outshine13,outshine13
-LTS Bowl - L4,3,2,168.33,6,102.62,W,65.71000000000001,39,270.95000000000005,217,Chiotan Deck,apulianas,The Glorious Process,armandoguzman
-LTS Bowl - L4,3,3,121.24,8,165.83,L,44.59000000000002,95,287.07,185,Trailing Daler,teamdaler,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,3,4,169.02,11,106.62,W,62.400000000000006,51,275.64,203,Poop on the Cob,Joker1b,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,3,5,169.35,12,124.61,W,44.739999999999995,94,293.96,164,West Coast Aunt,IreneTurner,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,3,6,102.62,2,168.33,L,65.71000000000001,39,270.95000000000005,217,The Glorious Process,armandoguzman,Chiotan Deck,apulianas
-LTS Bowl - L4,3,7,166.25,1,163.47,W,2.780000000000001,265,329.72,69,outshine13,outshine13,The Lib Owners,nak97
-LTS Bowl - L4,3,8,165.83,3,121.24,W,44.59000000000002,95,287.07,185,SLOPPY STEAKS,CommieEsq,Trailing Daler,teamdaler
-LTS Bowl - L4,3,9,178.6,10,183.82,L,5.219999999999999,253,362.41999999999996,24,Bowers to your Sensei,Bmullin105,Charity Cases,crackofdawn321
-LTS Bowl - L4,3,10,183.82,9,178.6,W,5.219999999999999,253,362.41999999999996,24,Charity Cases,crackofdawn321,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,3,11,106.62,4,169.02,L,62.400000000000006,51,275.64,203,Trailer Park Pimpin',JusCasKarDad,Poop on the Cob,Joker1b
-LTS Bowl - L4,3,12,124.61,5,169.35,L,44.739999999999995,94,293.96,164,Joe Milton Piss Missiles,gogata12345,West Coast Aunt,IreneTurner
-LTS Bowl - L4,4,1,149.62,2,135.8,W,13.819999999999993,204,285.42,188,The Lib Owners,nak97,Chiotan Deck,apulianas
-LTS Bowl - L4,4,2,135.8,1,149.62,L,13.819999999999993,204,285.42,188,Chiotan Deck,apulianas,The Lib Owners,nak97
-LTS Bowl - L4,4,3,127.15,7,190.91,L,63.75999999999999,44,318.06,100,Trailing Daler,teamdaler,outshine13,outshine13
-LTS Bowl - L4,4,4,146.35,12,173.69,L,27.340000000000003,145,320.03999999999996,93,Poop on the Cob,Joker1b,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,4,5,166.78,6,107.51,W,59.269999999999996,60,274.29,207,West Coast Aunt,IreneTurner,The Glorious Process,armandoguzman
-LTS Bowl - L4,4,6,107.51,5,166.78,L,59.269999999999996,60,274.29,207,The Glorious Process,armandoguzman,West Coast Aunt,IreneTurner
-LTS Bowl - L4,4,7,190.91,3,127.15,W,63.75999999999999,44,318.06,100,outshine13,outshine13,Trailing Daler,teamdaler
-LTS Bowl - L4,4,8,173.05,10,194.68,L,21.629999999999995,167,367.73,14,SLOPPY STEAKS,CommieEsq,Charity Cases,crackofdawn321
-LTS Bowl - L4,4,9,159.63,11,205.04,L,45.41,90,364.66999999999996,20,Bowers to your Sensei,Bmullin105,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,4,10,194.68,8,173.05,W,21.629999999999995,167,367.73,14,Charity Cases,crackofdawn321,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,4,11,205.04,9,159.63,W,45.41,90,364.66999999999996,20,Trailer Park Pimpin',JusCasKarDad,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,4,12,173.69,4,146.35,W,27.340000000000003,145,320.03999999999996,93,Joe Milton Piss Missiles,gogata12345,Poop on the Cob,Joker1b
-LTS Bowl - L4,5,1,212.89,5,129.23,W,83.66,13,342.12,43,The Lib Owners,nak97,West Coast Aunt,IreneTurner
-LTS Bowl - L4,5,2,169.39,3,133.84,W,35.54999999999998,118,303.23,138,Chiotan Deck,apulianas,Trailing Daler,teamdaler
-LTS Bowl - L4,5,3,133.84,2,169.39,L,35.54999999999998,118,303.23,138,Trailing Daler,teamdaler,Chiotan Deck,apulianas
-LTS Bowl - L4,5,4,199.33,9,199.66,L,0.3299999999999841,285,398.99,2,Poop on the Cob,Joker1b,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,5,5,129.23,1,212.89,L,83.66,13,342.12,43,West Coast Aunt,IreneTurner,The Lib Owners,nak97
-LTS Bowl - L4,5,6,83.29,12,161.67,L,78.37999999999998,19,244.95999999999998,269,The Glorious Process,armandoguzman,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,5,7,183.71,10,131.53,W,52.18000000000001,74,315.24,109,outshine13,outshine13,Charity Cases,crackofdawn321
-LTS Bowl - L4,5,8,160.12,11,138.43,W,21.689999999999998,166,298.55,148,SLOPPY STEAKS,CommieEsq,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,5,9,199.66,4,199.33,W,0.3299999999999841,285,398.99,2,Bowers to your Sensei,Bmullin105,Poop on the Cob,Joker1b
-LTS Bowl - L4,5,10,131.53,7,183.71,L,52.18000000000001,74,315.24,109,Charity Cases,crackofdawn321,outshine13,outshine13
-LTS Bowl - L4,5,11,138.43,8,160.12,L,21.689999999999998,166,298.55,148,Trailer Park Pimpin',JusCasKarDad,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,5,12,161.67,6,83.29,W,78.37999999999998,19,244.95999999999998,269,Joe Milton Piss Missiles,gogata12345,The Glorious Process,armandoguzman
-LTS Bowl - L4,6,1,172.55,12,156.54,W,16.01000000000002,194,329.09000000000003,72,The Lib Owners,nak97,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,6,2,106.02,10,169.09,L,63.07000000000001,49,275.11,204,Chiotan Deck,apulianas,Charity Cases,crackofdawn321
-LTS Bowl - L4,6,3,93.4,5,164.82,L,71.41999999999999,29,258.22,247,Trailing Daler,teamdaler,West Coast Aunt,IreneTurner
-LTS Bowl - L4,6,4,142.29,6,121.63,W,20.659999999999997,171,263.91999999999996,235,Poop on the Cob,Joker1b,The Glorious Process,armandoguzman
-LTS Bowl - L4,6,5,164.82,3,93.4,W,71.41999999999999,29,258.22,247,West Coast Aunt,IreneTurner,Trailing Daler,teamdaler
-LTS Bowl - L4,6,6,121.63,4,142.29,L,20.659999999999997,171,263.91999999999996,235,The Glorious Process,armandoguzman,Poop on the Cob,Joker1b
-LTS Bowl - L4,6,7,136.53,11,104.18,W,32.349999999999994,132,240.71,275,outshine13,outshine13,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,6,8,125.68,9,126.38,L,0.6999999999999886,280,252.06,260,SLOPPY STEAKS,CommieEsq,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,6,9,126.38,8,125.68,W,0.6999999999999886,280,252.06,260,Bowers to your Sensei,Bmullin105,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,6,10,169.09,2,106.02,W,63.07000000000001,49,275.11,204,Charity Cases,crackofdawn321,Chiotan Deck,apulianas
-LTS Bowl - L4,6,11,104.18,7,136.53,L,32.349999999999994,132,240.71,275,Trailer Park Pimpin',JusCasKarDad,outshine13,outshine13
-LTS Bowl - L4,6,12,156.54,1,172.55,L,16.01000000000002,194,329.09000000000003,72,Joe Milton Piss Missiles,gogata12345,The Lib Owners,nak97
-LTS Bowl - L4,7,1,147.77,6,117.05,W,30.720000000000013,136,264.82,231,The Lib Owners,nak97,The Glorious Process,armandoguzman
-LTS Bowl - L4,7,2,180.1,11,192.14,L,12.039999999999992,214,372.24,9,Chiotan Deck,apulianas,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,7,3,64.7,12,161.08,L,96.38000000000001,8,225.78000000000003,284,Trailing Daler,teamdaler,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,7,4,135.88,8,148.53,L,12.650000000000006,210,284.40999999999997,192,Poop on the Cob,Joker1b,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,7,5,153.93,10,143.6,W,10.330000000000013,227,297.53,152,West Coast Aunt,IreneTurner,Charity Cases,crackofdawn321
-LTS Bowl - L4,7,6,117.05,1,147.77,L,30.720000000000013,136,264.82,231,The Glorious Process,armandoguzman,The Lib Owners,nak97
-LTS Bowl - L4,7,7,177.29,9,157.13,W,20.159999999999997,176,334.41999999999996,56,outshine13,outshine13,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,7,8,148.53,4,135.88,W,12.650000000000006,210,284.40999999999997,192,SLOPPY STEAKS,CommieEsq,Poop on the Cob,Joker1b
-LTS Bowl - L4,7,9,157.13,7,177.29,L,20.159999999999997,176,334.41999999999996,56,Bowers to your Sensei,Bmullin105,outshine13,outshine13
-LTS Bowl - L4,7,10,143.6,5,153.93,L,10.330000000000013,227,297.53,152,Charity Cases,crackofdawn321,West Coast Aunt,IreneTurner
-LTS Bowl - L4,7,11,192.14,2,180.1,W,12.039999999999992,214,372.24,9,Trailer Park Pimpin',JusCasKarDad,Chiotan Deck,apulianas
-LTS Bowl - L4,7,12,161.08,3,64.7,W,96.38000000000001,8,225.78000000000003,284,Joe Milton Piss Missiles,gogata12345,Trailing Daler,teamdaler
-LTS Bowl - L4,8,1,109.41,4,175.8,L,66.39000000000001,38,285.21000000000004,190,The Lib Owners,nak97,Poop on the Cob,Joker1b
-LTS Bowl - L4,8,2,129.16,9,200.71,L,71.55000000000001,27,329.87,68,Chiotan Deck,apulianas,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,8,3,92.53,6,156.23,L,63.69999999999999,45,248.76,264,Trailing Daler,teamdaler,The Glorious Process,armandoguzman
-LTS Bowl - L4,8,4,175.8,1,109.41,W,66.39000000000001,38,285.21000000000004,190,Poop on the Cob,Joker1b,The Lib Owners,nak97
-LTS Bowl - L4,8,5,110.3,11,199.09,L,88.79,10,309.39,124,West Coast Aunt,IreneTurner,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,8,6,156.23,3,92.53,W,63.69999999999999,45,248.76,264,The Glorious Process,armandoguzman,Trailing Daler,teamdaler
-LTS Bowl - L4,8,7,193.35,8,130.11,W,63.23999999999998,48,323.46000000000004,85,outshine13,outshine13,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,8,8,130.11,7,193.35,L,63.23999999999998,48,323.46000000000004,85,SLOPPY STEAKS,CommieEsq,outshine13,outshine13
-LTS Bowl - L4,8,9,200.71,2,129.16,W,71.55000000000001,27,329.87,68,Bowers to your Sensei,Bmullin105,Chiotan Deck,apulianas
-LTS Bowl - L4,8,10,147.03,12,149.71,L,2.680000000000007,267,296.74,157,Charity Cases,crackofdawn321,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,8,11,199.09,5,110.3,W,88.79,10,309.39,124,Trailer Park Pimpin',JusCasKarDad,West Coast Aunt,IreneTurner
-LTS Bowl - L4,8,12,149.71,10,147.03,W,2.680000000000007,267,296.74,157,Joe Milton Piss Missiles,gogata12345,Charity Cases,crackofdawn321
-LTS Bowl - L4,9,1,113.92,3,126.11,L,12.189999999999998,213,240.03,276,The Lib Owners,nak97,Trailing Daler,teamdaler
-LTS Bowl - L4,9,2,146.85,8,128.06,W,18.789999999999992,183,274.90999999999997,205,Chiotan Deck,apulianas,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,9,3,126.11,1,113.92,W,12.189999999999998,213,240.03,276,Trailing Daler,teamdaler,The Lib Owners,nak97
-LTS Bowl - L4,9,4,155.09,7,147.29,W,7.800000000000011,236,302.38,141,Poop on the Cob,Joker1b,outshine13,outshine13
-LTS Bowl - L4,9,5,175.16,9,131.86,W,43.29999999999998,99,307.02,131,West Coast Aunt,IreneTurner,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,9,6,107.65,10,150.22,L,42.56999999999999,103,257.87,248,The Glorious Process,armandoguzman,Charity Cases,crackofdawn321
-LTS Bowl - L4,9,7,147.29,4,155.09,L,7.800000000000011,236,302.38,141,outshine13,outshine13,Poop on the Cob,Joker1b
-LTS Bowl - L4,9,8,128.06,2,146.85,L,18.789999999999992,183,274.90999999999997,205,SLOPPY STEAKS,CommieEsq,Chiotan Deck,apulianas
-LTS Bowl - L4,9,9,131.86,5,175.16,L,43.29999999999998,99,307.02,131,Bowers to your Sensei,Bmullin105,West Coast Aunt,IreneTurner
-LTS Bowl - L4,9,10,150.22,6,107.65,W,42.56999999999999,103,257.87,248,Charity Cases,crackofdawn321,The Glorious Process,armandoguzman
-LTS Bowl - L4,9,11,103.44,12,153.64,L,50.19999999999999,78,257.08,251,Trailer Park Pimpin',JusCasKarDad,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,9,12,153.64,11,103.44,W,50.19999999999999,78,257.08,251,Joe Milton Piss Missiles,gogata12345,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,10,1,156.58,10,178.46,L,21.879999999999995,164,335.04,55,The Lib Owners,nak97,Charity Cases,crackofdawn321
-LTS Bowl - L4,10,2,153.22,7,131.44,W,21.78,165,284.65999999999997,191,Chiotan Deck,apulianas,outshine13,outshine13
-LTS Bowl - L4,10,3,128.93,4,209.14,L,80.20999999999998,17,338.07,48,Trailing Daler,teamdaler,Poop on the Cob,Joker1b
-LTS Bowl - L4,10,4,209.14,3,128.93,W,80.20999999999998,17,338.07,48,Poop on the Cob,Joker1b,Trailing Daler,teamdaler
-LTS Bowl - L4,10,5,166.3,8,191.72,L,25.419999999999987,152,358.02,27,West Coast Aunt,IreneTurner,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,10,6,95.9,11,154.09,L,58.19,62,249.99,261,The Glorious Process,armandoguzman,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,10,7,131.44,2,153.22,L,21.78,165,284.65999999999997,191,outshine13,outshine13,Chiotan Deck,apulianas
-LTS Bowl - L4,10,8,191.72,5,166.3,W,25.419999999999987,152,358.02,27,SLOPPY STEAKS,CommieEsq,West Coast Aunt,IreneTurner
-LTS Bowl - L4,10,9,144.21,12,146.83,L,2.6200000000000045,268,291.04,172,Bowers to your Sensei,Bmullin105,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,10,10,178.46,1,156.58,W,21.879999999999995,164,335.04,55,Charity Cases,crackofdawn321,The Lib Owners,nak97
-LTS Bowl - L4,10,11,154.09,6,95.9,W,58.19,62,249.99,261,Trailer Park Pimpin',JusCasKarDad,The Glorious Process,armandoguzman
-LTS Bowl - L4,10,12,146.83,9,144.21,W,2.6200000000000045,268,291.04,172,Joe Milton Piss Missiles,gogata12345,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,11,1,170.99,11,148.34,W,22.650000000000006,162,319.33000000000004,96,The Lib Owners,nak97,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,11,2,104.36,4,92.39,W,11.969999999999999,215,196.75,287,Chiotan Deck,apulianas,Poop on the Cob,Joker1b
-LTS Bowl - L4,11,3,118.16,10,167.35,L,49.19,80,285.51,187,Trailing Daler,teamdaler,Charity Cases,crackofdawn321
-LTS Bowl - L4,11,4,92.39,2,104.36,L,11.969999999999999,215,196.75,287,Poop on the Cob,Joker1b,Chiotan Deck,apulianas
-LTS Bowl - L4,11,5,131.61,7,138.73,L,7.119999999999976,242,270.34000000000003,218,West Coast Aunt,IreneTurner,outshine13,outshine13
-LTS Bowl - L4,11,6,146.46,9,151.8,L,5.340000000000003,251,298.26,150,The Glorious Process,armandoguzman,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,11,7,138.73,5,131.61,W,7.119999999999976,242,270.34000000000003,218,outshine13,outshine13,West Coast Aunt,IreneTurner
-LTS Bowl - L4,11,8,135.3,12,155.64,L,20.339999999999975,175,290.94,174,SLOPPY STEAKS,CommieEsq,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,11,9,151.8,6,146.46,W,5.340000000000003,251,298.26,150,Bowers to your Sensei,Bmullin105,The Glorious Process,armandoguzman
-LTS Bowl - L4,11,10,167.35,3,118.16,W,49.19,80,285.51,187,Charity Cases,crackofdawn321,Trailing Daler,teamdaler
-LTS Bowl - L4,11,11,148.34,1,170.99,L,22.650000000000006,162,319.33000000000004,96,Trailer Park Pimpin',JusCasKarDad,The Lib Owners,nak97
-LTS Bowl - L4,11,12,155.64,8,135.3,W,20.339999999999975,175,290.94,174,Joe Milton Piss Missiles,gogata12345,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,12,1,216.11,9,152.26,W,63.85000000000002,43,368.37,13,The Lib Owners,nak97,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,12,2,185.01,5,169.09,W,15.919999999999987,195,354.1,33,Chiotan Deck,apulianas,West Coast Aunt,IreneTurner
-LTS Bowl - L4,12,3,96.14,11,172.91,L,76.77,21,269.05,220,Trailing Daler,teamdaler,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,12,4,137.32,10,134.58,W,2.7399999999999807,266,271.9,212,Poop on the Cob,Joker1b,Charity Cases,crackofdawn321
-LTS Bowl - L4,12,5,169.09,2,185.01,L,15.919999999999987,195,354.1,33,West Coast Aunt,IreneTurner,Chiotan Deck,apulianas
-LTS Bowl - L4,12,6,87.55,8,192.29,L,104.74,6,279.84,196,The Glorious Process,armandoguzman,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,12,7,170.33,12,170.38,L,0.04999999999998295,288,340.71000000000004,44,outshine13,outshine13,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,12,8,192.29,6,87.55,W,104.74,6,279.84,196,SLOPPY STEAKS,CommieEsq,The Glorious Process,armandoguzman
-LTS Bowl - L4,12,9,152.26,1,216.11,L,63.85000000000002,43,368.37,13,Bowers to your Sensei,Bmullin105,The Lib Owners,nak97
-LTS Bowl - L4,12,10,134.58,4,137.32,L,2.7399999999999807,266,271.9,212,Charity Cases,crackofdawn321,Poop on the Cob,Joker1b
-LTS Bowl - L4,12,11,172.91,3,96.14,W,76.77,21,269.05,220,Trailer Park Pimpin',JusCasKarDad,Trailing Daler,teamdaler
-LTS Bowl - L4,12,12,170.38,7,170.33,W,0.04999999999998295,288,340.71000000000004,44,Joe Milton Piss Missiles,gogata12345,outshine13,outshine13
-LTS Bowl - L4,13,1,0,8,0,NA,0,289,0,289,The Lib Owners,nak97,SLOPPY STEAKS,CommieEsq
-LTS Bowl - L4,13,2,0,12,0,NA,0,289,0,289,Chiotan Deck,apulianas,Joe Milton Piss Missiles,gogata12345
-LTS Bowl - L4,13,3,0,9,0,NA,0,289,0,289,Trailing Daler,teamdaler,Bowers to your Sensei,Bmullin105
-LTS Bowl - L4,13,4,0,5,0,NA,0,289,0,289,Poop on the Cob,Joker1b,West Coast Aunt,IreneTurner
-LTS Bowl - L4,13,5,0,4,0,NA,0,289,0,289,West Coast Aunt,IreneTurner,Poop on the Cob,Joker1b
-LTS Bowl - L4,13,6,0,7,0,NA,0,289,0,289,The Glorious Process,armandoguzman,outshine13,outshine13
-LTS Bowl - L4,13,7,0,6,0,NA,0,289,0,289,outshine13,outshine13,The Glorious Process,armandoguzman
-LTS Bowl - L4,13,8,0,1,0,NA,0,289,0,289,SLOPPY STEAKS,CommieEsq,The Lib Owners,nak97
-LTS Bowl - L4,13,9,0,3,0,NA,0,289,0,289,Bowers to your Sensei,Bmullin105,Trailing Daler,teamdaler
-LTS Bowl - L4,13,10,0,11,0,NA,0,289,0,289,Charity Cases,crackofdawn321,Trailer Park Pimpin',JusCasKarDad
-LTS Bowl - L4,13,11,0,10,0,NA,0,289,0,289,Trailer Park Pimpin',JusCasKarDad,Charity Cases,crackofdawn321
-LTS Bowl - L4,13,12,0,2,0,NA,0,289,0,289,Joe Milton Piss Missiles,gogata12345,Chiotan Deck,apulianas
+LTS Bowl - L1,1,1,185.96,7,176.9,W,9.060000000000002,263,362.86,24,Weagle85,Weagle85,ctjoumas,ctjoumas
+LTS Bowl - L1,1,2,183.65,9,147.02,W,36.629999999999995,128,330.67,70,Lol,fromcutstobytes,Fozberry64,Fozberry64
+LTS Bowl - L1,1,3,216.36,8,147.39,W,68.97000000000003,38,363.75,22,Mr. High Tea,OhShagHennessy,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,1,4,146.17,10,151.08,L,4.910000000000025,293,297.25,164,fantasyscott,fantasyscott,Not Sure,bartonscott84
+LTS Bowl - L1,1,5,152.26,6,150.87,W,1.3899999999999864,316,303.13,146,Chillin Like a McMillan,Klabbertrap,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,1,6,150.87,5,152.26,L,1.3899999999999864,316,303.13,146,Horsey Sauce,FeelingDangerouz,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,1,7,176.9,1,185.96,L,9.060000000000002,263,362.86,24,ctjoumas,ctjoumas,Weagle85,Weagle85
+LTS Bowl - L1,1,8,147.39,3,216.36,L,68.97000000000003,38,363.75,22,Becoming an LTS Bowl Bro,arthurdantas,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,1,9,147.02,2,183.65,L,36.629999999999995,128,330.67,70,Fozberry64,Fozberry64,Lol,fromcutstobytes
+LTS Bowl - L1,1,10,151.08,4,146.17,W,4.910000000000025,293,297.25,164,Not Sure,bartonscott84,fantasyscott,fantasyscott
+LTS Bowl - L1,1,11,179.26,12,158.8,W,20.45999999999998,192,338.06,51,Not Great Bob,tommcg17,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,1,12,158.8,11,179.26,L,20.45999999999998,192,338.06,51,Bad Faith Bad Fantasy,cptbeefalo,Not Great Bob,tommcg17
+LTS Bowl - L1,2,1,137.06,9,154.24,L,17.180000000000007,210,291.3,181,Weagle85,Weagle85,Fozberry64,Fozberry64
+LTS Bowl - L1,2,2,162.06,3,135.75,W,26.310000000000002,162,297.81,160,Lol,fromcutstobytes,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,2,3,135.75,2,162.06,L,26.310000000000002,162,297.81,160,Mr. High Tea,OhShagHennessy,Lol,fromcutstobytes
+LTS Bowl - L1,2,4,175.58,12,136.25,W,39.33000000000001,121,311.83000000000004,124,fantasyscott,fantasyscott,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,2,5,122.07,7,174.33,L,52.26000000000002,81,296.4,168,Chillin Like a McMillan,Klabbertrap,ctjoumas,ctjoumas
+LTS Bowl - L1,2,6,197.12,10,151.46,W,45.66,96,348.58000000000004,41,Horsey Sauce,FeelingDangerouz,Not Sure,bartonscott84
+LTS Bowl - L1,2,7,174.33,5,122.07,W,52.26000000000002,81,296.4,168,ctjoumas,ctjoumas,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,2,8,131.52,11,136.93,L,5.409999999999997,287,268.45000000000005,238,Becoming an LTS Bowl Bro,arthurdantas,Not Great Bob,tommcg17
+LTS Bowl - L1,2,9,154.24,1,137.06,W,17.180000000000007,210,291.3,181,Fozberry64,Fozberry64,Weagle85,Weagle85
+LTS Bowl - L1,2,10,151.46,6,197.12,L,45.66,96,348.58000000000004,41,Not Sure,bartonscott84,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,2,11,136.93,8,131.52,W,5.409999999999997,287,268.45000000000005,238,Not Great Bob,tommcg17,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,2,12,136.25,4,175.58,L,39.33000000000001,121,311.83000000000004,124,Bad Faith Bad Fantasy,cptbeefalo,fantasyscott,fantasyscott
+LTS Bowl - L1,3,1,125.04,3,200.15,L,75.11,26,325.19,86,Weagle85,Weagle85,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,3,2,150.91,11,157.78,L,6.8700000000000045,282,308.69,132,Lol,fromcutstobytes,Not Great Bob,tommcg17
+LTS Bowl - L1,3,3,200.15,1,125.04,W,75.11,26,325.19,86,Mr. High Tea,OhShagHennessy,Weagle85,Weagle85
+LTS Bowl - L1,3,4,162.36,6,190.55,L,28.189999999999998,155,352.91,37,fantasyscott,fantasyscott,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,3,5,150.07,9,150.24,L,0.17000000000001592,332,300.31,150,Chillin Like a McMillan,Klabbertrap,Fozberry64,Fozberry64
+LTS Bowl - L1,3,6,190.55,4,162.36,W,28.189999999999998,155,352.91,37,Horsey Sauce,FeelingDangerouz,fantasyscott,fantasyscott
+LTS Bowl - L1,3,7,196.31,10,140.28,W,56.03,71,336.59000000000003,55,ctjoumas,ctjoumas,Not Sure,bartonscott84
+LTS Bowl - L1,3,8,99.28,12,155.48,L,56.19999999999999,70,254.76,275,Becoming an LTS Bowl Bro,arthurdantas,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,3,9,150.24,5,150.07,W,0.17000000000001592,332,300.31,150,Fozberry64,Fozberry64,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,3,10,140.28,7,196.31,L,56.03,71,336.59000000000003,55,Not Sure,bartonscott84,ctjoumas,ctjoumas
+LTS Bowl - L1,3,11,157.78,2,150.91,W,6.8700000000000045,282,308.69,132,Not Great Bob,tommcg17,Lol,fromcutstobytes
+LTS Bowl - L1,3,12,155.48,8,99.28,W,56.19999999999999,70,254.76,275,Bad Faith Bad Fantasy,cptbeefalo,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,4,1,132.67,11,180.99,L,48.32000000000002,91,313.65999999999997,120,Weagle85,Weagle85,Not Great Bob,tommcg17
+LTS Bowl - L1,4,2,131.92,8,191.14,L,59.22,65,323.05999999999995,90,Lol,fromcutstobytes,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,4,3,120.67,5,183.48,L,62.80999999999999,54,304.15,143,Mr. High Tea,OhShagHennessy,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,4,4,120.02,7,162.41,L,42.39,114,282.43,205,fantasyscott,fantasyscott,ctjoumas,ctjoumas
+LTS Bowl - L1,4,5,183.48,3,120.67,W,62.80999999999999,54,304.15,143,Chillin Like a McMillan,Klabbertrap,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,4,6,146.9,12,148.26,L,1.3599999999999852,317,295.15999999999997,171,Horsey Sauce,FeelingDangerouz,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,4,7,162.41,4,120.02,W,42.39,114,282.43,205,ctjoumas,ctjoumas,fantasyscott,fantasyscott
+LTS Bowl - L1,4,8,191.14,2,131.92,W,59.22,65,323.05999999999995,90,Becoming an LTS Bowl Bro,arthurdantas,Lol,fromcutstobytes
+LTS Bowl - L1,4,9,189.4,10,203.78,L,14.379999999999995,229,393.18,3,Fozberry64,Fozberry64,Not Sure,bartonscott84
+LTS Bowl - L1,4,10,203.78,9,189.4,W,14.379999999999995,229,393.18,3,Not Sure,bartonscott84,Fozberry64,Fozberry64
+LTS Bowl - L1,4,11,180.99,1,132.67,W,48.32000000000002,91,313.65999999999997,120,Not Great Bob,tommcg17,Weagle85,Weagle85
+LTS Bowl - L1,4,12,148.26,6,146.9,W,1.3599999999999852,317,295.15999999999997,171,Bad Faith Bad Fantasy,cptbeefalo,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,5,1,151.93,8,126.07,W,25.860000000000014,164,278,213,Weagle85,Weagle85,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,5,2,125.23,12,141.65,L,16.42,215,266.88,244,Lol,fromcutstobytes,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,5,3,180.46,10,164.62,W,15.840000000000003,220,345.08000000000004,42,Mr. High Tea,OhShagHennessy,Not Sure,bartonscott84
+LTS Bowl - L1,5,4,185.17,9,183.49,W,1.6799999999999784,313,368.65999999999997,13,fantasyscott,fantasyscott,Fozberry64,Fozberry64
+LTS Bowl - L1,5,5,161.37,11,138.48,W,22.890000000000015,173,299.85,153,Chillin Like a McMillan,Klabbertrap,Not Great Bob,tommcg17
+LTS Bowl - L1,5,6,184.59,7,121.19,W,63.400000000000006,51,305.78,139,Horsey Sauce,FeelingDangerouz,ctjoumas,ctjoumas
+LTS Bowl - L1,5,7,121.19,6,184.59,L,63.400000000000006,51,305.78,139,ctjoumas,ctjoumas,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,5,8,126.07,1,151.93,L,25.860000000000014,164,278,213,Becoming an LTS Bowl Bro,arthurdantas,Weagle85,Weagle85
+LTS Bowl - L1,5,9,183.49,4,185.17,L,1.6799999999999784,313,368.65999999999997,13,Fozberry64,Fozberry64,fantasyscott,fantasyscott
+LTS Bowl - L1,5,10,164.62,3,180.46,L,15.840000000000003,220,345.08000000000004,42,Not Sure,bartonscott84,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,5,11,138.48,5,161.37,L,22.890000000000015,173,299.85,153,Not Great Bob,tommcg17,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,5,12,141.65,2,125.23,W,16.42,215,266.88,244,Bad Faith Bad Fantasy,cptbeefalo,Lol,fromcutstobytes
+LTS Bowl - L1,6,1,126.89,2,134,L,7.109999999999999,281,260.89,257,Weagle85,Weagle85,Lol,fromcutstobytes
+LTS Bowl - L1,6,2,134,1,126.89,W,7.109999999999999,281,260.89,257,Lol,fromcutstobytes,Weagle85,Weagle85
+LTS Bowl - L1,6,3,128.61,4,102.1,W,26.51000000000002,160,230.71,302,Mr. High Tea,OhShagHennessy,fantasyscott,fantasyscott
+LTS Bowl - L1,6,4,102.1,3,128.61,L,26.51000000000002,160,230.71,302,fantasyscott,fantasyscott,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,6,5,143.96,8,111.9,W,32.06,145,255.86,271,Chillin Like a McMillan,Klabbertrap,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,6,6,153.97,9,143.53,W,10.439999999999998,257,297.5,162,Horsey Sauce,FeelingDangerouz,Fozberry64,Fozberry64
+LTS Bowl - L1,6,7,132.38,12,127.43,W,4.949999999999989,292,259.81,261,ctjoumas,ctjoumas,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,6,8,111.9,5,143.96,L,32.06,145,255.86,271,Becoming an LTS Bowl Bro,arthurdantas,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,6,9,143.53,6,153.97,L,10.439999999999998,257,297.5,162,Fozberry64,Fozberry64,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,6,10,138.91,11,192.53,L,53.620000000000005,77,331.44,67,Not Sure,bartonscott84,Not Great Bob,tommcg17
+LTS Bowl - L1,6,11,192.53,10,138.91,W,53.620000000000005,77,331.44,67,Not Great Bob,tommcg17,Not Sure,bartonscott84
+LTS Bowl - L1,6,12,127.43,7,132.38,L,4.949999999999989,292,259.81,261,Bad Faith Bad Fantasy,cptbeefalo,ctjoumas,ctjoumas
+LTS Bowl - L1,7,1,139.9,12,122.98,W,16.92,211,262.88,253,Weagle85,Weagle85,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,7,2,109.99,5,160.34,L,50.35000000000001,86,270.33,233,Lol,fromcutstobytes,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,7,3,132.39,6,158.43,L,26.04000000000002,163,290.82,186,Mr. High Tea,OhShagHennessy,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,7,4,193.55,11,207.15,L,13.599999999999994,232,400.70000000000005,1,fantasyscott,fantasyscott,Not Great Bob,tommcg17
+LTS Bowl - L1,7,5,160.34,2,109.99,W,50.35000000000001,86,270.33,233,Chillin Like a McMillan,Klabbertrap,Lol,fromcutstobytes
+LTS Bowl - L1,7,6,158.43,3,132.39,W,26.04000000000002,163,290.82,186,Horsey Sauce,FeelingDangerouz,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,7,7,142.4,9,183.79,L,41.389999999999986,117,326.19,82,ctjoumas,ctjoumas,Fozberry64,Fozberry64
+LTS Bowl - L1,7,8,169.64,10,162.49,W,7.149999999999977,279,332.13,63,Becoming an LTS Bowl Bro,arthurdantas,Not Sure,bartonscott84
+LTS Bowl - L1,7,9,183.79,7,142.4,W,41.389999999999986,117,326.19,82,Fozberry64,Fozberry64,ctjoumas,ctjoumas
+LTS Bowl - L1,7,10,162.49,8,169.64,L,7.149999999999977,279,332.13,63,Not Sure,bartonscott84,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,7,11,207.15,4,193.55,W,13.599999999999994,232,400.70000000000005,1,Not Great Bob,tommcg17,fantasyscott,fantasyscott
+LTS Bowl - L1,7,12,122.98,1,139.9,L,16.92,211,262.88,253,Bad Faith Bad Fantasy,cptbeefalo,Weagle85,Weagle85
+LTS Bowl - L1,8,1,116.26,5,132.74,L,16.480000000000004,214,249,282,Weagle85,Weagle85,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,8,2,156.13,10,138.62,W,17.50999999999999,209,294.75,173,Lol,fromcutstobytes,Not Sure,bartonscott84
+LTS Bowl - L1,8,3,183.12,7,128.02,W,55.099999999999994,75,311.14,125,Mr. High Tea,OhShagHennessy,ctjoumas,ctjoumas
+LTS Bowl - L1,8,4,165.35,8,173.66,L,8.310000000000002,266,339.01,48,fantasyscott,fantasyscott,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,8,5,132.74,1,116.26,W,16.480000000000004,214,249,282,Chillin Like a McMillan,Klabbertrap,Weagle85,Weagle85
+LTS Bowl - L1,8,6,157.13,11,168.75,L,11.620000000000005,244,325.88,84,Horsey Sauce,FeelingDangerouz,Not Great Bob,tommcg17
+LTS Bowl - L1,8,7,128.02,3,183.12,L,55.099999999999994,75,311.14,125,ctjoumas,ctjoumas,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,8,8,173.66,4,165.35,W,8.310000000000002,266,339.01,48,Becoming an LTS Bowl Bro,arthurdantas,fantasyscott,fantasyscott
+LTS Bowl - L1,8,9,106.32,12,150.02,L,43.70000000000002,107,256.34000000000003,270,Fozberry64,Fozberry64,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,8,10,138.62,2,156.13,L,17.50999999999999,209,294.75,173,Not Sure,bartonscott84,Lol,fromcutstobytes
+LTS Bowl - L1,8,11,168.75,6,157.13,W,11.620000000000005,244,325.88,84,Not Great Bob,tommcg17,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,8,12,150.02,9,106.32,W,43.70000000000002,107,256.34000000000003,270,Bad Faith Bad Fantasy,cptbeefalo,Fozberry64,Fozberry64
+LTS Bowl - L1,9,1,99.14,10,172.68,L,73.54,29,271.82,228,Weagle85,Weagle85,Not Sure,bartonscott84
+LTS Bowl - L1,9,2,172.96,4,143.4,W,29.560000000000002,153,316.36,107,Lol,fromcutstobytes,fantasyscott,fantasyscott
+LTS Bowl - L1,9,3,111.83,9,129.57,L,17.739999999999995,207,241.39999999999998,292,Mr. High Tea,OhShagHennessy,Fozberry64,Fozberry64
+LTS Bowl - L1,9,4,143.4,2,172.96,L,29.560000000000002,153,316.36,107,fantasyscott,fantasyscott,Lol,fromcutstobytes
+LTS Bowl - L1,9,5,140.59,12,145.06,L,4.469999999999999,299,285.65,197,Chillin Like a McMillan,Klabbertrap,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,9,6,157.23,8,123.75,W,33.47999999999999,140,280.98,208,Horsey Sauce,FeelingDangerouz,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,9,7,135.1,11,129.11,W,5.989999999999981,286,264.21000000000004,250,ctjoumas,ctjoumas,Not Great Bob,tommcg17
+LTS Bowl - L1,9,8,123.75,6,157.23,L,33.47999999999999,140,280.98,208,Becoming an LTS Bowl Bro,arthurdantas,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,9,9,129.57,3,111.83,W,17.739999999999995,207,241.39999999999998,292,Fozberry64,Fozberry64,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,9,10,172.68,1,99.14,W,73.54,29,271.82,228,Not Sure,bartonscott84,Weagle85,Weagle85
+LTS Bowl - L1,9,11,129.11,7,135.1,L,5.989999999999981,286,264.21000000000004,250,Not Great Bob,tommcg17,ctjoumas,ctjoumas
+LTS Bowl - L1,9,12,145.06,5,140.59,W,4.469999999999999,299,285.65,197,Bad Faith Bad Fantasy,cptbeefalo,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,10,1,117.17,4,147.17,L,29.999999999999986,151,264.34,249,Weagle85,Weagle85,fantasyscott,fantasyscott
+LTS Bowl - L1,10,2,129.48,6,191.72,L,62.24000000000001,57,321.2,93,Lol,fromcutstobytes,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,10,3,165.14,12,165.33,L,0.19000000000002615,331,330.47,71,Mr. High Tea,OhShagHennessy,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,10,4,147.17,1,117.17,W,29.999999999999986,151,264.34,249,fantasyscott,fantasyscott,Weagle85,Weagle85
+LTS Bowl - L1,10,5,161.12,10,177.37,L,16.25,217,338.49,49,Chillin Like a McMillan,Klabbertrap,Not Sure,bartonscott84
+LTS Bowl - L1,10,6,191.72,2,129.48,W,62.24000000000001,57,321.2,93,Horsey Sauce,FeelingDangerouz,Lol,fromcutstobytes
+LTS Bowl - L1,10,7,172.88,8,89.47,W,83.41,17,262.35,254,ctjoumas,ctjoumas,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,10,8,89.47,7,172.88,L,83.41,17,262.35,254,Becoming an LTS Bowl Bro,arthurdantas,ctjoumas,ctjoumas
+LTS Bowl - L1,10,9,179.68,11,149.71,W,29.97,152,329.39,75,Fozberry64,Fozberry64,Not Great Bob,tommcg17
+LTS Bowl - L1,10,10,177.37,5,161.12,W,16.25,217,338.49,49,Not Sure,bartonscott84,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,10,11,149.71,9,179.68,L,29.97,152,329.39,75,Not Great Bob,tommcg17,Fozberry64,Fozberry64
+LTS Bowl - L1,10,12,165.33,3,165.14,W,0.19000000000002615,331,330.47,71,Bad Faith Bad Fantasy,cptbeefalo,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,11,1,130.67,6,158.01,L,27.340000000000003,158,288.67999999999995,191,Weagle85,Weagle85,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,11,2,123.48,7,115.52,W,7.960000000000008,271,239,296,Lol,fromcutstobytes,ctjoumas,ctjoumas
+LTS Bowl - L1,11,3,175.55,11,161.09,W,14.460000000000008,228,336.64,54,Mr. High Tea,OhShagHennessy,Not Great Bob,tommcg17
+LTS Bowl - L1,11,4,111.05,5,130.36,L,19.310000000000016,198,241.41000000000003,291,fantasyscott,fantasyscott,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,11,5,130.36,4,111.05,W,19.310000000000016,198,241.41000000000003,291,Chillin Like a McMillan,Klabbertrap,fantasyscott,fantasyscott
+LTS Bowl - L1,11,6,158.01,1,130.67,W,27.340000000000003,158,288.67999999999995,191,Horsey Sauce,FeelingDangerouz,Weagle85,Weagle85
+LTS Bowl - L1,11,7,115.52,2,123.48,L,7.960000000000008,271,239,296,ctjoumas,ctjoumas,Lol,fromcutstobytes
+LTS Bowl - L1,11,8,136.26,9,131.47,W,4.789999999999992,295,267.73,241,Becoming an LTS Bowl Bro,arthurdantas,Fozberry64,Fozberry64
+LTS Bowl - L1,11,9,131.47,8,136.26,L,4.789999999999992,295,267.73,241,Fozberry64,Fozberry64,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,11,10,149.58,12,150.31,L,0.7299999999999898,323,299.89,152,Not Sure,bartonscott84,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,11,11,161.09,3,175.55,L,14.460000000000008,228,336.64,54,Not Great Bob,tommcg17,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,11,12,150.31,10,149.58,W,0.7299999999999898,323,299.89,152,Bad Faith Bad Fantasy,cptbeefalo,Not Sure,bartonscott84
+LTS Bowl - L1,12,1,115.67,7,179.71,L,64.04,45,295.38,170,Weagle85,Weagle85,ctjoumas,ctjoumas
+LTS Bowl - L1,12,2,107.66,9,158.08,L,50.420000000000016,85,265.74,246,Lol,fromcutstobytes,Fozberry64,Fozberry64
+LTS Bowl - L1,12,3,196.41,8,104.72,W,91.69,9,301.13,149,Mr. High Tea,OhShagHennessy,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,12,4,195.03,10,167.31,W,27.72,156,362.34000000000003,26,fantasyscott,fantasyscott,Not Sure,bartonscott84
+LTS Bowl - L1,12,5,160.49,6,169.19,L,8.699999999999989,265,329.68,74,Chillin Like a McMillan,Klabbertrap,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,12,6,169.19,5,160.49,W,8.699999999999989,265,329.68,74,Horsey Sauce,FeelingDangerouz,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,12,7,179.71,1,115.67,W,64.04,45,295.38,170,ctjoumas,ctjoumas,Weagle85,Weagle85
+LTS Bowl - L1,12,8,104.72,3,196.41,L,91.69,9,301.13,149,Becoming an LTS Bowl Bro,arthurdantas,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,12,9,158.08,2,107.66,W,50.420000000000016,85,265.74,246,Fozberry64,Fozberry64,Lol,fromcutstobytes
+LTS Bowl - L1,12,10,167.31,4,195.03,L,27.72,156,362.34000000000003,26,Not Sure,bartonscott84,fantasyscott,fantasyscott
+LTS Bowl - L1,12,11,183.82,12,113.52,W,70.3,34,297.34,163,Not Great Bob,tommcg17,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,12,12,113.52,11,183.82,L,70.3,34,297.34,163,Bad Faith Bad Fantasy,cptbeefalo,Not Great Bob,tommcg17
+LTS Bowl - L1,13,1,46.79,9,103.75,L,56.96,68,150.54,312,Weagle85,Weagle85,Fozberry64,Fozberry64
+LTS Bowl - L1,13,2,188.01,3,204.41,L,16.400000000000006,216,392.41999999999996,4,Lol,fromcutstobytes,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,13,3,204.41,2,188.01,W,16.400000000000006,216,392.41999999999996,4,Mr. High Tea,OhShagHennessy,Lol,fromcutstobytes
+LTS Bowl - L1,13,4,185.22,12,128.42,W,56.80000000000001,69,313.64,121,fantasyscott,fantasyscott,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,13,5,161.52,7,106.18,W,55.34,74,267.70000000000005,242,Chillin Like a McMillan,Klabbertrap,ctjoumas,ctjoumas
+LTS Bowl - L1,13,6,179.26,10,141.93,W,37.329999999999984,125,321.19,94,Horsey Sauce,FeelingDangerouz,Not Sure,bartonscott84
+LTS Bowl - L1,13,7,106.18,5,161.52,L,55.34,74,267.70000000000005,242,ctjoumas,ctjoumas,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,13,8,117.91,11,87,W,30.909999999999997,148,204.91,309,Becoming an LTS Bowl Bro,arthurdantas,Not Great Bob,tommcg17
+LTS Bowl - L1,13,9,103.75,1,46.79,W,56.96,68,150.54,312,Fozberry64,Fozberry64,Weagle85,Weagle85
+LTS Bowl - L1,13,10,141.93,6,179.26,L,37.329999999999984,125,321.19,94,Not Sure,bartonscott84,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,13,11,87,8,117.91,L,30.909999999999997,148,204.91,309,Not Great Bob,tommcg17,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L1,13,12,128.42,4,185.22,L,56.80000000000001,69,313.64,121,Bad Faith Bad Fantasy,cptbeefalo,fantasyscott,fantasyscott
+LTS Bowl - L1,14,1,1.6,3,0,NA,1.6,314,1.6,333,Weagle85,Weagle85,Mr. High Tea,OhShagHennessy
+LTS Bowl - L1,14,2,0,11,0,NA,0,334,0,334,Lol,fromcutstobytes,Not Great Bob,tommcg17
+LTS Bowl - L1,14,3,0,1,1.6,NA,1.6,314,1.6,333,Mr. High Tea,OhShagHennessy,Weagle85,Weagle85
+LTS Bowl - L1,14,4,0,6,3.15,NA,3.15,304,3.15,332,fantasyscott,fantasyscott,Horsey Sauce,FeelingDangerouz
+LTS Bowl - L1,14,5,32.99,9,10.35,NA,22.64,177,43.34,313,Chillin Like a McMillan,Klabbertrap,Fozberry64,Fozberry64
+LTS Bowl - L1,14,6,3.15,4,0,NA,3.15,304,3.15,332,Horsey Sauce,FeelingDangerouz,fantasyscott,fantasyscott
+LTS Bowl - L1,14,7,8.05,10,17.5,NA,9.45,261,25.55,316,ctjoumas,ctjoumas,Not Sure,bartonscott84
+LTS Bowl - L1,14,8,14.52,12,7.3,NA,7.22,277,21.82,319,Becoming an LTS Bowl Bro,arthurdantas,Bad Faith Bad Fantasy,cptbeefalo
+LTS Bowl - L1,14,9,10.35,5,32.99,NA,22.64,177,43.34,313,Fozberry64,Fozberry64,Chillin Like a McMillan,Klabbertrap
+LTS Bowl - L1,14,10,17.5,7,8.05,NA,9.45,261,25.55,316,Not Sure,bartonscott84,ctjoumas,ctjoumas
+LTS Bowl - L1,14,11,0,2,0,NA,0,334,0,334,Not Great Bob,tommcg17,Lol,fromcutstobytes
+LTS Bowl - L1,14,12,7.3,8,14.52,NA,7.22,277,21.82,319,Bad Faith Bad Fantasy,cptbeefalo,Becoming an LTS Bowl Bro,arthurdantas
+LTS Bowl - L2,1,1,176.21,2,191.47,L,15.259999999999991,223,367.68,16,Vandelay Industries,DGo81,Natanab,Natanab
+LTS Bowl - L2,1,2,191.47,1,176.21,W,15.259999999999991,223,367.68,16,Natanab,Natanab,Vandelay Industries,DGo81
+LTS Bowl - L2,1,3,130.42,5,203.77,L,73.35000000000002,30,334.19,59,Randomizer Intern Program,matthewdwood82,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,1,4,173.83,7,158.97,W,14.860000000000014,225,332.8,62,"Your Mother, Actually….",DrWraith84,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,1,5,203.77,3,130.42,W,73.35000000000002,30,334.19,59,The Huge Mistaeks,RipSlabcheek,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,1,6,155.68,10,110.69,W,44.99000000000001,102,266.37,245,aspires,aspires,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,1,7,158.97,4,173.83,L,14.860000000000014,225,332.8,62,AJ's Animals ,TheManSoNice,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,1,8,134.76,9,190.25,L,55.49000000000001,73,325.01,87,All roads,stephensear,Crotch Crickets,jojodancer35
+LTS Bowl - L2,1,9,190.25,8,134.76,W,55.49000000000001,73,325.01,87,Crotch Crickets,jojodancer35,All roads,stephensear
+LTS Bowl - L2,1,10,110.69,6,155.68,L,44.99000000000001,102,266.37,245,DeadEndFriends,DeadEndFriends,aspires,aspires
+LTS Bowl - L2,1,11,158.14,12,162.3,L,4.160000000000025,302,320.44,95,Dr. Poop Show,Napper,Byronchenko,Byronchenko
+LTS Bowl - L2,1,12,162.3,11,158.14,W,4.160000000000025,302,320.44,95,Byronchenko,Byronchenko,Dr. Poop Show,Napper
+LTS Bowl - L2,2,1,154.1,12,150.59,W,3.509999999999991,303,304.69,141,Vandelay Industries,DGo81,Byronchenko,Byronchenko
+LTS Bowl - L2,2,2,159.5,5,140.29,W,19.210000000000008,199,299.78999999999996,154,Natanab,Natanab,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,2,3,153.65,4,154.9,L,1.25,318,308.55,133,Randomizer Intern Program,matthewdwood82,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,2,4,154.9,3,153.65,W,1.25,318,308.55,133,"Your Mother, Actually….",DrWraith84,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,2,5,140.29,2,159.5,L,19.210000000000008,199,299.78999999999996,154,The Huge Mistaeks,RipSlabcheek,Natanab,Natanab
+LTS Bowl - L2,2,6,161.69,11,140.84,W,20.849999999999994,187,302.53,147,aspires,aspires,Dr. Poop Show,Napper
+LTS Bowl - L2,2,7,114.73,9,153.89,L,39.15999999999998,122,268.62,237,AJ's Animals ,TheManSoNice,Crotch Crickets,jojodancer35
+LTS Bowl - L2,2,8,148.25,10,183.06,L,34.81,134,331.31,68,All roads,stephensear,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,2,9,153.89,7,114.73,W,39.15999999999998,122,268.62,237,Crotch Crickets,jojodancer35,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,2,10,183.06,8,148.25,W,34.81,134,331.31,68,DeadEndFriends,DeadEndFriends,All roads,stephensear
+LTS Bowl - L2,2,11,140.84,6,161.69,L,20.849999999999994,187,302.53,147,Dr. Poop Show,Napper,aspires,aspires
+LTS Bowl - L2,2,12,150.59,1,154.1,L,3.509999999999991,303,304.69,141,Byronchenko,Byronchenko,Vandelay Industries,DGo81
+LTS Bowl - L2,3,1,140.03,6,137.61,W,2.4199999999999875,310,277.64,214,Vandelay Industries,DGo81,aspires,aspires
+LTS Bowl - L2,3,2,166.16,12,149.38,W,16.78,212,315.53999999999996,113,Natanab,Natanab,Byronchenko,Byronchenko
+LTS Bowl - L2,3,3,138.6,9,174.02,L,35.420000000000016,132,312.62,123,Randomizer Intern Program,matthewdwood82,Crotch Crickets,jojodancer35
+LTS Bowl - L2,3,4,159.86,5,167.1,L,7.239999999999981,276,326.96000000000004,80,"Your Mother, Actually….",DrWraith84,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,3,5,167.1,4,159.86,W,7.239999999999981,276,326.96000000000004,80,The Huge Mistaeks,RipSlabcheek,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,3,6,137.61,1,140.03,L,2.4199999999999875,310,277.64,214,aspires,aspires,Vandelay Industries,DGo81
+LTS Bowl - L2,3,7,161.12,10,206.22,L,45.099999999999994,100,367.34000000000003,17,AJ's Animals ,TheManSoNice,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,3,8,186.92,11,155.34,W,31.579999999999984,146,342.26,44,All roads,stephensear,Dr. Poop Show,Napper
+LTS Bowl - L2,3,9,174.02,3,138.6,W,35.420000000000016,132,312.62,123,Crotch Crickets,jojodancer35,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,3,10,206.22,7,161.12,W,45.099999999999994,100,367.34000000000003,17,DeadEndFriends,DeadEndFriends,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,3,11,155.34,8,186.92,L,31.579999999999984,146,342.26,44,Dr. Poop Show,Napper,All roads,stephensear
+LTS Bowl - L2,3,12,149.38,2,166.16,L,16.78,212,315.53999999999996,113,Byronchenko,Byronchenko,Natanab,Natanab
+LTS Bowl - L2,4,1,179.06,8,186.79,L,7.72999999999999,275,365.85,19,Vandelay Industries,DGo81,All roads,stephensear
+LTS Bowl - L2,4,2,189.65,4,120.28,W,69.37,37,309.93,128,Natanab,Natanab,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,4,3,146.03,10,146.56,L,0.5300000000000011,326,292.59000000000003,178,Randomizer Intern Program,matthewdwood82,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,4,4,120.28,2,189.65,L,69.37,37,309.93,128,"Your Mother, Actually….",DrWraith84,Natanab,Natanab
+LTS Bowl - L2,4,5,129.41,9,163.02,L,33.610000000000014,138,292.43,179,The Huge Mistaeks,RipSlabcheek,Crotch Crickets,jojodancer35
+LTS Bowl - L2,4,6,129.97,12,180.79,L,50.81999999999999,84,310.76,127,aspires,aspires,Byronchenko,Byronchenko
+LTS Bowl - L2,4,7,184.55,11,131.77,W,52.78,79,316.32000000000005,108,AJ's Animals ,TheManSoNice,Dr. Poop Show,Napper
+LTS Bowl - L2,4,8,186.79,1,179.06,W,7.72999999999999,275,365.85,19,All roads,stephensear,Vandelay Industries,DGo81
+LTS Bowl - L2,4,9,163.02,5,129.41,W,33.610000000000014,138,292.43,179,Crotch Crickets,jojodancer35,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,4,10,146.56,3,146.03,W,0.5300000000000011,326,292.59000000000003,178,DeadEndFriends,DeadEndFriends,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,4,11,131.77,7,184.55,L,52.78,79,316.32000000000005,108,Dr. Poop Show,Napper,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,4,12,180.79,6,129.97,W,50.81999999999999,84,310.76,127,Byronchenko,Byronchenko,aspires,aspires
+LTS Bowl - L2,5,1,88.42,7,185.89,L,97.46999999999998,7,274.31,219,Vandelay Industries,DGo81,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,5,2,115.25,6,117.72,L,2.469999999999999,309,232.97,301,Natanab,Natanab,aspires,aspires
+LTS Bowl - L2,5,3,135.94,11,218.89,L,82.94999999999999,18,354.83,34,Randomizer Intern Program,matthewdwood82,Dr. Poop Show,Napper
+LTS Bowl - L2,5,4,171.18,9,102.75,W,68.43,40,273.93,221,"Your Mother, Actually….",DrWraith84,Crotch Crickets,jojodancer35
+LTS Bowl - L2,5,5,199.1,10,167.54,W,31.560000000000002,147,366.64,18,The Huge Mistaeks,RipSlabcheek,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,5,6,117.72,2,115.25,W,2.469999999999999,309,232.97,301,aspires,aspires,Natanab,Natanab
+LTS Bowl - L2,5,7,185.89,1,88.42,W,97.46999999999998,7,274.31,219,AJ's Animals ,TheManSoNice,Vandelay Industries,DGo81
+LTS Bowl - L2,5,8,173.45,12,192.36,L,18.910000000000025,203,365.81,20,All roads,stephensear,Byronchenko,Byronchenko
+LTS Bowl - L2,5,9,102.75,4,171.18,L,68.43,40,273.93,221,Crotch Crickets,jojodancer35,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,5,10,167.54,5,199.1,L,31.560000000000002,147,366.64,18,DeadEndFriends,DeadEndFriends,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,5,11,218.89,3,135.94,W,82.94999999999999,18,354.83,34,Dr. Poop Show,Napper,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,5,12,192.36,8,173.45,W,18.910000000000025,203,365.81,20,Byronchenko,Byronchenko,All roads,stephensear
+LTS Bowl - L2,6,1,155.01,3,116.76,W,38.249999999999986,123,271.77,229,Vandelay Industries,DGo81,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,6,2,160.25,9,159.18,W,1.0699999999999932,320,319.43,100,Natanab,Natanab,Crotch Crickets,jojodancer35
+LTS Bowl - L2,6,3,116.76,1,155.01,L,38.249999999999986,123,271.77,229,Randomizer Intern Program,matthewdwood82,Vandelay Industries,DGo81
+LTS Bowl - L2,6,4,132.46,10,147.04,L,14.579999999999984,226,279.5,210,"Your Mother, Actually….",DrWraith84,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,6,5,150.54,11,117.22,W,33.31999999999999,141,267.76,240,The Huge Mistaeks,RipSlabcheek,Dr. Poop Show,Napper
+LTS Bowl - L2,6,6,99.35,8,141.94,L,42.59,112,241.29,293,aspires,aspires,All roads,stephensear
+LTS Bowl - L2,6,7,116.75,12,176.91,L,60.16,60,293.65999999999997,176,AJ's Animals ,TheManSoNice,Byronchenko,Byronchenko
+LTS Bowl - L2,6,8,141.94,6,99.35,W,42.59,112,241.29,293,All roads,stephensear,aspires,aspires
+LTS Bowl - L2,6,9,159.18,2,160.25,L,1.0699999999999932,320,319.43,100,Crotch Crickets,jojodancer35,Natanab,Natanab
+LTS Bowl - L2,6,10,147.04,4,132.46,W,14.579999999999984,226,279.5,210,DeadEndFriends,DeadEndFriends,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,6,11,117.22,5,150.54,L,33.31999999999999,141,267.76,240,Dr. Poop Show,Napper,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,6,12,176.91,7,116.75,W,60.16,60,293.65999999999997,176,Byronchenko,Byronchenko,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,7,1,119.44,5,194.27,L,74.83000000000001,27,313.71000000000004,119,Vandelay Industries,DGo81,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,7,2,150.78,8,139.81,W,10.969999999999999,250,290.59000000000003,188,Natanab,Natanab,All roads,stephensear
+LTS Bowl - L2,7,3,90.9,12,202.05,L,111.15,4,292.95000000000005,177,Randomizer Intern Program,matthewdwood82,Byronchenko,Byronchenko
+LTS Bowl - L2,7,4,145.29,11,153.07,L,7.780000000000001,274,298.36,158,"Your Mother, Actually….",DrWraith84,Dr. Poop Show,Napper
+LTS Bowl - L2,7,5,194.27,1,119.44,W,74.83000000000001,27,313.71000000000004,119,The Huge Mistaeks,RipSlabcheek,Vandelay Industries,DGo81
+LTS Bowl - L2,7,6,154.1,7,195.55,L,41.45000000000002,116,349.65,40,aspires,aspires,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,7,7,195.55,6,154.1,W,41.45000000000002,116,349.65,40,AJ's Animals ,TheManSoNice,aspires,aspires
+LTS Bowl - L2,7,8,139.81,2,150.78,L,10.969999999999999,250,290.59000000000003,188,All roads,stephensear,Natanab,Natanab
+LTS Bowl - L2,7,9,169.65,10,146.04,W,23.610000000000014,172,315.69,112,Crotch Crickets,jojodancer35,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,7,10,146.04,9,169.65,L,23.610000000000014,172,315.69,112,DeadEndFriends,DeadEndFriends,Crotch Crickets,jojodancer35
+LTS Bowl - L2,7,11,153.07,4,145.29,W,7.780000000000001,274,298.36,158,Dr. Poop Show,Napper,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,7,12,202.05,3,90.9,W,111.15,4,292.95000000000005,177,Byronchenko,Byronchenko,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,8,1,95.41,4,139.8,L,44.390000000000015,105,235.21,297,Vandelay Industries,DGo81,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,8,2,183,10,148.05,W,34.94999999999999,133,331.05,69,Natanab,Natanab,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,8,3,132.79,6,188.82,L,56.03,71,321.61,92,Randomizer Intern Program,matthewdwood82,aspires,aspires
+LTS Bowl - L2,8,4,139.8,1,95.41,W,44.390000000000015,105,235.21,297,"Your Mother, Actually….",DrWraith84,Vandelay Industries,DGo81
+LTS Bowl - L2,8,5,177.9,12,155.89,W,22.01000000000002,179,333.78999999999996,60,The Huge Mistaeks,RipSlabcheek,Byronchenko,Byronchenko
+LTS Bowl - L2,8,6,188.82,3,132.79,W,56.03,71,321.61,92,aspires,aspires,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,8,7,180.63,8,135.57,W,45.06,101,316.2,109,AJ's Animals ,TheManSoNice,All roads,stephensear
+LTS Bowl - L2,8,8,135.57,7,180.63,L,45.06,101,316.2,109,All roads,stephensear,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,8,9,110.25,11,134.74,L,24.49000000000001,168,244.99,287,Crotch Crickets,jojodancer35,Dr. Poop Show,Napper
+LTS Bowl - L2,8,10,148.05,2,183,L,34.94999999999999,133,331.05,69,DeadEndFriends,DeadEndFriends,Natanab,Natanab
+LTS Bowl - L2,8,11,134.74,9,110.25,W,24.49000000000001,168,244.99,287,Dr. Poop Show,Napper,Crotch Crickets,jojodancer35
+LTS Bowl - L2,8,12,155.89,5,177.9,L,22.01000000000002,179,333.78999999999996,60,Byronchenko,Byronchenko,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,9,1,157.26,9,171.38,L,14.120000000000005,230,328.64,77,Vandelay Industries,DGo81,Crotch Crickets,jojodancer35
+LTS Bowl - L2,9,2,179.95,7,92.83,W,87.11999999999999,13,272.78,225,Natanab,Natanab,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,9,3,117.48,8,136.41,L,18.929999999999993,202,253.89,276,Randomizer Intern Program,matthewdwood82,All roads,stephensear
+LTS Bowl - L2,9,4,164.11,12,149.64,W,14.470000000000027,227,313.75,118,"Your Mother, Actually….",DrWraith84,Byronchenko,Byronchenko
+LTS Bowl - L2,9,5,137.25,6,96.32,W,40.93000000000001,118,233.57,299,The Huge Mistaeks,RipSlabcheek,aspires,aspires
+LTS Bowl - L2,9,6,96.32,5,137.25,L,40.93000000000001,118,233.57,299,aspires,aspires,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,9,7,92.83,2,179.95,L,87.11999999999999,13,272.78,225,AJ's Animals ,TheManSoNice,Natanab,Natanab
+LTS Bowl - L2,9,8,136.41,3,117.48,W,18.929999999999993,202,253.89,276,All roads,stephensear,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,9,9,171.38,1,157.26,W,14.120000000000005,230,328.64,77,Crotch Crickets,jojodancer35,Vandelay Industries,DGo81
+LTS Bowl - L2,9,10,121.27,11,133.81,L,12.540000000000006,239,255.07999999999998,274,DeadEndFriends,DeadEndFriends,Dr. Poop Show,Napper
+LTS Bowl - L2,9,11,133.81,10,121.27,W,12.540000000000006,239,255.07999999999998,274,Dr. Poop Show,Napper,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,9,12,149.64,4,164.11,L,14.470000000000027,227,313.75,118,Byronchenko,Byronchenko,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,10,1,122.48,10,132.77,L,10.290000000000006,259,255.25,273,Vandelay Industries,DGo81,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,10,2,119.83,11,188.41,L,68.58,39,308.24,135,Natanab,Natanab,Dr. Poop Show,Napper
+LTS Bowl - L2,10,3,98.4,7,161.93,L,63.53,50,260.33000000000004,260,Randomizer Intern Program,matthewdwood82,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,10,4,152.33,6,209.7,L,57.369999999999976,67,362.03,27,"Your Mother, Actually….",DrWraith84,aspires,aspires
+LTS Bowl - L2,10,5,194.19,8,131.84,W,62.349999999999994,56,326.03,83,The Huge Mistaeks,RipSlabcheek,All roads,stephensear
+LTS Bowl - L2,10,6,209.7,4,152.33,W,57.369999999999976,67,362.03,27,aspires,aspires,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,10,7,161.93,3,98.4,W,63.53,50,260.33000000000004,260,AJ's Animals ,TheManSoNice,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,10,8,131.84,5,194.19,L,62.349999999999994,56,326.03,83,All roads,stephensear,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,10,9,198.18,12,112.76,W,85.42,15,310.94,126,Crotch Crickets,jojodancer35,Byronchenko,Byronchenko
+LTS Bowl - L2,10,10,132.77,1,122.48,W,10.290000000000006,259,255.25,273,DeadEndFriends,DeadEndFriends,Vandelay Industries,DGo81
+LTS Bowl - L2,10,11,188.41,2,119.83,W,68.58,39,308.24,135,Dr. Poop Show,Napper,Natanab,Natanab
+LTS Bowl - L2,10,12,112.76,9,198.18,L,85.42,15,310.94,126,Byronchenko,Byronchenko,Crotch Crickets,jojodancer35
+LTS Bowl - L2,11,1,109.67,11,169.43,L,59.760000000000005,62,279.1,211,Vandelay Industries,DGo81,Dr. Poop Show,Napper
+LTS Bowl - L2,11,2,137.45,3,90.95,W,46.499999999999986,95,228.39999999999998,304,Natanab,Natanab,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,11,3,90.95,2,137.45,L,46.499999999999986,95,228.39999999999998,304,Randomizer Intern Program,matthewdwood82,Natanab,Natanab
+LTS Bowl - L2,11,4,131.83,8,137.07,L,5.239999999999981,290,268.9,236,"Your Mother, Actually….",DrWraith84,All roads,stephensear
+LTS Bowl - L2,11,5,126.82,7,163.97,L,37.150000000000006,126,290.78999999999996,187,The Huge Mistaeks,RipSlabcheek,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,11,6,161.21,9,147.9,W,13.310000000000002,235,309.11,131,aspires,aspires,Crotch Crickets,jojodancer35
+LTS Bowl - L2,11,7,163.97,5,126.82,W,37.150000000000006,126,290.78999999999996,187,AJ's Animals ,TheManSoNice,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,11,8,137.07,4,131.83,W,5.239999999999981,290,268.9,236,All roads,stephensear,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,11,9,147.9,6,161.21,L,13.310000000000002,235,309.11,131,Crotch Crickets,jojodancer35,aspires,aspires
+LTS Bowl - L2,11,10,146.22,12,191.81,L,45.59,97,338.03,52,DeadEndFriends,DeadEndFriends,Byronchenko,Byronchenko
+LTS Bowl - L2,11,11,169.43,1,109.67,W,59.760000000000005,62,279.1,211,Dr. Poop Show,Napper,Vandelay Industries,DGo81
+LTS Bowl - L2,11,12,191.81,10,146.22,W,45.59,97,338.03,52,Byronchenko,Byronchenko,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,12,1,181.07,2,168.84,W,12.22999999999999,240,349.90999999999997,39,Vandelay Industries,DGo81,Natanab,Natanab
+LTS Bowl - L2,12,2,168.84,1,181.07,L,12.22999999999999,240,349.90999999999997,39,Natanab,Natanab,Vandelay Industries,DGo81
+LTS Bowl - L2,12,3,67.35,5,190.24,L,122.89000000000001,1,257.59000000000003,268,Randomizer Intern Program,matthewdwood82,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,12,4,118.89,7,127.71,L,8.819999999999993,264,246.6,286,"Your Mother, Actually….",DrWraith84,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,12,5,190.24,3,67.35,W,122.89000000000001,1,257.59000000000003,268,The Huge Mistaeks,RipSlabcheek,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,12,6,123.5,10,144.79,L,21.289999999999992,185,268.28999999999996,239,aspires,aspires,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,12,7,127.71,4,118.89,W,8.819999999999993,264,246.6,286,AJ's Animals ,TheManSoNice,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,12,8,164.58,9,213.69,L,49.109999999999985,90,378.27,7,All roads,stephensear,Crotch Crickets,jojodancer35
+LTS Bowl - L2,12,9,213.69,8,164.58,W,49.109999999999985,90,378.27,7,Crotch Crickets,jojodancer35,All roads,stephensear
+LTS Bowl - L2,12,10,144.79,6,123.5,W,21.289999999999992,185,268.28999999999996,239,DeadEndFriends,DeadEndFriends,aspires,aspires
+LTS Bowl - L2,12,11,133.97,12,198.05,L,64.08000000000001,44,332.02,64,Dr. Poop Show,Napper,Byronchenko,Byronchenko
+LTS Bowl - L2,12,12,198.05,11,133.97,W,64.08000000000001,44,332.02,64,Byronchenko,Byronchenko,Dr. Poop Show,Napper
+LTS Bowl - L2,13,1,195.57,12,104.44,W,91.13,10,300.01,151,Vandelay Industries,DGo81,Byronchenko,Byronchenko
+LTS Bowl - L2,13,2,160.79,5,170.91,L,10.120000000000005,260,331.7,65,Natanab,Natanab,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,13,3,116.34,4,168.34,L,52,83,284.68,202,Randomizer Intern Program,matthewdwood82,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,13,4,168.34,3,116.34,W,52,83,284.68,202,"Your Mother, Actually….",DrWraith84,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,13,5,170.91,2,160.79,W,10.120000000000005,260,331.7,65,The Huge Mistaeks,RipSlabcheek,Natanab,Natanab
+LTS Bowl - L2,13,6,136.28,11,98.05,W,38.230000000000004,124,234.32999999999998,298,aspires,aspires,Dr. Poop Show,Napper
+LTS Bowl - L2,13,7,177.19,9,156.24,W,20.94999999999999,186,333.43,61,AJ's Animals ,TheManSoNice,Crotch Crickets,jojodancer35
+LTS Bowl - L2,13,8,130.22,10,130.57,L,0.3499999999999943,329,260.78999999999996,258,All roads,stephensear,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,13,9,156.24,7,177.19,L,20.94999999999999,186,333.43,61,Crotch Crickets,jojodancer35,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,13,10,130.57,8,130.22,W,0.3499999999999943,329,260.78999999999996,258,DeadEndFriends,DeadEndFriends,All roads,stephensear
+LTS Bowl - L2,13,11,98.05,6,136.28,L,38.230000000000004,124,234.32999999999998,298,Dr. Poop Show,Napper,aspires,aspires
+LTS Bowl - L2,13,12,104.44,1,195.57,L,91.13,10,300.01,151,Byronchenko,Byronchenko,Vandelay Industries,DGo81
+LTS Bowl - L2,14,1,0,6,4.74,NA,4.74,296,4.74,331,Vandelay Industries,DGo81,aspires,aspires
+LTS Bowl - L2,14,2,8.05,12,0,NA,8.05,269,8.05,328,Natanab,Natanab,Byronchenko,Byronchenko
+LTS Bowl - L2,14,3,22.35,9,0,NA,22.35,178,22.35,318,Randomizer Intern Program,matthewdwood82,Crotch Crickets,jojodancer35
+LTS Bowl - L2,14,4,19.5,5,0,NA,19.5,197,19.5,320,"Your Mother, Actually….",DrWraith84,The Huge Mistaeks,RipSlabcheek
+LTS Bowl - L2,14,5,0,4,19.5,NA,19.5,197,19.5,320,The Huge Mistaeks,RipSlabcheek,"Your Mother, Actually….",DrWraith84
+LTS Bowl - L2,14,6,4.74,1,0,NA,4.74,296,4.74,331,aspires,aspires,Vandelay Industries,DGo81
+LTS Bowl - L2,14,7,15.55,10,0,NA,15.55,221,15.55,322,AJ's Animals ,TheManSoNice,DeadEndFriends,DeadEndFriends
+LTS Bowl - L2,14,8,10.7,11,0,NA,10.7,254,10.7,326,All roads,stephensear,Dr. Poop Show,Napper
+LTS Bowl - L2,14,9,0,3,22.35,NA,22.35,178,22.35,318,Crotch Crickets,jojodancer35,Randomizer Intern Program,matthewdwood82
+LTS Bowl - L2,14,10,0,7,15.55,NA,15.55,221,15.55,322,DeadEndFriends,DeadEndFriends,AJ's Animals ,TheManSoNice
+LTS Bowl - L2,14,11,0,8,10.7,NA,10.7,254,10.7,326,Dr. Poop Show,Napper,All roads,stephensear
+LTS Bowl - L2,14,12,0,2,8.05,NA,8.05,269,8.05,328,Byronchenko,Byronchenko,Natanab,Natanab
+The Only Legitimate LTS Bowl League - L3,1,1,167.63,12,168.01,L,0.37999999999999545,328,335.64,56,johnnysmomskid,johnnysmomskid,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,1,2,175.16,5,161.63,W,13.530000000000001,234,336.78999999999996,53,Speaks Kindly Holds Knife,Deredactyl,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,1,3,153.35,8,160.54,L,7.189999999999998,278,313.89,116,Closet Poopers,coots1185,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,1,4,199.93,6,157.16,W,42.77000000000001,111,357.09000000000003,29,Turd Ferguson,TurdFergusonFF,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,1,5,161.63,2,175.16,L,13.530000000000001,234,336.78999999999996,53,39ers,tripp39,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,1,6,157.16,4,199.93,L,42.77000000000001,111,357.09000000000003,29,The WOKE FAAB,reginaldo,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,1,7,147.11,9,158.51,L,11.399999999999977,245,305.62,140,SycamoreFlynns,SycamoreFlynns,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,1,8,160.54,3,153.35,W,7.189999999999998,278,313.89,116,Egg Chasers,alexewart,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,1,9,158.51,7,147.11,W,11.399999999999977,245,305.62,140,WilhelmTilt,ringular,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,1,10,206.63,11,125.04,W,81.58999999999999,20,331.67,66,SOTBD,SOTBD,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,1,11,125.04,10,206.63,L,81.58999999999999,20,331.67,66,Greenhorns,D3M090,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,1,12,168.01,1,167.63,W,0.37999999999999545,328,335.64,56,caemeron,caemeron,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,2,1,188.11,4,135.57,W,52.54000000000002,80,323.68,88,johnnysmomskid,johnnysmomskid,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,2,2,170.83,10,199.93,L,29.099999999999994,154,370.76,12,Speaks Kindly Holds Knife,Deredactyl,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,2,3,85.52,9,110.11,L,24.590000000000003,167,195.63,311,Closet Poopers,coots1185,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,2,4,135.57,1,188.11,L,52.54000000000002,80,323.68,88,Turd Ferguson,TurdFergusonFF,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,2,5,114.1,12,147.67,L,33.56999999999999,139,261.77,256,39ers,tripp39,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,2,6,183.83,8,123.83,W,60.000000000000014,61,307.66,136,The WOKE FAAB,reginaldo,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,2,7,164.41,11,153.34,W,11.069999999999993,249,317.75,106,SycamoreFlynns,SycamoreFlynns,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,2,8,123.83,6,183.83,L,60.000000000000014,61,307.66,136,Egg Chasers,alexewart,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,2,9,110.11,3,85.52,W,24.590000000000003,167,195.63,311,WilhelmTilt,ringular,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,2,10,199.93,2,170.83,W,29.099999999999994,154,370.76,12,SOTBD,SOTBD,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,2,11,153.34,7,164.41,L,11.069999999999993,249,317.75,106,Greenhorns,D3M090,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,2,12,147.67,5,114.1,W,33.56999999999999,139,261.77,256,caemeron,caemeron,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,3,1,160.37,8,203.25,L,42.879999999999995,110,363.62,23,johnnysmomskid,johnnysmomskid,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,3,2,140.71,7,212.26,L,71.54999999999998,32,352.97,36,Speaks Kindly Holds Knife,Deredactyl,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,3,3,146.63,6,193.24,L,46.610000000000014,94,339.87,47,Closet Poopers,coots1185,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,3,4,124.57,5,98.1,W,26.47,161,222.67,307,Turd Ferguson,TurdFergusonFF,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,3,5,98.1,4,124.57,L,26.47,161,222.67,307,39ers,tripp39,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,3,6,193.24,3,146.63,W,46.610000000000014,94,339.87,47,The WOKE FAAB,reginaldo,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,3,7,212.26,2,140.71,W,71.54999999999998,32,352.97,36,SycamoreFlynns,SycamoreFlynns,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,3,8,203.25,1,160.37,W,42.879999999999995,110,363.62,23,Egg Chasers,alexewart,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,3,9,127.82,11,175.6,L,47.78,92,303.41999999999996,144,WilhelmTilt,ringular,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,3,10,121.33,12,185.32,L,63.989999999999995,46,306.65,138,SOTBD,SOTBD,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,3,11,175.6,9,127.82,W,47.78,92,303.41999999999996,144,Greenhorns,D3M090,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,3,12,185.32,10,121.33,W,63.989999999999995,46,306.65,138,caemeron,caemeron,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,4,1,170.61,3,204.67,L,34.059999999999974,137,375.28,8,johnnysmomskid,johnnysmomskid,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,4,2,174.96,11,197.68,L,22.72,175,372.64,9,Speaks Kindly Holds Knife,Deredactyl,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,4,3,204.67,1,170.61,W,34.059999999999974,137,375.28,8,Closet Poopers,coots1185,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,4,4,156.32,10,115.54,W,40.77999999999999,119,271.86,227,Turd Ferguson,TurdFergusonFF,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,4,5,133.92,8,145.18,L,11.26000000000002,248,279.1,211,39ers,tripp39,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,4,6,128.61,9,190.24,L,61.629999999999995,58,318.85,102,The WOKE FAAB,reginaldo,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,4,7,169.33,12,180.69,L,11.359999999999985,246,350.02,38,SycamoreFlynns,SycamoreFlynns,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,4,8,145.18,5,133.92,W,11.26000000000002,248,279.1,211,Egg Chasers,alexewart,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,4,9,190.24,6,128.61,W,61.629999999999995,58,318.85,102,WilhelmTilt,ringular,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,4,10,115.54,4,156.32,L,40.77999999999999,119,271.86,227,SOTBD,SOTBD,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,4,11,197.68,2,174.96,W,22.72,175,372.64,9,Greenhorns,D3M090,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,4,12,180.69,7,169.33,W,11.359999999999985,246,350.02,38,caemeron,caemeron,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,5,1,126.15,6,187.01,L,60.859999999999985,59,313.15999999999997,122,johnnysmomskid,johnnysmomskid,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,5,2,160.69,9,167.3,L,6.610000000000014,283,327.99,78,Speaks Kindly Holds Knife,Deredactyl,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,5,3,148.27,5,138.85,W,9.420000000000016,262,287.12,195,Closet Poopers,coots1185,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,5,4,156.94,7,134.1,W,22.840000000000003,174,291.03999999999996,184,Turd Ferguson,TurdFergusonFF,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,5,5,138.85,3,148.27,L,9.420000000000016,262,287.12,195,39ers,tripp39,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,5,6,187.01,1,126.15,W,60.859999999999985,59,313.15999999999997,122,The WOKE FAAB,reginaldo,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,5,7,134.1,4,156.94,L,22.840000000000003,174,291.03999999999996,184,SycamoreFlynns,SycamoreFlynns,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,5,8,182.27,10,161.83,W,20.439999999999998,193,344.1,43,Egg Chasers,alexewart,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,5,9,167.3,2,160.69,W,6.610000000000014,283,327.99,78,WilhelmTilt,ringular,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,5,10,161.83,8,182.27,L,20.439999999999998,193,344.1,43,SOTBD,SOTBD,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,5,11,115.53,12,192.77,L,77.24000000000001,24,308.3,134,Greenhorns,D3M090,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,5,12,192.77,11,115.53,W,77.24000000000001,24,308.3,134,caemeron,caemeron,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,6,1,138.02,9,133.2,W,4.820000000000022,294,271.22,230,johnnysmomskid,johnnysmomskid,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,6,2,138.21,12,125.21,W,13.000000000000014,236,263.42,252,Speaks Kindly Holds Knife,Deredactyl,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,6,3,125.78,10,162.29,L,36.50999999999999,129,288.07,193,Closet Poopers,coots1185,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,6,4,137.2,11,120.45,W,16.749999999999986,213,257.65,267,Turd Ferguson,TurdFergusonFF,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,6,5,95.46,6,128.38,L,32.92,143,223.83999999999997,306,39ers,tripp39,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,6,6,128.38,5,95.46,W,32.92,143,223.83999999999997,306,The WOKE FAAB,reginaldo,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,6,7,149.35,8,169.18,L,19.830000000000013,196,318.53,103,SycamoreFlynns,SycamoreFlynns,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,6,8,169.18,7,149.35,W,19.830000000000013,196,318.53,103,Egg Chasers,alexewart,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,6,9,133.2,1,138.02,L,4.820000000000022,294,271.22,230,WilhelmTilt,ringular,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,6,10,162.29,3,125.78,W,36.50999999999999,129,288.07,193,SOTBD,SOTBD,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,6,11,120.45,4,137.2,L,16.749999999999986,213,257.65,267,Greenhorns,D3M090,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,6,12,125.21,2,138.21,L,13.000000000000014,236,263.42,252,caemeron,caemeron,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,7,1,129.42,5,129.03,W,0.38999999999998636,327,258.45,264,johnnysmomskid,johnnysmomskid,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,7,2,144.5,4,181.22,L,36.72,127,325.72,85,Speaks Kindly Holds Knife,Deredactyl,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,7,3,153.32,7,166.86,L,13.54000000000002,233,320.18,97,Closet Poopers,coots1185,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,7,4,181.22,2,144.5,W,36.72,127,325.72,85,Turd Ferguson,TurdFergusonFF,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,7,5,129.03,1,129.42,L,0.38999999999998636,327,258.45,264,39ers,tripp39,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,7,6,132.97,10,143.76,L,10.789999999999992,252,276.73,215,The WOKE FAAB,reginaldo,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,7,7,166.86,3,153.32,W,13.54000000000002,233,320.18,97,SycamoreFlynns,SycamoreFlynns,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,7,8,121.6,11,167.05,L,45.45000000000002,98,288.65,192,Egg Chasers,alexewart,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,7,9,175,12,181.06,L,6.060000000000002,285,356.06,31,WilhelmTilt,ringular,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,7,10,143.76,6,132.97,W,10.789999999999992,252,276.73,215,SOTBD,SOTBD,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,7,11,167.05,8,121.6,W,45.45000000000002,98,288.65,192,Greenhorns,D3M090,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,7,12,181.06,9,175,W,6.060000000000002,285,356.06,31,caemeron,caemeron,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,8,1,141.55,10,152.33,L,10.780000000000001,253,293.88,175,johnnysmomskid,johnnysmomskid,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,8,2,114.48,8,138.77,L,24.290000000000006,169,253.25,278,Speaks Kindly Holds Knife,Deredactyl,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,8,3,183.59,11,136.25,W,47.34,93,319.84000000000003,99,Closet Poopers,coots1185,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,8,4,159.93,12,154.53,W,5.400000000000006,288,314.46000000000004,115,Turd Ferguson,TurdFergusonFF,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,8,5,123.29,9,192.87,L,69.58,36,316.16,110,39ers,tripp39,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,8,6,132.98,7,163.5,L,30.52000000000001,150,296.48,167,The WOKE FAAB,reginaldo,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,8,7,163.5,6,132.98,W,30.52000000000001,150,296.48,167,SycamoreFlynns,SycamoreFlynns,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,8,8,138.77,2,114.48,W,24.290000000000006,169,253.25,278,Egg Chasers,alexewart,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,8,9,192.87,5,123.29,W,69.58,36,316.16,110,WilhelmTilt,ringular,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,8,10,152.33,1,141.55,W,10.780000000000001,253,293.88,175,SOTBD,SOTBD,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,8,11,136.25,3,183.59,L,47.34,93,319.84000000000003,99,Greenhorns,D3M090,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,8,12,154.53,4,159.93,L,5.400000000000006,288,314.46000000000004,115,caemeron,caemeron,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,9,1,189.92,7,165.28,W,24.639999999999986,166,355.2,32,johnnysmomskid,johnnysmomskid,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,9,2,128.12,3,136.39,L,8.269999999999982,268,264.51,248,Speaks Kindly Holds Knife,Deredactyl,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,9,3,136.39,2,128.12,W,8.269999999999982,268,264.51,248,Closet Poopers,coots1185,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,9,4,155.19,9,136.06,W,19.129999999999995,201,291.25,182,Turd Ferguson,TurdFergusonFF,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,9,5,106.33,10,140.49,L,34.16000000000001,136,246.82,284,39ers,tripp39,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,9,6,121.06,11,122.9,L,1.8400000000000034,312,243.96,289,The WOKE FAAB,reginaldo,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,9,7,165.28,1,189.92,L,24.639999999999986,166,355.2,32,SycamoreFlynns,SycamoreFlynns,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,9,8,133.4,12,139.64,L,6.239999999999981,284,273.03999999999996,222,Egg Chasers,alexewart,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,9,9,136.06,4,155.19,L,19.129999999999995,201,291.25,182,WilhelmTilt,ringular,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,9,10,140.49,5,106.33,W,34.16000000000001,136,246.82,284,SOTBD,SOTBD,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,9,11,122.9,6,121.06,W,1.8400000000000034,312,243.96,289,Greenhorns,D3M090,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,9,12,139.64,8,133.4,W,6.239999999999981,284,273.03999999999996,222,caemeron,caemeron,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,10,1,126.47,11,196.39,L,69.91999999999999,35,322.86,91,johnnysmomskid,johnnysmomskid,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,10,2,142.97,6,115.56,W,27.409999999999997,157,258.53,263,Speaks Kindly Holds Knife,Deredactyl,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,10,3,157.73,12,169.07,L,11.340000000000003,247,326.79999999999995,81,Closet Poopers,coots1185,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,10,4,158.32,8,140.53,W,17.789999999999992,206,298.85,156,Turd Ferguson,TurdFergusonFF,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,10,5,159.29,7,135.5,W,23.789999999999992,170,294.78999999999996,172,39ers,tripp39,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,10,6,115.56,2,142.97,L,27.409999999999997,157,258.53,263,The WOKE FAAB,reginaldo,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,10,7,135.5,5,159.29,L,23.789999999999992,170,294.78999999999996,172,SycamoreFlynns,SycamoreFlynns,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,10,8,140.53,4,158.32,L,17.789999999999992,206,298.85,156,Egg Chasers,alexewart,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,10,9,161.7,10,165.99,L,4.2900000000000205,301,327.69,79,WilhelmTilt,ringular,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,10,10,165.99,9,161.7,W,4.2900000000000205,301,327.69,79,SOTBD,SOTBD,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,10,11,196.39,1,126.47,W,69.91999999999999,35,322.86,91,Greenhorns,D3M090,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,10,12,169.07,3,157.73,W,11.340000000000003,247,326.79999999999995,81,caemeron,caemeron,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,11,1,127.02,2,106.5,W,20.519999999999996,191,233.51999999999998,300,johnnysmomskid,johnnysmomskid,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,11,2,106.5,1,127.02,L,20.519999999999996,191,233.51999999999998,300,Speaks Kindly Holds Knife,Deredactyl,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,11,3,132.03,4,165.16,L,33.129999999999995,142,297.19,165,Closet Poopers,coots1185,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,11,4,165.16,3,132.03,W,33.129999999999995,142,297.19,165,Turd Ferguson,TurdFergusonFF,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,11,5,138.94,11,128.01,W,10.930000000000007,251,266.95,243,39ers,tripp39,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,11,6,67.1,12,182.16,L,115.06,3,249.26,281,The WOKE FAAB,reginaldo,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,11,7,90.25,10,169.29,L,79.03999999999999,22,259.53999999999996,262,SycamoreFlynns,SycamoreFlynns,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,11,8,128.17,9,127.6,W,0.5699999999999932,325,255.76999999999998,272,Egg Chasers,alexewart,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,11,9,127.6,8,128.17,L,0.5699999999999932,325,255.76999999999998,272,WilhelmTilt,ringular,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,11,10,169.29,7,90.25,W,79.03999999999999,22,259.53999999999996,262,SOTBD,SOTBD,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,11,11,128.01,5,138.94,L,10.930000000000007,251,266.95,243,Greenhorns,D3M090,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,11,12,182.16,6,67.1,W,115.06,3,249.26,281,caemeron,caemeron,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,12,1,174.52,12,214.62,L,40.099999999999994,120,389.14,5,johnnysmomskid,johnnysmomskid,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,12,2,191.01,5,81.98,W,109.02999999999999,5,272.99,223,Speaks Kindly Holds Knife,Deredactyl,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,12,3,138.34,8,142.81,L,4.469999999999999,299,281.15,207,Closet Poopers,coots1185,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,12,4,196.42,6,121.77,W,74.64999999999999,28,318.19,104,Turd Ferguson,TurdFergusonFF,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,12,5,81.98,2,191.01,L,109.02999999999999,5,272.99,223,39ers,tripp39,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,12,6,121.77,4,196.42,L,74.64999999999999,28,318.19,104,The WOKE FAAB,reginaldo,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,12,7,93.66,9,153.14,L,59.47999999999999,63,246.79999999999998,285,SycamoreFlynns,SycamoreFlynns,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,12,8,142.81,3,138.34,W,4.469999999999999,299,281.15,207,Egg Chasers,alexewart,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,12,9,153.14,7,93.66,W,59.47999999999999,63,246.79999999999998,285,WilhelmTilt,ringular,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,12,10,179.06,11,134.79,W,44.27000000000001,106,313.85,117,SOTBD,SOTBD,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,12,11,134.79,10,179.06,L,44.27000000000001,106,313.85,117,Greenhorns,D3M090,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,12,12,214.62,1,174.52,W,40.099999999999994,120,389.14,5,caemeron,caemeron,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,13,1,129.9,4,151.43,L,21.53,184,281.33000000000004,206,johnnysmomskid,johnnysmomskid,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,13,2,104.33,10,124.99,L,20.659999999999997,189,229.32,303,Speaks Kindly Holds Knife,Deredactyl,SOTBD,SOTBD
+The Only Legitimate LTS Bowl League - L3,13,3,126.89,9,146.04,L,19.14999999999999,200,272.93,224,Closet Poopers,coots1185,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,13,4,151.43,1,129.9,W,21.53,184,281.33000000000004,206,Turd Ferguson,TurdFergusonFF,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,13,5,182.8,12,172.22,W,10.580000000000013,256,355.02,33,39ers,tripp39,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,13,6,117.8,8,135.51,L,17.709999999999994,208,253.31,277,The WOKE FAAB,reginaldo,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,13,7,87.28,11,173.49,L,86.21000000000001,14,260.77,259,SycamoreFlynns,SycamoreFlynns,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,13,8,135.51,6,117.8,W,17.709999999999994,208,253.31,277,Egg Chasers,alexewart,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,13,9,146.04,3,126.89,W,19.14999999999999,200,272.93,224,WilhelmTilt,ringular,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,13,10,124.99,2,104.33,W,20.659999999999997,189,229.32,303,SOTBD,SOTBD,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,13,11,173.49,7,87.28,W,86.21000000000001,14,260.77,259,Greenhorns,D3M090,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,13,12,172.22,5,182.8,L,10.580000000000013,256,355.02,33,caemeron,caemeron,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,14,1,0,8,0,NA,0,334,0,334,johnnysmomskid,johnnysmomskid,Egg Chasers,alexewart
+The Only Legitimate LTS Bowl League - L3,14,2,17.15,7,8.85,NA,8.299999999999999,267,26,315,Speaks Kindly Holds Knife,Deredactyl,SycamoreFlynns,SycamoreFlynns
+The Only Legitimate LTS Bowl League - L3,14,3,15.19,6,0,NA,15.19,224,15.19,324,Closet Poopers,coots1185,The WOKE FAAB,reginaldo
+The Only Legitimate LTS Bowl League - L3,14,4,0,5,12.7,NA,12.7,237,12.7,325,Turd Ferguson,TurdFergusonFF,39ers,tripp39
+The Only Legitimate LTS Bowl League - L3,14,5,12.7,4,0,NA,12.7,237,12.7,325,39ers,tripp39,Turd Ferguson,TurdFergusonFF
+The Only Legitimate LTS Bowl League - L3,14,6,0,3,15.19,NA,15.19,224,15.19,324,The WOKE FAAB,reginaldo,Closet Poopers,coots1185
+The Only Legitimate LTS Bowl League - L3,14,7,8.85,2,17.15,NA,8.299999999999999,267,26,315,SycamoreFlynns,SycamoreFlynns,Speaks Kindly Holds Knife,Deredactyl
+The Only Legitimate LTS Bowl League - L3,14,8,0,1,0,NA,0,334,0,334,Egg Chasers,alexewart,johnnysmomskid,johnnysmomskid
+The Only Legitimate LTS Bowl League - L3,14,9,0,11,15.55,NA,15.55,221,15.55,322,WilhelmTilt,ringular,Greenhorns,D3M090
+The Only Legitimate LTS Bowl League - L3,14,10,0,12,18.75,NA,18.75,205,18.75,321,SOTBD,SOTBD,caemeron,caemeron
+The Only Legitimate LTS Bowl League - L3,14,11,15.55,9,0,NA,15.55,221,15.55,322,Greenhorns,D3M090,WilhelmTilt,ringular
+The Only Legitimate LTS Bowl League - L3,14,12,18.75,10,0,NA,18.75,205,18.75,321,caemeron,caemeron,SOTBD,SOTBD
+LTS Bowl - L4,1,1,175.47,9,210.22,L,34.75,135,385.69,6,The Lib Owners,nak97,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,1,2,128.26,5,181.2,L,52.94,78,309.46,129,Chiotan Deck,apulianas,West Coast Aunt,IreneTurner
+LTS Bowl - L4,1,3,142.22,11,146.93,L,4.710000000000008,297,289.15,190,Trailing Daler,teamdaler,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,1,4,185.09,10,186.29,L,1.1999999999999886,319,371.38,11,Poop on the Cob,Joker1b,Charity Cases,crackofdawn321
+LTS Bowl - L4,1,5,181.2,2,128.26,W,52.94,78,309.46,129,West Coast Aunt,IreneTurner,Chiotan Deck,apulianas
+LTS Bowl - L4,1,6,145.72,8,96.46,W,49.260000000000005,88,242.18,290,The Glorious Process,armandoguzman,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,1,7,159.78,12,160.64,L,0.8599999999999852,322,320.41999999999996,96,outshine13,outshine13,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,1,8,96.46,6,145.72,L,49.260000000000005,88,242.18,290,SLOPPY STEAKS,CommieEsq,The Glorious Process,armandoguzman
+LTS Bowl - L4,1,9,210.22,1,175.47,W,34.75,135,385.69,6,Bowers to your Sensei,Bmullin105,The Lib Owners,nak97
+LTS Bowl - L4,1,10,186.29,4,185.09,W,1.1999999999999886,319,371.38,11,Charity Cases,crackofdawn321,Poop on the Cob,Joker1b
+LTS Bowl - L4,1,11,146.93,3,142.22,W,4.710000000000008,297,289.15,190,Trailer Park Pimpin',JusCasKarDad,Trailing Daler,teamdaler
+LTS Bowl - L4,1,12,160.64,7,159.78,W,0.8599999999999852,322,320.41999999999996,96,Joe Milton Piss Missiles,gogata12345,outshine13,outshine13
+LTS Bowl - L4,2,1,121.6,8,163.81,L,42.21000000000001,115,285.40999999999997,200,The Lib Owners,nak97,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,2,2,238.18,12,118.26,W,119.92,2,356.44,30,Chiotan Deck,apulianas,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,2,3,120.54,9,141.25,L,20.709999999999994,188,261.79,255,Trailing Daler,teamdaler,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,2,4,146.07,5,141.41,W,4.659999999999997,298,287.48,194,Poop on the Cob,Joker1b,West Coast Aunt,IreneTurner
+LTS Bowl - L4,2,5,141.41,4,146.07,L,4.659999999999997,298,287.48,194,West Coast Aunt,IreneTurner,Poop on the Cob,Joker1b
+LTS Bowl - L4,2,6,192.14,7,123.8,W,68.33999999999999,41,315.94,111,The Glorious Process,armandoguzman,outshine13,outshine13
+LTS Bowl - L4,2,7,123.8,6,192.14,L,68.33999999999999,41,315.94,111,outshine13,outshine13,The Glorious Process,armandoguzman
+LTS Bowl - L4,2,8,163.81,1,121.6,W,42.21000000000001,115,285.40999999999997,200,SLOPPY STEAKS,CommieEsq,The Lib Owners,nak97
+LTS Bowl - L4,2,9,141.25,3,120.54,W,20.709999999999994,188,261.79,255,Bowers to your Sensei,Bmullin105,Trailing Daler,teamdaler
+LTS Bowl - L4,2,10,162.45,11,127,W,35.44999999999999,131,289.45,189,Charity Cases,crackofdawn321,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,2,11,127,10,162.45,L,35.44999999999999,131,289.45,189,Trailer Park Pimpin',JusCasKarDad,Charity Cases,crackofdawn321
+LTS Bowl - L4,2,12,118.26,2,238.18,L,119.92,2,356.44,30,Joe Milton Piss Missiles,gogata12345,Chiotan Deck,apulianas
+LTS Bowl - L4,3,1,163.47,7,166.25,L,2.780000000000001,305,329.72,73,The Lib Owners,nak97,outshine13,outshine13
+LTS Bowl - L4,3,2,168.33,6,102.62,W,65.71000000000001,43,270.95000000000005,231,Chiotan Deck,apulianas,The Glorious Process,armandoguzman
+LTS Bowl - L4,3,3,121.24,8,165.83,L,44.59000000000002,104,287.07,196,Trailing Daler,teamdaler,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,3,4,169.02,11,106.62,W,62.400000000000006,55,275.64,216,Poop on the Cob,Joker1b,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,3,5,169.35,12,124.61,W,44.739999999999995,103,293.96,174,West Coast Aunt,IreneTurner,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,3,6,102.62,2,168.33,L,65.71000000000001,43,270.95000000000005,231,The Glorious Process,armandoguzman,Chiotan Deck,apulianas
+LTS Bowl - L4,3,7,166.25,1,163.47,W,2.780000000000001,305,329.72,73,outshine13,outshine13,The Lib Owners,nak97
+LTS Bowl - L4,3,8,165.83,3,121.24,W,44.59000000000002,104,287.07,196,SLOPPY STEAKS,CommieEsq,Trailing Daler,teamdaler
+LTS Bowl - L4,3,9,178.6,10,183.82,L,5.219999999999999,291,362.41999999999996,25,Bowers to your Sensei,Bmullin105,Charity Cases,crackofdawn321
+LTS Bowl - L4,3,10,183.82,9,178.6,W,5.219999999999999,291,362.41999999999996,25,Charity Cases,crackofdawn321,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,3,11,106.62,4,169.02,L,62.400000000000006,55,275.64,216,Trailer Park Pimpin',JusCasKarDad,Poop on the Cob,Joker1b
+LTS Bowl - L4,3,12,124.61,5,169.35,L,44.739999999999995,103,293.96,174,Joe Milton Piss Missiles,gogata12345,West Coast Aunt,IreneTurner
+LTS Bowl - L4,4,1,149.62,2,135.8,W,13.819999999999993,231,285.42,199,The Lib Owners,nak97,Chiotan Deck,apulianas
+LTS Bowl - L4,4,2,135.8,1,149.62,L,13.819999999999993,231,285.42,199,Chiotan Deck,apulianas,The Lib Owners,nak97
+LTS Bowl - L4,4,3,127.15,7,190.91,L,63.75999999999999,48,318.06,105,Trailing Daler,teamdaler,outshine13,outshine13
+LTS Bowl - L4,4,4,146.35,12,173.69,L,27.340000000000003,158,320.03999999999996,98,Poop on the Cob,Joker1b,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,4,5,166.78,6,107.51,W,59.269999999999996,64,274.29,220,West Coast Aunt,IreneTurner,The Glorious Process,armandoguzman
+LTS Bowl - L4,4,6,107.51,5,166.78,L,59.269999999999996,64,274.29,220,The Glorious Process,armandoguzman,West Coast Aunt,IreneTurner
+LTS Bowl - L4,4,7,190.91,3,127.15,W,63.75999999999999,48,318.06,105,outshine13,outshine13,Trailing Daler,teamdaler
+LTS Bowl - L4,4,8,173.05,10,194.68,L,21.629999999999995,183,367.73,15,SLOPPY STEAKS,CommieEsq,Charity Cases,crackofdawn321
+LTS Bowl - L4,4,9,159.63,11,205.04,L,45.41,99,364.66999999999996,21,Bowers to your Sensei,Bmullin105,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,4,10,194.68,8,173.05,W,21.629999999999995,183,367.73,15,Charity Cases,crackofdawn321,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,4,11,205.04,9,159.63,W,45.41,99,364.66999999999996,21,Trailer Park Pimpin',JusCasKarDad,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,4,12,173.69,4,146.35,W,27.340000000000003,158,320.03999999999996,98,Joe Milton Piss Missiles,gogata12345,Poop on the Cob,Joker1b
+LTS Bowl - L4,5,1,212.89,5,129.23,W,83.66,16,342.12,45,The Lib Owners,nak97,West Coast Aunt,IreneTurner
+LTS Bowl - L4,5,2,169.39,3,133.84,W,35.54999999999998,130,303.23,145,Chiotan Deck,apulianas,Trailing Daler,teamdaler
+LTS Bowl - L4,5,3,133.84,2,169.39,L,35.54999999999998,130,303.23,145,Trailing Daler,teamdaler,Chiotan Deck,apulianas
+LTS Bowl - L4,5,4,199.33,9,199.66,L,0.3299999999999841,330,398.99,2,Poop on the Cob,Joker1b,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,5,5,129.23,1,212.89,L,83.66,16,342.12,45,West Coast Aunt,IreneTurner,The Lib Owners,nak97
+LTS Bowl - L4,5,6,83.29,12,161.67,L,78.37999999999998,23,244.95999999999998,288,The Glorious Process,armandoguzman,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,5,7,183.71,10,131.53,W,52.18000000000001,82,315.24,114,outshine13,outshine13,Charity Cases,crackofdawn321
+LTS Bowl - L4,5,8,160.12,11,138.43,W,21.689999999999998,182,298.55,157,SLOPPY STEAKS,CommieEsq,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,5,9,199.66,4,199.33,W,0.3299999999999841,330,398.99,2,Bowers to your Sensei,Bmullin105,Poop on the Cob,Joker1b
+LTS Bowl - L4,5,10,131.53,7,183.71,L,52.18000000000001,82,315.24,114,Charity Cases,crackofdawn321,outshine13,outshine13
+LTS Bowl - L4,5,11,138.43,8,160.12,L,21.689999999999998,182,298.55,157,Trailer Park Pimpin',JusCasKarDad,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,5,12,161.67,6,83.29,W,78.37999999999998,23,244.95999999999998,288,Joe Milton Piss Missiles,gogata12345,The Glorious Process,armandoguzman
+LTS Bowl - L4,6,1,172.55,12,156.54,W,16.01000000000002,218,329.09000000000003,76,The Lib Owners,nak97,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,6,2,106.02,10,169.09,L,63.07000000000001,53,275.11,217,Chiotan Deck,apulianas,Charity Cases,crackofdawn321
+LTS Bowl - L4,6,3,93.4,5,164.82,L,71.41999999999999,33,258.22,265,Trailing Daler,teamdaler,West Coast Aunt,IreneTurner
+LTS Bowl - L4,6,4,142.29,6,121.63,W,20.659999999999997,189,263.91999999999996,251,Poop on the Cob,Joker1b,The Glorious Process,armandoguzman
+LTS Bowl - L4,6,5,164.82,3,93.4,W,71.41999999999999,33,258.22,265,West Coast Aunt,IreneTurner,Trailing Daler,teamdaler
+LTS Bowl - L4,6,6,121.63,4,142.29,L,20.659999999999997,189,263.91999999999996,251,The Glorious Process,armandoguzman,Poop on the Cob,Joker1b
+LTS Bowl - L4,6,7,136.53,11,104.18,W,32.349999999999994,144,240.71,294,outshine13,outshine13,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,6,8,125.68,9,126.38,L,0.6999999999999886,324,252.06,279,SLOPPY STEAKS,CommieEsq,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,6,9,126.38,8,125.68,W,0.6999999999999886,324,252.06,279,Bowers to your Sensei,Bmullin105,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,6,10,169.09,2,106.02,W,63.07000000000001,53,275.11,217,Charity Cases,crackofdawn321,Chiotan Deck,apulianas
+LTS Bowl - L4,6,11,104.18,7,136.53,L,32.349999999999994,144,240.71,294,Trailer Park Pimpin',JusCasKarDad,outshine13,outshine13
+LTS Bowl - L4,6,12,156.54,1,172.55,L,16.01000000000002,218,329.09000000000003,76,Joe Milton Piss Missiles,gogata12345,The Lib Owners,nak97
+LTS Bowl - L4,7,1,147.77,6,117.05,W,30.720000000000013,149,264.82,247,The Lib Owners,nak97,The Glorious Process,armandoguzman
+LTS Bowl - L4,7,2,180.1,11,192.14,L,12.039999999999992,242,372.24,10,Chiotan Deck,apulianas,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,7,3,64.7,12,161.08,L,96.38000000000001,8,225.78000000000003,305,Trailing Daler,teamdaler,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,7,4,135.88,8,148.53,L,12.650000000000006,238,284.40999999999997,204,Poop on the Cob,Joker1b,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,7,5,153.93,10,143.6,W,10.330000000000013,258,297.53,161,West Coast Aunt,IreneTurner,Charity Cases,crackofdawn321
+LTS Bowl - L4,7,6,117.05,1,147.77,L,30.720000000000013,149,264.82,247,The Glorious Process,armandoguzman,The Lib Owners,nak97
+LTS Bowl - L4,7,7,177.29,9,157.13,W,20.159999999999997,195,334.41999999999996,58,outshine13,outshine13,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,7,8,148.53,4,135.88,W,12.650000000000006,238,284.40999999999997,204,SLOPPY STEAKS,CommieEsq,Poop on the Cob,Joker1b
+LTS Bowl - L4,7,9,157.13,7,177.29,L,20.159999999999997,195,334.41999999999996,58,Bowers to your Sensei,Bmullin105,outshine13,outshine13
+LTS Bowl - L4,7,10,143.6,5,153.93,L,10.330000000000013,258,297.53,161,Charity Cases,crackofdawn321,West Coast Aunt,IreneTurner
+LTS Bowl - L4,7,11,192.14,2,180.1,W,12.039999999999992,242,372.24,10,Trailer Park Pimpin',JusCasKarDad,Chiotan Deck,apulianas
+LTS Bowl - L4,7,12,161.08,3,64.7,W,96.38000000000001,8,225.78000000000003,305,Joe Milton Piss Missiles,gogata12345,Trailing Daler,teamdaler
+LTS Bowl - L4,8,1,109.41,4,175.8,L,66.39000000000001,42,285.21000000000004,201,The Lib Owners,nak97,Poop on the Cob,Joker1b
+LTS Bowl - L4,8,2,129.16,9,200.71,L,71.55000000000001,31,329.87,72,Chiotan Deck,apulianas,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,8,3,92.53,6,156.23,L,63.69999999999999,49,248.76,283,Trailing Daler,teamdaler,The Glorious Process,armandoguzman
+LTS Bowl - L4,8,4,175.8,1,109.41,W,66.39000000000001,42,285.21000000000004,201,Poop on the Cob,Joker1b,The Lib Owners,nak97
+LTS Bowl - L4,8,5,110.3,11,199.09,L,88.79,11,309.39,130,West Coast Aunt,IreneTurner,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,8,6,156.23,3,92.53,W,63.69999999999999,49,248.76,283,The Glorious Process,armandoguzman,Trailing Daler,teamdaler
+LTS Bowl - L4,8,7,193.35,8,130.11,W,63.23999999999998,52,323.46000000000004,89,outshine13,outshine13,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,8,8,130.11,7,193.35,L,63.23999999999998,52,323.46000000000004,89,SLOPPY STEAKS,CommieEsq,outshine13,outshine13
+LTS Bowl - L4,8,9,200.71,2,129.16,W,71.55000000000001,31,329.87,72,Bowers to your Sensei,Bmullin105,Chiotan Deck,apulianas
+LTS Bowl - L4,8,10,147.03,12,149.71,L,2.680000000000007,307,296.74,166,Charity Cases,crackofdawn321,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,8,11,199.09,5,110.3,W,88.79,11,309.39,130,Trailer Park Pimpin',JusCasKarDad,West Coast Aunt,IreneTurner
+LTS Bowl - L4,8,12,149.71,10,147.03,W,2.680000000000007,307,296.74,166,Joe Milton Piss Missiles,gogata12345,Charity Cases,crackofdawn321
+LTS Bowl - L4,9,1,113.92,3,126.11,L,12.189999999999998,241,240.03,295,The Lib Owners,nak97,Trailing Daler,teamdaler
+LTS Bowl - L4,9,2,146.85,8,128.06,W,18.789999999999992,204,274.90999999999997,218,Chiotan Deck,apulianas,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,9,3,126.11,1,113.92,W,12.189999999999998,241,240.03,295,Trailing Daler,teamdaler,The Lib Owners,nak97
+LTS Bowl - L4,9,4,155.09,7,147.29,W,7.800000000000011,273,302.38,148,Poop on the Cob,Joker1b,outshine13,outshine13
+LTS Bowl - L4,9,5,175.16,9,131.86,W,43.29999999999998,109,307.02,137,West Coast Aunt,IreneTurner,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,9,6,107.65,10,150.22,L,42.56999999999999,113,257.87,266,The Glorious Process,armandoguzman,Charity Cases,crackofdawn321
+LTS Bowl - L4,9,7,147.29,4,155.09,L,7.800000000000011,273,302.38,148,outshine13,outshine13,Poop on the Cob,Joker1b
+LTS Bowl - L4,9,8,128.06,2,146.85,L,18.789999999999992,204,274.90999999999997,218,SLOPPY STEAKS,CommieEsq,Chiotan Deck,apulianas
+LTS Bowl - L4,9,9,131.86,5,175.16,L,43.29999999999998,109,307.02,137,Bowers to your Sensei,Bmullin105,West Coast Aunt,IreneTurner
+LTS Bowl - L4,9,10,150.22,6,107.65,W,42.56999999999999,113,257.87,266,Charity Cases,crackofdawn321,The Glorious Process,armandoguzman
+LTS Bowl - L4,9,11,103.44,12,153.64,L,50.19999999999999,87,257.08,269,Trailer Park Pimpin',JusCasKarDad,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,9,12,153.64,11,103.44,W,50.19999999999999,87,257.08,269,Joe Milton Piss Missiles,gogata12345,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,10,1,156.58,10,178.46,L,21.879999999999995,180,335.04,57,The Lib Owners,nak97,Charity Cases,crackofdawn321
+LTS Bowl - L4,10,2,153.22,7,131.44,W,21.78,181,284.65999999999997,203,Chiotan Deck,apulianas,outshine13,outshine13
+LTS Bowl - L4,10,3,128.93,4,209.14,L,80.20999999999998,21,338.07,50,Trailing Daler,teamdaler,Poop on the Cob,Joker1b
+LTS Bowl - L4,10,4,209.14,3,128.93,W,80.20999999999998,21,338.07,50,Poop on the Cob,Joker1b,Trailing Daler,teamdaler
+LTS Bowl - L4,10,5,166.3,8,191.72,L,25.419999999999987,165,358.02,28,West Coast Aunt,IreneTurner,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,10,6,95.9,11,154.09,L,58.19,66,249.99,280,The Glorious Process,armandoguzman,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,10,7,131.44,2,153.22,L,21.78,181,284.65999999999997,203,outshine13,outshine13,Chiotan Deck,apulianas
+LTS Bowl - L4,10,8,191.72,5,166.3,W,25.419999999999987,165,358.02,28,SLOPPY STEAKS,CommieEsq,West Coast Aunt,IreneTurner
+LTS Bowl - L4,10,9,144.21,12,146.83,L,2.6200000000000045,308,291.04,183,Bowers to your Sensei,Bmullin105,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,10,10,178.46,1,156.58,W,21.879999999999995,180,335.04,57,Charity Cases,crackofdawn321,The Lib Owners,nak97
+LTS Bowl - L4,10,11,154.09,6,95.9,W,58.19,66,249.99,280,Trailer Park Pimpin',JusCasKarDad,The Glorious Process,armandoguzman
+LTS Bowl - L4,10,12,146.83,9,144.21,W,2.6200000000000045,308,291.04,183,Joe Milton Piss Missiles,gogata12345,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,11,1,170.99,11,148.34,W,22.650000000000006,176,319.33000000000004,101,The Lib Owners,nak97,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,11,2,104.36,4,92.39,W,11.969999999999999,243,196.75,310,Chiotan Deck,apulianas,Poop on the Cob,Joker1b
+LTS Bowl - L4,11,3,118.16,10,167.35,L,49.19,89,285.51,198,Trailing Daler,teamdaler,Charity Cases,crackofdawn321
+LTS Bowl - L4,11,4,92.39,2,104.36,L,11.969999999999999,243,196.75,310,Poop on the Cob,Joker1b,Chiotan Deck,apulianas
+LTS Bowl - L4,11,5,131.61,7,138.73,L,7.119999999999976,280,270.34000000000003,232,West Coast Aunt,IreneTurner,outshine13,outshine13
+LTS Bowl - L4,11,6,146.46,9,151.8,L,5.340000000000003,289,298.26,159,The Glorious Process,armandoguzman,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,11,7,138.73,5,131.61,W,7.119999999999976,280,270.34000000000003,232,outshine13,outshine13,West Coast Aunt,IreneTurner
+LTS Bowl - L4,11,8,135.3,12,155.64,L,20.339999999999975,194,290.94,185,SLOPPY STEAKS,CommieEsq,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,11,9,151.8,6,146.46,W,5.340000000000003,289,298.26,159,Bowers to your Sensei,Bmullin105,The Glorious Process,armandoguzman
+LTS Bowl - L4,11,10,167.35,3,118.16,W,49.19,89,285.51,198,Charity Cases,crackofdawn321,Trailing Daler,teamdaler
+LTS Bowl - L4,11,11,148.34,1,170.99,L,22.650000000000006,176,319.33000000000004,101,Trailer Park Pimpin',JusCasKarDad,The Lib Owners,nak97
+LTS Bowl - L4,11,12,155.64,8,135.3,W,20.339999999999975,194,290.94,185,Joe Milton Piss Missiles,gogata12345,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,12,1,216.11,9,152.26,W,63.85000000000002,47,368.37,14,The Lib Owners,nak97,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,12,2,185.01,5,169.09,W,15.919999999999987,219,354.1,35,Chiotan Deck,apulianas,West Coast Aunt,IreneTurner
+LTS Bowl - L4,12,3,96.14,11,172.91,L,76.77,25,269.05,235,Trailing Daler,teamdaler,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,12,4,137.32,10,134.58,W,2.7399999999999807,306,271.9,226,Poop on the Cob,Joker1b,Charity Cases,crackofdawn321
+LTS Bowl - L4,12,5,169.09,2,185.01,L,15.919999999999987,219,354.1,35,West Coast Aunt,IreneTurner,Chiotan Deck,apulianas
+LTS Bowl - L4,12,6,87.55,8,192.29,L,104.74,6,279.84,209,The Glorious Process,armandoguzman,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,12,7,170.33,12,170.38,L,0.04999999999998295,333,340.71000000000004,46,outshine13,outshine13,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,12,8,192.29,6,87.55,W,104.74,6,279.84,209,SLOPPY STEAKS,CommieEsq,The Glorious Process,armandoguzman
+LTS Bowl - L4,12,9,152.26,1,216.11,L,63.85000000000002,47,368.37,14,Bowers to your Sensei,Bmullin105,The Lib Owners,nak97
+LTS Bowl - L4,12,10,134.58,4,137.32,L,2.7399999999999807,306,271.9,226,Charity Cases,crackofdawn321,Poop on the Cob,Joker1b
+LTS Bowl - L4,12,11,172.91,3,96.14,W,76.77,25,269.05,235,Trailer Park Pimpin',JusCasKarDad,Trailing Daler,teamdaler
+LTS Bowl - L4,12,12,170.38,7,170.33,W,0.04999999999998295,333,340.71000000000004,46,Joe Milton Piss Missiles,gogata12345,outshine13,outshine13
+LTS Bowl - L4,13,1,104.9,8,187.13,L,82.22999999999999,19,292.03,180,The Lib Owners,nak97,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,13,2,123.15,12,146.93,L,23.78,171,270.08000000000004,234,Chiotan Deck,apulianas,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,13,3,78.57,9,132.59,L,54.02000000000001,76,211.16,308,Trailing Daler,teamdaler,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,13,4,150.12,5,149.13,W,0.9900000000000091,321,299.25,155,Poop on the Cob,Joker1b,West Coast Aunt,IreneTurner
+LTS Bowl - L4,13,5,149.13,4,150.12,L,0.9900000000000091,321,299.25,155,West Coast Aunt,IreneTurner,Poop on the Cob,Joker1b
+LTS Bowl - L4,13,6,108.05,7,196.3,L,88.25000000000001,12,304.35,142,The Glorious Process,armandoguzman,outshine13,outshine13
+LTS Bowl - L4,13,7,196.3,6,108.05,W,88.25000000000001,12,304.35,142,outshine13,outshine13,The Glorious Process,armandoguzman
+LTS Bowl - L4,13,8,187.13,1,104.9,W,82.22999999999999,19,292.03,180,SLOPPY STEAKS,CommieEsq,The Lib Owners,nak97
+LTS Bowl - L4,13,9,132.59,3,78.57,W,54.02000000000001,76,211.16,308,Bowers to your Sensei,Bmullin105,Trailing Daler,teamdaler
+LTS Bowl - L4,13,10,169.59,11,126.13,W,43.46000000000001,108,295.72,169,Charity Cases,crackofdawn321,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,13,11,126.13,10,169.59,L,43.46000000000001,108,295.72,169,Trailer Park Pimpin',JusCasKarDad,Charity Cases,crackofdawn321
+LTS Bowl - L4,13,12,146.93,2,123.15,W,23.78,171,270.08000000000004,234,Joe Milton Piss Missiles,gogata12345,Chiotan Deck,apulianas
+LTS Bowl - L4,14,1,14.1,7,15.55,NA,1.450000000000001,315,29.65,314,The Lib Owners,nak97,outshine13,outshine13
+LTS Bowl - L4,14,2,0,6,0,NA,0,334,0,334,Chiotan Deck,apulianas,The Glorious Process,armandoguzman
+LTS Bowl - L4,14,3,0,8,10.7,NA,10.7,254,10.7,326,Trailing Daler,teamdaler,SLOPPY STEAKS,CommieEsq
+LTS Bowl - L4,14,4,12.7,11,10.35,NA,2.3499999999999996,311,23.049999999999997,317,Poop on the Cob,Joker1b,Trailer Park Pimpin',JusCasKarDad
+LTS Bowl - L4,14,5,0,12,7.89,NA,7.89,272,7.89,330,West Coast Aunt,IreneTurner,Joe Milton Piss Missiles,gogata12345
+LTS Bowl - L4,14,6,0,2,0,NA,0,334,0,334,The Glorious Process,armandoguzman,Chiotan Deck,apulianas
+LTS Bowl - L4,14,7,15.55,1,14.1,NA,1.450000000000001,315,29.65,314,outshine13,outshine13,The Lib Owners,nak97
+LTS Bowl - L4,14,8,10.7,3,0,NA,10.7,254,10.7,326,SLOPPY STEAKS,CommieEsq,Trailing Daler,teamdaler
+LTS Bowl - L4,14,9,8.05,10,0,NA,8.05,269,8.05,328,Bowers to your Sensei,Bmullin105,Charity Cases,crackofdawn321
+LTS Bowl - L4,14,10,0,9,8.05,NA,8.05,269,8.05,328,Charity Cases,crackofdawn321,Bowers to your Sensei,Bmullin105
+LTS Bowl - L4,14,11,10.35,4,12.7,NA,2.3499999999999996,311,23.049999999999997,317,Trailer Park Pimpin',JusCasKarDad,Poop on the Cob,Joker1b
+LTS Bowl - L4,14,12,7.89,5,0,NA,7.89,272,7.89,330,Joe Milton Piss Missiles,gogata12345,West Coast Aunt,IreneTurner
