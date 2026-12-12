@@ -2,7 +2,7 @@
 
 Quarto + R site that pulls four Sleeper leagues via
 [`ffscrapr`](https://ffscrapr.ffverse.com/) and publishes weekly awards, total
-points, all results and the survivor pool to
+points, all results, league playoff results and the survivor pool to
 <https://matthewdwood82.github.io/LTS-Bowl-2026/>.
 
 ## Annual rollover checklist
@@ -49,6 +49,18 @@ weekly score inputs.
 
 ## How it runs
 
+The Playoffs section reads generated `dat/df_playoffs.csv`: one row per completed
+championship-bracket game across the four leagues, including labeled third- and
+fifth-place matchups. It excludes byes, toilet-bowl games, and cross-league LTS
+Bowl standings. A result requires both the site's `update_week` cutoff and a
+resolved Sleeper bracket winner; tied scores use Sleeper's winner.
+
+Playoff results reuse the all-roster score recovery and identify games using
+bracket participants, not bracket game IDs as weekly matchup IDs. Only standard,
+one-week-per-round playoffs are supported. Unsupported formats, mismatched start
+weeks, and inconsistent completed results stop the update rather than publish
+guessed scores. No completed games produces an empty-state message on the site.
+
 Two GitHub Actions workflows, no local R required:
 
 | Workflow | Trigger | What it does |
@@ -74,9 +86,10 @@ is selected.
 R/config.R         season settings + in-season toggles  <- the file you edit
 R/libraries.R      shared library() preamble
 R/get_conn.R       ffscrapr connections to the four leagues
-R/sleeper_scores.R all-roster Sleeper scores, including byes/non-bracket teams
-R/survival.R       scheduled Eliminator cuts and published table schemas
-R/get_scores.R     the whole pipeline; writes dat/*.csv
+R/get_scores.R     entry point: setup, data-frame calls, and output writes
+R/get_*.R          scoring functions, one named function per file
+R/sleeper_matchup_scores.R all-roster scores, including byes/non-bracket teams
+R/empty_playoff_results.R typed empty playoff result table
 R/site_helpers.R   lts_datatable(), shared table formatting for index.qmd
 index.qmd          the site
 dat/*.csv          generated data, committed (see above)
@@ -96,10 +109,26 @@ quarto::quarto_render("index.qmd")
 If you add a package, add it to `R/libraries.R` and run `renv::snapshot()` so
 the CI runners install it too.
 
-Run the offline Eliminator regression checks from the repository root:
+Scoring helpers take their inputs explicitly and do not write published files.
+`get_survival_results()` selects computed or manual tables; the entry point
+writes both. API helpers retrieve data, while calculation helpers can run
+offline on supplied data. For example, inspect weekly awards without refreshing
+Sleeper data or replacing any CSVs:
+
+```r
+source("R/libraries.R")
+source("R/get_weekly_award.R")
+source("R/get_weekly_awards.R")
+scores <- readr::read_csv("dat/df_scores.csv", show_col_types = FALSE)
+awards <- get_weekly_awards(scores)
+```
+
+Run the offline regression checks from the repository root:
 
 ```sh
 Rscript tests/test-eliminator.R
+Rscript tests/test-playoffs.R
+Rscript tests/test-scores.R
 ```
 
 The Update Scores workflow runs these checks before refreshing any score files.
