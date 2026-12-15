@@ -17,8 +17,8 @@ Everything season-specific lives in **`R/config.R`**. To roll the site forward:
      <https://api.sleeper.app/v1/state/nfl> (the Wednesday before the Thursday
      opener).
    - `playoff_week_start` — first week of the Sleeper playoff bracket.
-   - `survival_eliminations` — cuts by NFL week; currently three in Weeks 1–14,
-     two in Weeks 15–16, and one in Week 17 (48 entrants, one winner).
+   - `survival_eliminations` — cuts by NFL week; currently three in Weeks 1–15,
+     then one each in Weeks 16 and 17 (48 entrants, one winner).
 3. Keep the computed `update_week` and `survival_max_week` and set
    `survival_source <- "auto"` in `R/config.R`.
 4. Update the bylaws link and the LM Discord links in `index.qmd`.
