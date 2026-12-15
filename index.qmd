@@ -139,7 +139,21 @@ readr::read_csv("dat/df_scores.csv", col_types = "cicdcdcd") %>%
 
 ### Playoffs
 
-Coming Soon?!
+Completed championship-bracket matchups from all four leagues, including third-
+and fifth-place games. Results appear after the week's final-results cutoff
+above and once Sleeper has resolved the matchup. Byes are not played games;
+toilet-bowl results are not included.
+
+```{r playoff_results, results='asis'}
+df_playoffs <- readr::read_csv("dat/df_playoffs.csv", col_types = "ciiccdcdc")
+if (nrow(df_playoffs) == 0L) {
+  cat("No completed playoff results yet.\n")
+} else {
+  df_playoffs %>%
+    lts_datatable(page_length = 25, length_menu = c(25, 50, 100)) %>%
+    DT::formatRound(c("Score", "Opp. Score"), digits = 2)
+}
+```
 
 ### Survival Pool
 
