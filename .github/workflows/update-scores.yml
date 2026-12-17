@@ -43,6 +43,10 @@ jobs:
         shell: Rscript {0}
         run: source("tests/test-playoffs.R")
 
+      - name: Check Scoring Pipeline
+        shell: Rscript {0}
+        run: source("tests/test-scores.R")
+
       - name: Run Score Updates
         shell: Rscript {0}
         run: source("R/get_scores.R")

@@ -1,11 +1,3 @@
-empty_playoff_results <- function() {
-  tibble::tibble(
-    League = character(), Week = integer(), Round = integer(), Game = character(),
-    Team = character(), Score = double(), Opponent = character(),
-    `Opp. Score` = double(), Winner = character()
-  )
-}
-
 get_playoff_results <- function(bracket, scores, franchises, settings, league,
                                completed_week, playoff_start) {
   fail <- function(...) stop("Playoffs for ", league, ": ", ..., call. = FALSE)
@@ -127,16 +119,4 @@ get_playoff_results <- function(bracket, scores, franchises, settings, league,
   results %>%
     dplyr::select(dplyr::all_of(names(empty_playoff_results()))) %>%
     dplyr::arrange(dplyr::desc(Week), League, Game, Team)
-}
-
-get_sleeper_playoff_results <- function(conn, scores, franchises, league,
-                                       completed_week, playoff_start) {
-  endpoint <- paste0("league/", conn$league_id)
-  settings <- ffscrapr::sleeper_getendpoint(endpoint)$content$settings
-  bracket <- if (completed_week >= playoff_start) {
-    ffscrapr::sleeper_getendpoint(paste0(endpoint, "/winners_bracket"))$content
-  } else {
-    list()
-  }
-  get_playoff_results(bracket, scores, franchises, settings, league, completed_week, playoff_start)
 }

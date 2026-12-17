@@ -1,6 +1,7 @@
 library(dplyr)
-source("R/sleeper_scores.R")
-source("R/playoff_results.R")
+source("R/sleeper_matchup_scores.R")
+source("R/empty_playoff_results.R")
+source("R/get_playoff_results.R")
 source("R/site_helpers.R")
 
 expect_error <- function(expr, pattern) {
@@ -80,6 +81,7 @@ stopifnot(identical(get_results(games = c(bracket, list(bye))), results))
 
 # Exercise the pipeline's league scoping with identical roster IDs and team names.
 all_leagues <- local({
+  source("R/get_all_playoff_results.R", local = TRUE)
   keys <- paste0("L", 1:4)
   lts_conn <- setNames(as.list(1:4), keys)
   v_rename <- setNames(paste("League", 1:4), keys)
